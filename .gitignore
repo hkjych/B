@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+.trae/
+
+# Environment
+.env
+.env.*
+
+# Logs
+*.log
+# 例外：sub/ 下的失效订阅记录需要入库
+!sub/failed_subscriptions.log
+
+# Temporary
+*.bak
+*.old
+*.tmp
+temp_repo*/
+runtime/
+sing-box
+mihomo
+
+# Test/coverage
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Generated data (keep repo clean)

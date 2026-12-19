@@ -1,0 +1,338 @@
+name: SmartSub
+
+# 触发条件
+on:
+  workflow_dispatch:
+
+  schedule:
+    - cron: '0 */4 * * *'        # 每 4 小时(UTC 00/04/08/12/16/20)
+  # watch:
+  #   types: started
+  # - cron: '0 3,12 * * *'
+  # -'0 */1 * * *'
+
+# 赋予 GITHUB_TOKEN 写权限
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-subscriptions-${{ github.ref }}
+  cancel-in-progress: false
+  # 抓取任务改同一批数据文件，并发必然冲突：排队串行执行
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90  # 防止执行时间过长（90分钟超时）
+    steps:
+
+    - name: 记录开始时间
+      # 用来算整轮耗时：收尾通知会读取 JOB_START_EPOCH
+      run: echo "JOB_START_EPOCH=$(date +%s)" >> "$GITHUB_ENV"
+
+    - name: 迁出代码
+      uses: actions/checkout@v5
+
+    - name: 安装 Python
+      uses: actions/setup-python@v6
+      with:
+        python-version: '3.x'
+
+    - name: 加载缓存
+      uses: actions/cache@v5
+      with:
+        path: ~/.cache/pip
+        key: ${{ runner.os }}-pip-${{ hashFiles('requirements.txt') }}
+        restore-keys: |
+          ${{ runner.os }}-pip-
+
+    - name: 缓存代理二进制
+      uses: actions/cache@v5
+      with:
+        path: ~/.cache/smartsub
+        # 每次运行用新 key 保存本轮下载到的版本；restore 命中最近一次缓存，
+        # 下载脚本按实际 tag 命名缓存文件，没拿到新版本就不会重下
+        key: ${{ runner.os }}-smartsub-binaries-${{ github.run_id }}
+        restore-keys: |
+          ${{ runner.os }}-smartsub-binaries-
+
+    - name: 设置时区
+      run: sudo timedatectl set-timezone 'Asia/Shanghai'
+
+    - name: 安装依赖
+      run: |
+        pip install -r ./requirements.txt
+
+    - name: 配置自检
+      run: |
+        python scripts/self_check.py || bash scripts/note_issue.sh warn "self_check 提示警告"
+
+    - name: 验证密钥配置
+      env:
+        TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        ABUSEIPDB_API_KEY: ${{ secrets.ABUSEIPDB_API_KEY }}
+      run: |
+        chmod +x scripts/validate_secrets.sh
+        bash scripts/validate_secrets.sh || { bash scripts/note_issue.sh error "Secrets 校验失败（见上方日志）"; exit 1; }
+
+    - name: 运行主程序（scripts/main.py）
+      run: |
+        python ./scripts/main.py || bash scripts/note_issue.sh error "main.py 执行遇到错误，但继续执行"
+
+    - name: 选择动态探测头
+      if: success() || failure()
+      run: |
+        if [ -s "sub/collected_nodes.txt" ]; then
+          echo "🛰️ Selecting dynamic probe head..."
+          python ./scripts/node_quality_filter.py --probe-only || bash scripts/note_issue.sh error "probe-only 执行失败"
+        else
+          bash scripts/note_issue.sh warn "sub/collected_nodes.txt 不存在或为空，跳过动态探测头"
+        fi
+
+    - name: 启动本地探测代理（sing-box，失败回退 mihomo）
+      if: success() || failure()
+      env:
+        FALLBACK_PROXY_URL: ${{ vars.DYNAMIC_PROBE_PROXY_URL }}
+        # 给 download_singbox.py / download_mihomo.py 查 GitHub API 用，避免匿名限流
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      run: |
+        PROXY_URL=""
+        mkdir -p runtime
+        # 端口就绪即继续（不等固定 sleep 5）：每 0.25s 探一次本机端口，最多 5s
+        wait_port() {
+          port="$1"
+          for _ in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20; do
+            if ss -lnt 2>/dev/null | grep -qE "127\.0\.0\.1:${port}([[:space:]]|$)"; then
+              return 0
+            fi
+            sleep 0.25
+          done
+          return 1
+        }
+        if [ -f "runtime/probe_head.json" ]; then
+          echo "⬇️ 下载 sing-box..."
+          python ./scripts/download_singbox.py --output ./sing-box
+          chmod +x ./sing-box
+          ./sing-box version || true
+          # 探测头候选逐个尝试：首选不通就换下一个（candidates 来自 node_quality_filter 的探测头选择）
+          for idx in 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14; do
+            echo "🧩 生成 sing-box 配置（候选 #$((idx + 1))）..."
+            if ! python ./scripts/generate_singbox_config.py --probe-json runtime/probe_head.json --output runtime/singbox-probe.json --http-port 7891 --socks-port 7890 --candidate-index "$idx"; then
+              echo "⚠️ 候选 #$((idx + 1)) 生成配置失败，换下一个"
+              continue
+            fi
+            echo "🔎 校验 sing-box 配置（候选 #$((idx + 1))）..."
+            if ! ./sing-box check -c runtime/singbox-probe.json; then
+              echo "⚠️ 候选 #$((idx + 1)) 配置校验失败，换下一个"
+              continue
+            fi
+            echo "🚀 启动 sing-box 本地代理（候选 #$((idx + 1))）..."
+            ./sing-box run -c runtime/singbox-probe.json > runtime/singbox.log 2>&1 &
+            SB_PID=$!
+            wait_port 7891 || true
+            if curl -fsS -m 5 --connect-timeout 3 -x http://127.0.0.1:7891 https://www.google.com/generate_204 >/dev/null; then
+              PROXY_URL="http://127.0.0.1:7891"
+              echo "SINGBOX_PROXY_STARTED=1" >> $GITHUB_ENV
+              echo "✅ sing-box 代理可用（候选 #$((idx + 1))）"
+              break
+            fi
+            echo "⚠️ 候选 #$((idx + 1)) sing-box 代理测试失败，换下一个"
+            tail -n 40 runtime/singbox.log || true
+            kill "$SB_PID" 2>/dev/null || true
+            wait "$SB_PID" 2>/dev/null || true
+            sleep 0.5
+          done
+          if [ -z "$PROXY_URL" ]; then
+            echo "ℹ️ sing-box 本地代理不可用（候选全部失败），切换备用客户端"
+          fi
+
+          if [ -z "$PROXY_URL" ]; then
+            echo "⬇️ 下载 mihomo..."
+            python ./scripts/download_mihomo.py --output ./mihomo
+            chmod +x ./mihomo
+            ./mihomo -v || true
+            for idx in 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14; do
+              echo "🧩 生成 mihomo 配置（候选 #$((idx + 1))）..."
+              if ! python ./scripts/generate_mihomo_config.py --probe-json runtime/probe_head.json --output runtime/mihomo-probe.yaml --mixed-port 7892 --log-level info --candidate-index "$idx"; then
+                echo "⚠️ 候选 #$((idx + 1)) 生成配置失败，换下一个"
+                continue
+              fi
+              echo "🚀 启动 mihomo 本地代理（候选 #$((idx + 1))）..."
+              ./mihomo -f runtime/mihomo-probe.yaml > runtime/mihomo.log 2>&1 &
+              MH_PID=$!
+              wait_port 7892 || true
+              if curl -fsS -m 5 --connect-timeout 3 -x http://127.0.0.1:7892 https://www.google.com/generate_204 >/dev/null; then
+                PROXY_URL="http://127.0.0.1:7892"
+                echo "MIHOMO_PROXY_STARTED=1" >> $GITHUB_ENV
+                echo "✅ mihomo 代理可用（候选 #$((idx + 1))）"
+                break
+              fi
+              echo "⚠️ 候选 #$((idx + 1)) mihomo 代理测试失败，换下一个"
+              tail -n 40 runtime/mihomo.log || true
+              kill "$MH_PID" 2>/dev/null || true
+              wait "$MH_PID" 2>/dev/null || true
+              sleep 0.5
+            done
+            if [ -z "$PROXY_URL" ]; then
+              echo "ℹ️ mihomo 本地代理不可用（候选全部失败）"
+            fi
+          fi
+
+          if [ -n "$PROXY_URL" ]; then
+            echo "DYNAMIC_PROBE_PROXY_URL=$PROXY_URL" >> $GITHUB_ENV
+          elif [ -n "$FALLBACK_PROXY_URL" ]; then
+            echo "ℹ️ 本地代理不可用，使用回退代理"
+            echo "DYNAMIC_PROBE_PROXY_URL=$FALLBACK_PROXY_URL" >> $GITHUB_ENV
+          else
+            echo "ℹ️ 本地代理不可用且未配置回退代理（跳过动态探测代理，不影响节点筛选）"
+          fi
+        elif [ -n "$FALLBACK_PROXY_URL" ]; then
+          echo "ℹ️ 未生成 probe_head.json，使用回退代理"
+          echo "DYNAMIC_PROBE_PROXY_URL=$FALLBACK_PROXY_URL" >> $GITHUB_ENV
+        else
+          echo "ℹ️ 未生成 probe_head.json 且未配置回退代理（跳过动态探测代理，不影响节点筛选）"
+        fi
+
+    - name: 拉取 CN 探测结果
+      env:
+        CN_PROBE_URL: ${{ secrets.CN_PROBE_URL }}
+        CN_PROBE_TOKEN: ${{ secrets.CN_PROBE_TOKEN }}
+      if: ${{ env.CN_PROBE_URL != '' }}
+      run: |
+        mkdir -p sub
+        if [ -n "$CN_PROBE_URL" ]; then
+          echo "Fetching CN probe results..."
+          if [ -n "$CN_PROBE_TOKEN" ]; then
+            curl -fsSL -H "Authorization: Bearer $CN_PROBE_TOKEN" "$CN_PROBE_URL" -o sub/cn_probe.json || bash scripts/note_issue.sh warn "CN probe fetch failed"
+          else
+            curl -fsSL "$CN_PROBE_URL" -o sub/cn_probe.json || bash scripts/note_issue.sh warn "CN probe fetch failed"
+          fi
+        fi
+
+    - name: 运行节点质量筛选
+      # 只在有节点文件时才运行筛选
+      if: success() || failure()  # 即使main.py失败也尝试筛选
+      timeout-minutes: 20  # 单步超时限制（防止IP检测或测试过多导致超时）
+      env:
+        ABUSEIPDB_API_KEY: ${{ secrets.ABUSEIPDB_API_KEY }}
+      run: |
+        # 检查是否有节点可以筛选
+        if [ -f "sub/sub_all_url_check.txt" ] || [ -f "sub/collected_nodes.txt" ]; then
+          echo "✅ 发现节点文件，开始筛选..."
+          python ./scripts/node_quality_filter.py || bash scripts/note_issue.sh error "节点筛选遇到错误"
+        else
+          bash scripts/note_issue.sh warn "未发现节点文件，跳过筛选"
+        fi
+
+    - name: 生成 Clash 配置
+      # 将 collected_nodes.txt / high_quality_nodes.txt 转为 Clash 配置（sub/c.yaml / sub/h.yaml）
+      if: success() || failure()
+      run: |
+        if [ -f "sub/sub_all_url_check.txt" ] || [ -f "sub/collected_nodes.txt" ]; then
+          echo "🧩 生成 Clash 配置（collected_nodes.txt -> c.yaml，high_quality_nodes.txt -> h.yaml）..."
+          python ./scripts/generate_clash_yaml.py || bash scripts/note_issue.sh error "Clash 配置生成遇到错误"
+        else
+          bash scripts/note_issue.sh warn "未发现节点文件，跳过 Clash 配置生成"
+        fi
+
+    - name: 生成 sing-box 配置
+      # 将 collected_nodes.txt / high_quality_nodes.txt 转为 sing-box 配置（sub/c.json / sub/h.json）并校验
+      if: success() || failure()
+      run: |
+        if [ -f "sub/sub_all_url_check.txt" ] || [ -f "sub/collected_nodes.txt" ]; then
+          echo "🧩 生成 sing-box 配置（collected_nodes.txt -> c.json，high_quality_nodes.txt -> h.json）..."
+          python ./scripts/generate_singbox_json.py || bash scripts/note_issue.sh error "sing-box 配置生成遇到错误"
+          if [ -x ./sing-box ]; then
+            python ./scripts/sanitize_singbox_config.py --config sub/c.json --sing-box ./sing-box || bash scripts/note_issue.sh error "sub/c.json sing-box 校验失败"
+            python ./scripts/sanitize_singbox_config.py --config sub/h.json --sing-box ./sing-box || bash scripts/note_issue.sh error "sub/h.json sing-box 校验失败"
+          else
+            echo "ℹ️ 未找到 ./sing-box，跳过 sing-box 配置校验"
+          fi
+        else
+          bash scripts/note_issue.sh warn "未发现节点文件，跳过 sing-box 配置生成"
+        fi
+
+    - name: 提交并推送
+      env:
+        GIT_EDITOR: "true"
+      run: |
+        git config user.name "GitHub Actions"
+        git config user.email "actions@github.com"
+
+        # 逐项添加，避免某一个失败影响全部
+        add_outputs() {
+          git add ./sub || true
+          git add ./sub/collected_nodes.txt || true
+          git add -f ./sub/failed_subscriptions.log || true
+          git add ./sub/blacklist.txt || true
+        }
+
+        add_outputs
+
+        # 检查是否有变更
+        if git diff --staged --quiet; then
+          echo "📝 没有文件变更，跳过提交"
+          exit 0
+        fi
+
+        git commit -m "🍀 爬取订阅源 $(date '+%Y-%m-%d %H:%M:%S')"
+
+        # 捕获任何在 commit 后生成的文件变更
+        add_outputs
+        if ! git diff --staged --quiet; then
+          git commit --amend --no-edit
+        fi
+
+        # 订阅文件每轮都是全量重新生成，历史内容没有合并价值。
+        # rebase 语境下 "theirs" 指的就是本地这次提交，所以冲突一律用 -X theirs 取本轮版本。
+        resolve_conflicts() {
+          for _ in 1 2 3 4 5; do
+            if [ ! -d .git/rebase-merge ] && [ ! -d .git/rebase-apply ]; then
+              return 0
+            fi
+            git diff --name-only --diff-filter=U -z | while IFS= read -r -d '' f; do
+              echo "  冲突文件取本轮版本: $f"
+              git checkout --theirs -- "$f" 2>/dev/null || true
+              git add -- "$f" 2>/dev/null || true
+            done
+            git rebase --continue || true
+          done
+        }
+
+        # 并发轮次会抢同一条 main，冲突与推送被拒都在这里重试
+        for attempt in 1 2 3 4 5; do
+          echo "🔄 第 $attempt 轮：同步远端并推送"
+
+          if ! git pull --rebase --autostash -X theirs origin main; then
+            bash scripts/note_issue.sh warn "rebase 出现冲突，逐文件取本轮版本"
+            resolve_conflicts
+            if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then
+              bash scripts/note_issue.sh warn "冲突未能在本轮解决，中止 rebase 后重试"
+              git rebase --abort || true
+              sleep 15
+              continue
+            fi
+          fi
+
+          if git push origin "HEAD:main"; then
+            echo "✅ 推送成功"
+            exit 0
+          fi
+
+          bash scripts/note_issue.sh warn "推送被拒绝（远端又有新提交），稍后重试"
+          sleep 15
+        done
+
+        bash scripts/note_issue.sh error "连续 5 轮仍未推送成功"
+        exit 1
+
+    - name: 汇总通知
+      # 全流程唯一的 Telegram 发送点：整轮跑完（含提交推送）才发一条，耗时按整个 job 计算
+      if: always()
+      env:
+        TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        JOB_STATUS: ${{ job.status }}
+        RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+      run: python ./scripts/notify_summary.py
