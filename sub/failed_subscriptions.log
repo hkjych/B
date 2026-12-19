@@ -558,3 +558,22 @@ https://raw.githubusercontent.com/dalazhi/v2ray/main/v2ray	http_404
 https://github.com/Alvin9999/new-pac/wiki/ss%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7	http_404
 https://raw.githubusercontent.com/lisylva-lee/v2dyku/main/v2dy	http_404
 https://www.freefq.com/v2ray/	http_429
+
+=== 2026-12-20 06:55:20 - 失效订阅 (17 个) ===
+https://www.producthunt.com/products/wring	http_403
+https://api.github.com/_private/browser/errors	http_404
+https://raw.githubusercontent.com/rxsweet/proxies/main/sub/sources/miningAll.yaml	http_404
+https://raw.githubusercontent.com/gfpcom/free-proxy-list/main/list/http.txt	http_404
+https://raw.githubusercontent.com/MrMohebi/xray-proxy-grabber-telegram/master/collected-proxies/row-url/actives.txt	http_404
+https://raw.githubusercontent.com/ggborr/FREEE-VPN/refs/heads/main/5V2	http_404
+https://github.com/mermeroo/V2RAY-CLASH-BASE64-Subscription.Links/blob/main/SUB%20LINKS&quot;,&quot;user_id&quot;:null	http_404
+https://raw.githubusercontent.com/cxr9912/cxr2022/refs/heads/main/18cj.json	http_404
+https://raw.githubusercontent.com/snakem982/proxypool/main/nodelist.txt	http_404
+https://raw.githubusercontent.com/yebekhe/TelegramV2rayCollector/main/sub/normal/hysteria2	http_404
+https://raw.githubusercontent.com/dhalima3/Autoscribe/main/data/shadow.txt	http_404
+https://raw.githubusercontent.com/dimzon/scaling-sniffle/main/any/tcp-443.txt	http_404
+https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/filtered/subs/tuic.txt	http_404
+https://raw.githubusercontent.com/hkaa0/permalink/main/proxy/clash	http_404
+https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/ssr	http_404
+https://proxy.yiun.xyz/clash/proxies	request_failed
+https://www.freefq.com/free-ssr	http_429
