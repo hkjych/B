@@ -577,3 +577,16 @@ https://raw.githubusercontent.com/hkaa0/permalink/main/proxy/clash	http_404
 https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/ssr	http_404
 https://proxy.yiun.xyz/clash/proxies	request_failed
 https://www.freefq.com/free-ssr	http_429
+
+=== 2026-12-20 12:40:07 - 失效订阅 (8 个) ===
+https://nodebuf.com/node-sub/b378c7d667987b1ec87e3910b1d7f7f561d9f055153a7aed814fe2b1ba09d9b6/mihomo	http_429
+https://nodebuf.com/node-sub/de33194991c4aafe3a9c3f28e1ba0a7f20c088127b8d38fc6cd60b585ab020d0/singbox	http_429
+https://nodebuf.com/node-sub/78d433605cc71f092d0d869cf098ef1fc44896148ad0cecfeeee85bcd88faca5/singbox	http_410
+https://nodebuf.com/node-sub/b378c7d667987b1ec87e3910b1d7f7f561d9f055153a7aed814fe2b1ba09d9b6/v2ray	http_429
+https://jikun.zmxoo.xyz/subapi?token=free_wK9pL4mX7qR2vN8&amp;placeholder=maozedong250	http_403
+https://xiaokun.zmxoo.xyz/subapi?token=free_bIIbbQARcsfll5Q&amp;placeholder=maozedong250	http_403
+https://api.baibaizy.cv/05f2193837055732dfe1d6ff2c7f00f7#AVToday.io	http_403
+https://suo.yt/60RXvHw	http_403
+
+=== 2026-12-20 12:40:35 - 失效订阅 (1 个) ===
+https://nodebuf.com/node-sub/de33194991c4aafe3a9c3f28e1ba0a7f20c088127b8d38fc6cd60b585ab020d0/mihomo	http_429
