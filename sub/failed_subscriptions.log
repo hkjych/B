@@ -606,3 +606,8 @@ https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions
 https://raw.githubusercontent.com/0i0/deepme-crawler/main/crawled.repos/1.txt	http_404
 https://raw.githubusercontent.com/learnhard-cn/free_proxy_ss/main/clash/config.yaml	http_404
 https://www.freefq.com/free-ss/	http_429
+
+=== 2026-12-21 03:54:34 - 失效订阅 (3 个) ===
+https://www.oldmapsonline.org/en/history/people	http_403
+https://hkaa0.shop/	request_failed
+https://hkaa0.shop	request_failed

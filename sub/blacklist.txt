@@ -590,3 +590,6 @@ https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions
 https://raw.githubusercontent.com/0i0/deepme-crawler/main/crawled.repos/1.txt
 https://raw.githubusercontent.com/learnhard-cn/free_proxy_ss/main/clash/config.yaml
 https://www.freefq.com/free-ss/
+https://www.oldmapsonline.org/en/history/people
+https://hkaa0.shop/
+https://hkaa0.shop
