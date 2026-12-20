@@ -306,6 +306,13 @@ proxies:
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
+- name: filembad-17
+  type: ss
+  server: 52.28.72.95
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
 - name: YFZ 713 @Outline_Vpn
   type: ss
   server: 8.211.31.20
@@ -383,6 +390,13 @@ proxies:
   cipher: 2022-blake3-chacha20-poly1305
   password: BP1iKraGsh6AGVVqWWymOzJGqjWmRyFrOtZBe+vA+Lo=
   udp: true
+- name: 🔰 @prrofile_purple (تلگرام) 15
+  type: ss
+  server: 3.254.111.250
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: ZaslsUU2nAoKV+WmXTjeR9R2Jt/pCfnIRZx+RTNNTSo=
+  udp: true
 - name: filembad-20
   type: ss
   server: 3.250.41.2
@@ -390,7 +404,7 @@ proxies:
   cipher: 2022-blake3-chacha20-poly1305
   password: bd5OwiUVtzDEjKg67z+PL2g/tz8kZlV7/PugydbKuEA=
   udp: true
-- name: 🔰 @prrofile_purple (تلگرام) 15
+- name: 🔰 @prrofile_purple (تلگرام) 16
   type: ss
   server: 46.137.39.8
   port: 443
@@ -496,6 +510,13 @@ proxies:
   password: 8e4c3isovw8pjng4
   udp: true
 - name: canfingV2rayNG-25
+  type: ss
+  server: 57.131.21.102
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: 8e4c3isovw8pjng4
+  udp: true
+- name: canfingV2rayNG-31
   type: ss
   server: 57.131.21.102
   port: 8080
@@ -642,6 +663,13 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: 3trhawxytex6gj93
   udp: true
+- name: '[ 7'
+  type: ss
+  server: 57.129.138.142
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: 3trhawxytex6gj93
+  udp: true
 - name: marz.vpsino.com:4891
   type: ss
   server: marz.vpsino.com
@@ -649,7 +677,7 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: wcUrFDphT7l-Hp8actMDlg
   udp: true
-- name: '[ 7'
+- name: '[ 8'
   type: ss
   server: 94.130.148.115
   port: 1202
@@ -733,6 +761,13 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: IcUEa1eWZxsAKO1VqcUOpe3YXU-nyhdW
   udp: true
+- name: 🔰 @prrofile_purple (تلگرام) 17
+  type: ss
+  server: 20.238.68.98
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: JAtY5Wbs6LywMFwH
+  udp: true
 - name: '@V2rayNGVPN > کانفیگ رایگان'
   type: ss
   server: 130.49.189.158
@@ -761,7 +796,7 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: NeORiiA1d3vHdXsfPV37Lr
   udp: true
-- name: 🔰 @prrofile_purple (تلگرام) 16
+- name: 🔰 @prrofile_purple (تلگرام) 18
   type: ss
   server: 130.49.189.158
   port: 43558
@@ -782,6 +817,13 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: QCXDxuDlTTMD7jtgHUjIoj
   udp: true
+- name: '@V2rayng_Fast 2'
+  type: ss
+  server: 193.29.139.168
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: QCXDxuDlTTMD7jtgHUjIoj
+  udp: true
 - name: '@V2rayng_Fast 🇧🇪 همرانسل'
   type: ss
   server: 193.29.139.168
@@ -789,7 +831,7 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: QCXDxuDlTTMD7jtgHUjIoj
   udp: true
-- name: '[ 8'
+- name: '[ 9'
   type: ss
   server: 193.29.139.168
   port: 8080
@@ -908,6 +950,13 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: gpw3chbi1bquce0s
   udp: true
+- name: '[ 10'
+  type: ss
+  server: 54.39.96.233
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: gpw3chbi1bquce0s
+  udp: true
 - name: 🇺🇸 🇺🇸 美国 | USA
   type: ss
   server: tinkered-pennies-puppies.freesocks.work
@@ -999,7 +1048,7 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: '[ 9'
+- name: '[ 11'
   type: ss
   server: 82.38.31.180
   port: 8080
@@ -1083,7 +1132,7 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: '@V2rayng_Fast 2'
+- name: '@V2rayng_Fast 3'
   type: ss
   server: 82.38.31.185
   port: 8080
@@ -1258,7 +1307,7 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: '[ 10'
+- name: '[ 12'
   type: ss
   server: 82.38.31.198
   port: 8080
@@ -1440,7 +1489,7 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: '@V2rayng_Fast 3'
+- name: '@V2rayng_Fast 4'
   type: ss
   server: 82.38.31.210
   port: 8080
@@ -1454,14 +1503,14 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: '[ 11'
+- name: '[ 13'
   type: ss
   server: 82.38.31.212
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: '[ 12'
+- name: '[ 14'
   type: ss
   server: 82.38.31.213
   port: 8080
@@ -1559,7 +1608,7 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: '[ 13'
+- name: '[ 15'
   type: ss
   server: 82.38.31.217
   port: 8080
@@ -1741,7 +1790,7 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
-- name: '[ 14'
+- name: '[ 16'
   type: ss
   server: 82.38.31.156
   port: 8080
@@ -1770,6 +1819,13 @@ proxies:
   password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
 - name: 🇳🇱کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 17
+  type: ss
+  server: 82.38.31.157
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: filembad-50
   type: ss
   server: 82.38.31.157
   port: 8080
@@ -1832,6 +1888,13 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
+- name: '@V2rayng_Fast 5'
+  type: ss
+  server: 82.38.31.35
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
 - name: 🇳🇱کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 19
   type: ss
   server: 82.38.31.35
@@ -1881,7 +1944,7 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
-- name: '@V2rayng_Fast 4'
+- name: '@V2rayng_Fast 6'
   type: ss
   server: 82.38.31.61
   port: 8080
@@ -2001,7 +2064,7 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
-- name: '[ 15'
+- name: '[ 17'
   type: ss
   server: 82.38.31.46
   port: 8080
@@ -2078,7 +2141,7 @@ proxies:
   cipher: aes-128-gcm
   password: shadowsocks
   udp: true
-- name: '[ 16'
+- name: '[ 18'
   type: ss
   server: 141.98.101.182
   port: 443
@@ -2134,7 +2197,7 @@ proxies:
   cipher: aes-128-gcm
   password: shadowsocks
   udp: true
-- name: '[ 17'
+- name: '[ 19'
   type: ss
   server: 141.98.101.179
   port: 443
@@ -2162,7 +2225,7 @@ proxies:
   cipher: aes-128-gcm
   password: shadowsocks
   udp: true
-- name: 🔰 @prrofile_purple (تلگرام) 17
+- name: 🔰 @prrofile_purple (تلگرام) 19
   type: ss
   server: 141.98.101.182
   port: 443
@@ -2170,6 +2233,13 @@ proxies:
   password: shadowsocks
   udp: true
 - name: canfingV2rayNG-52
+  type: ss
+  server: 141.98.101.182
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: filembad-56
   type: ss
   server: 141.98.101.182
   port: 443
@@ -2764,7 +2834,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 18'
+- name: '[ 20'
   type: ss
   server: 149.40.57.134
   port: 19999
@@ -2778,14 +2848,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '@V2rayng_Fast 5'
+- name: '@V2rayng_Fast 7'
   type: ss
   server: 185.176.204.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '@V2rayng_Fast 6'
+- name: '@V2rayng_Fast 8'
   type: ss
   server: 185.176.204.18
   port: 19999
@@ -2799,21 +2869,21 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 19'
+- name: '[ 21'
   type: ss
   server: 185.215.132.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 20'
+- name: '[ 22'
   type: ss
   server: 89.222.112.208
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 21'
+- name: '[ 23'
   type: ss
   server: 89.222.112.211
   port: 19999
@@ -2827,49 +2897,49 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 22'
+- name: '[ 24'
   type: ss
   server: 136.176.200.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 23'
+- name: '[ 25'
   type: ss
   server: 140.150.199.34
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 24'
+- name: '[ 26'
   type: ss
   server: 158.173.199.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 25'
+- name: '[ 27'
   type: ss
   server: 186.190.215.60
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 26'
+- name: '[ 28'
   type: ss
   server: 188.191.111.39
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 27'
+- name: '[ 29'
   type: ss
   server: 188.191.111.49
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 28'
+- name: '[ 30'
   type: ss
   server: 188.191.111.49
   port: 19999
@@ -2897,14 +2967,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 29'
+- name: '[ 31'
   type: ss
   server: 23.154.136.86
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 30'
+- name: '[ 32'
   type: ss
   server: 37.120.147.10
   port: 19999
@@ -2918,21 +2988,21 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 31'
+- name: '[ 33'
   type: ss
   server: 64.204.147.99
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 32'
+- name: '[ 34'
   type: ss
   server: 64.204.147.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 33'
+- name: '[ 35'
   type: ss
   server: 67.220.73.211
   port: 19999
@@ -2946,7 +3016,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 34'
+- name: '[ 36'
   type: ss
   server: 81.22.36.18
   port: 19999
@@ -2960,9 +3030,16 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 35'
+- name: '[ 37'
   type: ss
   server: 92.113.194.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: canfingV2rayNG-78
+  type: ss
+  server: 92.113.194.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -2974,14 +3051,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 36'
+- name: '[ 38'
   type: ss
   server: 95.155.131.135
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 37'
+- name: '[ 39'
   type: ss
   server: 95.155.131.153
   port: 19999
@@ -2995,14 +3072,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 38'
+- name: '[ 40'
   type: ss
   server: 142.202.48.12
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 39'
+- name: '[ 41'
   type: ss
   server: 142.202.48.52
   port: 19999
@@ -3030,7 +3107,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 40'
+- name: '[ 42'
   type: ss
   server: 149.102.239.195
   port: 19999
@@ -3072,6 +3149,13 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: '[ 43'
+  type: ss
+  server: 149.40.57.135
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: '@FarazV2ray 63'
   type: ss
   server: 149.50.214.5
@@ -3079,7 +3163,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 41'
+- name: '[ 44'
   type: ss
   server: 149.7.16.202
   port: 19999
@@ -3121,14 +3205,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 42'
+- name: '[ 45'
   type: ss
   server: 154.47.19.43
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 43'
+- name: '[ 46'
   type: ss
   server: 154.47.19.45
   port: 19999
@@ -3163,21 +3247,21 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🔰 @prrofile_purple (تلگرام) 18
+- name: 🔰 @prrofile_purple (تلگرام) 20
   type: ss
   server: 169.150.248.97
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 44'
+- name: '[ 47'
   type: ss
   server: 169.197.141.104
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 45'
+- name: '[ 48'
   type: ss
   server: 169.197.141.183
   port: 19999
@@ -3212,21 +3296,21 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 46'
+- name: '[ 49'
   type: ss
   server: 172.111.38.112
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 47'
+- name: '[ 50'
   type: ss
   server: 172.111.38.157
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 48'
+- name: '[ 51'
   type: ss
   server: 172.111.38.93
   port: 19999
@@ -3338,6 +3422,13 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: '[ 52'
+  type: ss
+  server: 185.164.175.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: lrnbymaa 26
   type: ss
   server: 185.164.175.81
@@ -3366,7 +3457,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 49'
+- name: '[ 53'
+  type: ss
+  server: 185.176.204.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: canfingV2rayNG-93
   type: ss
   server: 185.176.204.18
   port: 19999
@@ -3390,6 +3488,13 @@ proxies:
 - name: 🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 2
   type: ss
   server: 185.215.132.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[ 54'
+  type: ss
+  server: 185.215.132.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -3443,6 +3548,20 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🔰 @prrofile_purple (تلگرام) 21
+  type: ss
+  server: 202.50.253.144
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🔰 @prrofile_purple (تلگرام) 22
+  type: ss
+  server: 202.50.253.20
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇮🇹 کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@
   type: ss
   server: 202.50.253.27
@@ -3457,7 +3576,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 50'
+- name: '[ 55'
   type: ss
   server: 202.50.253.29
   port: 19999
@@ -3562,21 +3681,21 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 51'
+- name: '[ 56'
   type: ss
   server: 216.106.182.139
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🔰 @prrofile_purple (تلگرام) 19
+- name: 🔰 @prrofile_purple (تلگرام) 23
   type: ss
   server: 216.106.183.189
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🔰 @prrofile_purple (تلگرام) 20
+- name: 🔰 @prrofile_purple (تلگرام) 24
   type: ss
   server: 217.216.243.9
   port: 19999
@@ -3632,14 +3751,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 52'
+- name: '[ 57'
   type: ss
   server: 31.77.117.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 53'
+- name: '[ 58'
   type: ss
   server: 38.107.226.111
   port: 19999
@@ -3681,7 +3800,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 54'
+- name: '[ 59'
   type: ss
   server: 38.83.113.86
   port: 19999
@@ -3695,7 +3814,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 55'
+- name: '[ 60'
   type: ss
   server: 38.91.101.220
   port: 19999
@@ -3716,7 +3835,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 56'
+- name: '[ 61'
   type: ss
   server: 45.159.13.18
   port: 19999
@@ -3737,7 +3856,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 57'
+- name: '[ 62'
   type: ss
   server: 64.204.147.243
   port: 19999
@@ -3751,7 +3870,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 58'
+- name: '[ 63'
   type: ss
   server: 66.163.123.123
   port: 19999
@@ -3765,14 +3884,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 59'
+- name: '[ 64'
   type: ss
   server: 66.163.123.48
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 60'
+- name: '[ 65'
   type: ss
   server: 67.220.74.42
   port: 19999
@@ -3800,7 +3919,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 61'
+- name: '[ 66'
   type: ss
   server: 79.127.141.106
   port: 19999
@@ -3808,6 +3927,13 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@
+  type: ss
+  server: 79.127.184.104
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[ 67'
   type: ss
   server: 79.127.184.104
   port: 19999
@@ -3849,7 +3975,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 62'
+- name: '[ 68'
+  type: ss
+  server: 79.127.184.75
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[ 69'
   type: ss
   server: 79.127.248.80
   port: 19999
@@ -3870,7 +4003,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 63'
+- name: '[ 70'
   type: ss
   server: 82.153.233.54
   port: 19999
@@ -3919,14 +4052,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🔰 @prrofile_purple (تلگرام) 21
+- name: 🔰 @prrofile_purple (تلگرام) 25
   type: ss
   server: 89.40.166.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🔰 @prrofile_purple (تلگرام) 22
+- name: 🔰 @prrofile_purple (تلگرام) 26
   type: ss
   server: 89.40.166.9
   port: 19999
@@ -3975,7 +4108,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 64'
+- name: '[ 71'
   type: ss
   server: leviko-is2301.shopingggg.ir
   port: 19999
@@ -3989,14 +4122,21 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 65'
+- name: filembad-135
+  type: ss
+  server: leviko-ro5240.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[ 72'
   type: ss
   server: leviko-tr2190.shopingggg.ir
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[ 66'
+- name: '[ 73'
   type: ss
   server: 23.162.152.22
   port: 19999
@@ -4138,7 +4278,7 @@ proxies:
   network: ws
   ws-opts:
     path: /trojan
-- name: filembad-135
+- name: filembad-135 2
   type: trojan
   server: ja262.magiclampcloud.cn
   port: 59443
@@ -4261,7 +4401,7 @@ proxies:
   network: ws
   ws-opts:
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
-- name: '[ 67'
+- name: '[ 74'
   type: trojan
   server: krhtybay.catcat321.com
   port: 20061
@@ -4273,7 +4413,7 @@ proxies:
   - http/1.1
   client-fingerprint: chrome
   network: raw
-- name: 🔰 @prrofile_purple (تلگرام) 23
+- name: 🔰 @prrofile_purple (تلگرام) 27
   type: trojan
   server: 144.31.252.100
   port: 8443
@@ -4507,6 +4647,18 @@ proxies:
   udp: true
   tls: true
   sni: t.me%2Fripaojiedian
+- name: filembad-146
+  type: trojan
+  server: ssl-ger.zorfel.ir
+  port: 8443
+  password: F1V7MhBl382cAjQnT8MJ9y9DUSQ1uN2J
+  udp: true
+  tls: true
+  sni: play.google.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: VEWqkVrE8xDGgnYuFuRnprmgV0u5UQiExEQciJr8piE
+    short-id: 95ee3fed069cb99c
 - name: Japan Klayer LLC
   type: trojan
   server: kuame.missionsec.us
@@ -4525,7 +4677,7 @@ proxies:
   sni: test.xiaoliebao.club
   skip-cert-verify: true
   client-fingerprint: chrome
-- name: 🔰 @prrofile_purple (تلگرام) 24
+- name: 🔰 @prrofile_purple (تلگرام) 28
   type: trojan
   server: 146.75.57.120
   port: 443
@@ -4559,7 +4711,7 @@ proxies:
     path: /
     headers:
       Host: mitivpn---nl--s---mitivpn-2.global.ssl.fastly.net
-- name: 🔰 @prrofile_purple (تلگرام) 25
+- name: 🔰 @prrofile_purple (تلگرام) 29
   type: trojan
   server: 167.82.64.120
   port: 443
@@ -4593,7 +4745,7 @@ proxies:
     path: /
     headers:
       Host: mitivpn--mitivpn.ac.ir
-- name: 🔰 @prrofile_purple (تلگرام) 26
+- name: 🔰 @prrofile_purple (تلگرام) 30
   type: trojan
   server: wwww.qarvian.ir
   port: 443
@@ -4619,7 +4771,7 @@ proxies:
   tls: true
   skip-cert-verify: false
   client-fingerprint: chrome
-- name: '[ 68'
+- name: '[ 75'
   type: trojan
   server: logical-kodiak.otter826.click
   port: 443
@@ -4639,7 +4791,7 @@ proxies:
   - h2
   - http/1.1
   client-fingerprint: firefox
-- name: 🔰 @prrofile_purple (تلگرام) 27
+- name: 🔰 @prrofile_purple (تلگرام) 31
   type: trojan
   server: ipfast.kingmna.com
   port: 443
@@ -4653,7 +4805,7 @@ proxies:
     path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
     headers:
       Host: looaboi4jji.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) 28
+- name: 🔰 @prrofile_purple (تلگرام) 32
   type: trojan
   server: ipfast.kingmna.com
   port: 443
@@ -4667,7 +4819,7 @@ proxies:
     path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
     headers:
       Host: looasaaa2boijji.global.ssl.fastly.net
-- name: 🔰 @prrofile_purple (تلگرام) 29
+- name: 🔰 @prrofile_purple (تلگرام) 33
   type: trojan
   server: ipfast.kingmna.com
   port: 443
@@ -4681,7 +4833,7 @@ proxies:
     path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
     headers:
       Host: looasaaaboijji.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) 30
+- name: 🔰 @prrofile_purple (تلگرام) 34
   type: trojan
   server: ipfast.kingmna.com
   port: 443
@@ -4695,7 +4847,7 @@ proxies:
     path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
     headers:
       Host: looazzboijji.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) 31
+- name: 🔰 @prrofile_purple (تلگرام) 35
   type: trojan
   server: ipfast.kingmna.com
   port: 443
@@ -4810,7 +4962,7 @@ proxies:
   reality-opts:
     public-key: yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0
     short-id: 43dcff53849b81e6
-- name: '[ 69'
+- name: '[ 76'
   type: trojan
   server: 31.76.102.62
   port: 443
@@ -4919,6 +5071,45 @@ proxies:
   tls: true
   sni: www.calmlunch.com
   skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /assignment
+    headers:
+      Host: www.calmlunch.com
+- name: ✅@vmessprotocol 18
+  type: trojan
+  server: 185.18.250.252
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  sni: www.calmlunch.com
+  network: ws
+  ws-opts:
+    path: /assignment
+    headers:
+      Host: www.calmlunch.com
+- name: '[ 77'
+  type: trojan
+  server: 185.18.250.252
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  sni: www.calmlunch.com
+  network: ws
+  ws-opts:
+    path: /assignment
+    headers:
+      Host: www.calmlunch.com
+- name: v2ray_configs_pool-163
+  type: trojan
+  server: 185.18.250.252
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  sni: www.calmlunch.com
   network: ws
   ws-opts:
     path: /assignment
@@ -5079,7 +5270,7 @@ proxies:
     path: /assignment
     headers:
       Host: www.calmlunch.com
-- name: 🔰 @prrofile_purple (تلگرام) 32
+- name: 🔰 @prrofile_purple (تلگرام) 36
   type: trojan
   server: 146.75.59.186
   port: 443
@@ -5093,7 +5284,7 @@ proxies:
     path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
     headers:
       Host: copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) 33
+- name: 🔰 @prrofile_purple (تلگرام) 37
   type: trojan
   server: ipfast.kingmna.com
   port: 443
@@ -5107,7 +5298,7 @@ proxies:
     path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
     headers:
       Host: copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) 34
+- name: 🔰 @prrofile_purple (تلگرام) 38
   type: trojan
   server: ipfast.kingmna.com
   port: 443
@@ -5121,7 +5312,7 @@ proxies:
     path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
     headers:
       Host: copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) 35
+- name: 🔰 @prrofile_purple (تلگرام) 39
   type: trojan
   server: ipfast.kingmna.com
   port: 443
@@ -5135,7 +5326,40 @@ proxies:
     path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
     headers:
       Host: copy_az_channel_NUFiLTER_7i.global.ssl.fastly.net.
-- name: ✅@vmessprotocol 18
+- name: 🔰 @prrofile_purple (تلگرام) 40
+  type: trojan
+  server: ipfaast2.kingmna.com
+  port: 443
+  password: q40A_5jyfqg8X1i__GcNfA
+  udp: true
+  tls: true
+  sni: office.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: xhttp
+- name: ✅@vmessprotocol 19
+  type: trojan
+  server: ipfaast2.kingmna.com
+  port: 443
+  password: q40A_5jyfqg8X1i__GcNfA
+  udp: true
+  tls: true
+  sni: office.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: xhttp
+- name: 🔰 @prrofile_purple (تلگرام) 41
+  type: trojan
+  server: ipfaast2.kingmna.com
+  port: 443
+  password: q40A_5jyfqg8X1i__GcNfA
+  udp: true
+  tls: true
+  sni: office.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: xhttp
+- name: 🔰 @prrofile_purple (تلگرام) 42
   type: trojan
   server: ipfaast2.kingmna.com
   port: 443
@@ -5489,7 +5713,7 @@ proxies:
   udp: true
   encryption: none
   network: xhttp
-- name: ✅@vmessprotocol 19
+- name: ✅@vmessprotocol 20
   type: vless
   server: 93.152.211.149
   port: 443
@@ -5532,7 +5756,18 @@ proxies:
   network: ws
   ws-opts:
     path: /esoznjws
-- name: ✅@vmessprotocol 20
+- name: ✅@vmessprotocol 21
+  type: vless
+  server: 216.106.187.170
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  encryption: none
+  tls: true
+  servername: kuruish.org
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: '[ 78'
   type: vless
   server: 216.106.187.170
   port: 443
@@ -5778,7 +6013,7 @@ proxies:
   network: ws
   ws-opts:
     path: /telegram-channel-vlessconfig
-- name: ✅@vmessprotocol 21
+- name: ✅@vmessprotocol 22
   type: vless
   server: 91.107.246.183
   port: 443
@@ -5788,7 +6023,7 @@ proxies:
   network: ws
   ws-opts:
     path: /?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP
-- name: '[ 70'
+- name: '[ 79'
   type: vless
   server: 91.107.246.183
   port: 443
@@ -5923,7 +6158,7 @@ proxies:
     path: /pgcfws-d7k
     headers:
       Host: snapp.matialz.ir
-- name: 🔰 @prrofile_purple (تلگرام) 36
+- name: 🔰 @prrofile_purple (تلگرام) 43
   type: vless
   server: 146.75.57.111
   port: 443
@@ -6171,7 +6406,7 @@ proxies:
   tls: true
   servername: thuk.huaweiyouxuan.com
   client-fingerprint: chrome
-- name: ✅@vmessprotocol 22
+- name: ✅@vmessprotocol 23
   type: vless
   server: 13.143.184.179
   port: 443
@@ -6312,7 +6547,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: grpc
-- name: ✅@vmessprotocol 23
+- name: ✅@vmessprotocol 24
   type: vless
   server: tun203.appii.ir
   port: 8022
@@ -6406,7 +6641,7 @@ proxies:
   reality-opts:
     public-key: I_pV36Nsi7y4EFSDPk6rcKG-VyJzFuf-bJtXEL_sFnM
     short-id: 625ca087
-- name: ✅@vmessprotocol 24
+- name: ✅@vmessprotocol 25
   type: vless
   server: 31.56.18.99
   port: 443
@@ -6657,7 +6892,7 @@ proxies:
     path: /playlist/blog/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
     headers:
       Host: hhh-73a.pages.dev
-- name: ✅@vmessprotocol 25
+- name: ✅@vmessprotocol 26
   type: vless
   server: 104.21.84.217
   port: 443
@@ -6720,7 +6955,7 @@ proxies:
     path: /rdfgtws
     headers:
       Host: vangoghhh.info
-- name: ✅@vmessprotocol 26
+- name: ✅@vmessprotocol 27
   type: vless
   server: 159.89.87.21
   port: 28190
@@ -6736,7 +6971,7 @@ proxies:
   reality-opts:
     public-key: ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno
     short-id: ''
-- name: ✅@vmessprotocol 27
+- name: ✅@vmessprotocol 28
   type: vless
   server: 159.89.87.21
   port: 28190
@@ -6834,7 +7069,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_7i.global.ssl.fastly.net.
-- name: ✅@vmessprotocol 28
+- name: ✅@vmessprotocol 29
   type: vless
   server: eaiz1gp3p9.tehranshoop.ir
   port: 4530
@@ -6849,7 +7084,7 @@ proxies:
     path: /
     headers:
       Host: Tunde.pasarguardspeed.ir
-- name: ✅@vmessprotocol 29
+- name: ✅@vmessprotocol 30
   type: vless
   server: 140.225.209.136
   port: 24443
@@ -7087,7 +7322,7 @@ proxies:
   reality-opts:
     public-key: 4CH3o5zOMcFNMbnwXnkAg0FFepmsc0QzhahXkUzb1ik
     short-id: d8c6b58bcbb0c323
-- name: ✅@vmessprotocol 30
+- name: ✅@vmessprotocol 31
   type: vless
   server: tr.subscriptionservice.ir
   port: 8443
@@ -7428,7 +7663,7 @@ proxies:
   reality-opts:
     public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
     short-id: 8cba9f8699227340
-- name: '[ 71'
+- name: '[ 80'
   type: vless
   server: nl2-cf.manicoder.ir
   port: 443
@@ -7603,7 +7838,7 @@ proxies:
   uuid: 2bc31b80-7870-47e2-b6d7-4358108c0646
   udp: true
   encryption: none
-- name: ✅@vmessprotocol 31
+- name: ✅@vmessprotocol 32
   type: vless
   server: 84.75.64.154
   port: 443
@@ -7627,7 +7862,7 @@ proxies:
   reality-opts:
     public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
     short-id: 3c32e1d148f1b29c
-- name: ✅@vmessprotocol 32
+- name: ✅@vmessprotocol 33
   type: vless
   server: 8d3887t.nl25.h1clayd.shop
   port: 443
@@ -7639,7 +7874,7 @@ proxies:
   reality-opts:
     public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
     short-id: 3c32e1d148f1b29c
-- name: ✅@vmessprotocol 33
+- name: ✅@vmessprotocol 34
   type: vless
   server: 8d3887t.nl25.h1clayd.shop
   port: 443
@@ -7679,7 +7914,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: grpc_08b4a2d2461731a70eb01bf2
-- name: ✅@vmessprotocol 34
+- name: ✅@vmessprotocol 35
   type: vless
   server: 2.28.112.108
   port: 443
@@ -7935,7 +8170,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: netmet-netmet-netmet-netmet-netmet-netmet-netmet-netmet-netmet-netmet-netmet-netmet-netmet-netmet-netmet-netmet-netmet-netmet-netmet-netmet-netmet-netmet-netmet-netmet-netmet-netmet-netmet-netmet-netmet-netmet-netmet-netmet-netmet
-- name: ✅@vmessprotocol 35
+- name: ✅@vmessprotocol 36
   type: vless
   server: 08027.sdwan.digitaldashcloud.com
   port: 5457
@@ -8082,7 +8317,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: grpc
-- name: '[ 72'
+- name: '[ 81'
   type: vless
   server: courage.shubnechkin.online
   port: 2083
@@ -8110,7 +8345,7 @@ proxies:
   reality-opts:
     public-key: dfP9ei-L4CpgvVZV6N6MzmFfkauXEntUPvPDUa5zBBo
     short-id: f08440638ec9f11b
-- name: 🔰 @prrofile_purple (تلگرام) 37
+- name: 🔰 @prrofile_purple (تلگرام) 44
   type: vless
   server: ipfaast1.kingmna.com
   port: 443
@@ -8122,7 +8357,7 @@ proxies:
   skip-cert-verify: false
   client-fingerprint: chrome
   network: xhttp
-- name: 🔰 @prrofile_purple (تلگرام) 38
+- name: 🔰 @prrofile_purple (تلگرام) 45
   type: vless
   server: ipfaast1.kingmna.com
   port: 443
@@ -8134,7 +8369,7 @@ proxies:
   skip-cert-verify: false
   client-fingerprint: chrome
   network: xhttp
-- name: 🔰 @prrofile_purple (تلگرام) 39
+- name: 🔰 @prrofile_purple (تلگرام) 46
   type: vless
   server: ipfaast1.kingmna.com
   port: 443
@@ -8146,7 +8381,7 @@ proxies:
   skip-cert-verify: false
   client-fingerprint: chrome
   network: xhttp
-- name: 🔰 @prrofile_purple (تلگرام) 40
+- name: 🔰 @prrofile_purple (تلگرام) 47
   type: vless
   server: ipfaast2.kingmna.com
   port: 443
@@ -8158,7 +8393,7 @@ proxies:
   skip-cert-verify: false
   client-fingerprint: chrome
   network: xhttp
-- name: 🔰 @prrofile_purple (تلگرام) 41
+- name: 🔰 @prrofile_purple (تلگرام) 48
   type: vless
   server: ipfaast3.kingmna.com
   port: 443
@@ -8170,7 +8405,7 @@ proxies:
   skip-cert-verify: false
   client-fingerprint: chrome
   network: xhttp
-- name: 🔰 @prrofile_purple (تلگرام) 42
+- name: 🔰 @prrofile_purple (تلگرام) 49
   type: vless
   server: ipfaast5.kingmna.com
   port: 443
@@ -8288,18 +8523,6 @@ proxies:
   skip-cert-verify: false
   client-fingerprint: chrome
   network: xhttp
-- name: ✅@vmessprotocol 36
-  type: vless
-  server: sos.zompen.ir
-  port: 2087
-  uuid: 3c100886-f0c3-49da-9b0d-626201511d35
-  udp: true
-  encryption: none
-  tls: true
-  servername: sos.zompen.ir
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: xhttp
 - name: ✅@vmessprotocol 37
   type: vless
   server: sos.zompen.ir
@@ -8312,7 +8535,19 @@ proxies:
   skip-cert-verify: false
   client-fingerprint: chrome
   network: xhttp
-- name: '[ 73'
+- name: ✅@vmessprotocol 38
+  type: vless
+  server: sos.zompen.ir
+  port: 2087
+  uuid: 3c100886-f0c3-49da-9b0d-626201511d35
+  udp: true
+  encryption: none
+  tls: true
+  servername: sos.zompen.ir
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: xhttp
+- name: '[ 82'
   type: vless
   server: sos.zompen.ir
   port: 2087
@@ -8781,6 +9016,20 @@ proxies:
   reality-opts:
     public-key: HPNJqCfsKAcp4uaZaAXmV6OGcPTWZkhm6vWxHFVXiB4
     short-id: '58'
+- name: filembad-199
+  type: vless
+  server: 185.113.10.135
+  port: 443
+  uuid: 427a9f06-9dfa-44e7-962e-30619ca8feae
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: g.co
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: HPNJqCfsKAcp4uaZaAXmV6OGcPTWZkhm6vWxHFVXiB4
+    short-id: '58'
 - name: 🌲12@oneclickvpnkeys
   type: vless
   server: 185.103.164.69
@@ -9005,7 +9254,21 @@ proxies:
   servername: 201.34.142.108
   client-fingerprint: chrome
   network: xhttp
-- name: ✅@vmessprotocol 38
+- name: ✅@vmessprotocol 39
+  type: vless
+  server: 94.241.172.107
+  port: 443
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  udp: true
+  encryption: none
+  tls: true
+  servername: 94.241.172.107
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  network: xhttp
+- name: '[ 83'
   type: vless
   server: 94.241.172.107
   port: 443
@@ -9078,7 +9341,7 @@ proxies:
     path: /
     headers:
       Host: hong2333.pages.dev
-- name: 🔰 @prrofile_purple (تلگرام) 43
+- name: 🔰 @prrofile_purple (تلگرام) 50
   type: vless
   server: p1real2.greewebservices.ir
   port: 1240
@@ -9091,7 +9354,7 @@ proxies:
   reality-opts:
     public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
     short-id: 9b60d3
-- name: 🔰 @prrofile_purple (تلگرام) 44
+- name: 🔰 @prrofile_purple (تلگرام) 51
   type: vless
   server: p1real4.greewebservices.ir
   port: 1260
@@ -9156,7 +9419,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: f90349a7ff1fc988bf3f07654ba096e4
-- name: '[ 74'
+- name: '[ 84'
   type: vless
   server: 15.204.97.216
   port: 23576
@@ -9184,7 +9447,7 @@ proxies:
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-- name: ✅@vmessprotocol 39
+- name: ✅@vmessprotocol 40
   type: vless
   server: 15.204.97.219
   port: 23576
@@ -9273,7 +9536,7 @@ proxies:
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-- name: '[ 75'
+- name: '[ 85'
   type: vless
   server: 51.158.206.26
   port: 23576
@@ -9355,7 +9618,7 @@ proxies:
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: ''
-- name: ✅@vmessprotocol 40
+- name: ✅@vmessprotocol 41
   type: vless
   server: 51.158.206.26
   port: 23576
@@ -9397,7 +9660,7 @@ proxies:
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-- name: ✅@vmessprotocol 41
+- name: ✅@vmessprotocol 42
   type: vless
   server: 51.158.206.26
   port: 23576
@@ -9425,7 +9688,7 @@ proxies:
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-- name: ✅@vmessprotocol 42
+- name: ✅@vmessprotocol 43
   type: vless
   server: 51.158.206.26
   port: 23576
@@ -9658,7 +9921,7 @@ proxies:
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-- name: ✅@vmessprotocol 43
+- name: ✅@vmessprotocol 44
   type: vless
   server: 51.158.206.34
   port: 23576
@@ -9685,7 +9948,7 @@ proxies:
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-- name: ✅@vmessprotocol 44
+- name: ✅@vmessprotocol 45
   type: vless
   server: 51.158.206.34
   port: 23576
@@ -9775,7 +10038,7 @@ proxies:
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-- name: 🔰 @prrofile_purple (تلگرام) 45
+- name: 🔰 @prrofile_purple (تلگرام) 52
   type: vless
   server: 51.158.206.98
   port: 23576
@@ -9978,7 +10241,7 @@ proxies:
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-- name: ✅@vmessprotocol 45
+- name: ✅@vmessprotocol 46
   type: vless
   server: 62.210.91.2
   port: 23576
@@ -9992,7 +10255,7 @@ proxies:
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-- name: ✅@vmessprotocol 46
+- name: ✅@vmessprotocol 47
   type: vless
   server: 62.210.91.2
   port: 23576
@@ -10411,7 +10674,7 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: ✅@vmessprotocol 47
+- name: ✅@vmessprotocol 48
   type: vless
   server: 130.193.35.57
   port: 9098
@@ -10819,7 +11082,7 @@ proxies:
   reality-opts:
     public-key: eQEO3iUl9dBOkYPnojmtLkOndKbv-P8ZbCjkU5oNNGI
     short-id: 10e8df4315515493
-- name: '[ 76'
+- name: '[ 86'
   type: vless
   server: irvn1-auto.pingyab.ir
   port: 443
@@ -10847,7 +11110,7 @@ proxies:
   alpn:
   - http/1.1
   client-fingerprint: chrome
-- name: 🔰 @prrofile_purple (تلگرام) 46
+- name: 🔰 @prrofile_purple (تلگرام) 53
   type: vless
   server: 89.125.13.161
   port: 8443
@@ -10965,7 +11228,7 @@ proxies:
     path: /Telegram,VPNCUSTOMIZE?ed=8443
     headers:
       Host: Join.VPNCUSTOMIZE.usa.speedtest.net.Naziitness.com
-- name: ✅@vmessprotocol 48
+- name: ✅@vmessprotocol 49
   type: vless
   server: rail-data.top
   port: 443
@@ -10979,7 +11242,7 @@ proxies:
   reality-opts:
     public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
     short-id: a8
-- name: 🔰 @prrofile_purple (تلگرام) 47
+- name: 🔰 @prrofile_purple (تلگرام) 54
   type: vless
   server: 199.232.78.160
   port: 443
@@ -10994,7 +11257,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) 48
+- name: 🔰 @prrofile_purple (تلگرام) 55
   type: vless
   server: wwww.qarvian.ir
   port: 443
@@ -11009,7 +11272,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) 49
+- name: 🔰 @prrofile_purple (تلگرام) 56
   type: vless
   server: wwww.qarvian.ir
   port: 443
@@ -11051,7 +11314,7 @@ proxies:
   reality-opts:
     public-key: T66pm2f_PN4Hya_A_5K0X1HQb717SUCODyoUO7Gk3Ws
     short-id: 9e
-- name: '[ 77'
+- name: '[ 87'
   type: vless
   server: 153.56.248.155
   port: 8080
@@ -11265,7 +11528,7 @@ proxies:
   reality-opts:
     public-key: wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg
     short-id: 98753667b2406829
-- name: '[ 78'
+- name: '[ 88'
   type: vless
   server: 185.121.179.122
   port: 443
@@ -11447,7 +11710,7 @@ proxies:
   reality-opts:
     public-key: wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg
     short-id: 98753667b2406829
-- name: 🔰 @prrofile_purple (تلگرام) 50
+- name: 🔰 @prrofile_purple (تلگرام) 57
   type: vless
   server: 146.75.59.186
   port: 443
@@ -11462,7 +11725,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) 51
+- name: 🔰 @prrofile_purple (تلگرام) 58
   type: vless
   server: 146.75.59.186
   port: 443
@@ -11477,7 +11740,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) 52
+- name: 🔰 @prrofile_purple (تلگرام) 59
   type: vless
   server: 199.232.78.159
   port: 443
@@ -11492,7 +11755,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_8i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) 53
+- name: 🔰 @prrofile_purple (تلگرام) 60
   type: vless
   server: 199.232.78.159
   port: 443
@@ -11507,7 +11770,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) 54
+- name: 🔰 @prrofile_purple (تلگرام) 61
   type: vless
   server: 199.232.78.159
   port: 443
@@ -11522,7 +11785,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_8i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) 55
+- name: 🔰 @prrofile_purple (تلگرام) 62
   type: vless
   server: 199.232.78.160
   port: 443
@@ -11537,7 +11800,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) 56
+- name: 🔰 @prrofile_purple (تلگرام) 63
   type: vless
   server: 199.232.78.160
   port: 443
@@ -11552,6 +11815,19 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net.
+- name: canfingV2rayNG-249
+  type: vless
+  server: 31.76.19.245
+  port: 24445
+  uuid: 64f59576-d568-4ef5-a041-83aad7f48f99
+  udp: true
+  encryption: none
+  tls: true
+  servername: www.microsoft.com
+  reality-opts:
+    public-key: RNizoSeyTZa_4I0s2AxO651rITsFVK9BoAA9fvOorXA
+    short-id: 5643afdd2793a08c
+  network: xhttp
 - name: 🧭72@oneclickvpnkeys
   type: vless
   server: 142.214.215.218
@@ -11593,7 +11869,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: '[ 79'
+- name: '[ 89'
   type: vless
   server: 147.90.31.25
   port: 52014
@@ -12018,7 +12294,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: '[ 80'
+- name: '[ 90'
   type: vless
   server: 176.116.34.7
   port: 52014
@@ -12031,7 +12307,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: ✅@vmessprotocol 49
+- name: ✅@vmessprotocol 50
   type: vless
   server: 178.208.186.7
   port: 52014
@@ -12109,7 +12385,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: ✅@vmessprotocol 50
+- name: ✅@vmessprotocol 51
   type: vless
   server: 178.83.150.7
   port: 52014
@@ -12231,7 +12507,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: ✅@vmessprotocol 51
+- name: ✅@vmessprotocol 52
   type: vless
   server: 178.93.212.142
   port: 52014
@@ -12245,7 +12521,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: '[ 81'
+- name: '[ 91'
   type: vless
   server: 178.93.212.142
   port: 52014
@@ -12406,7 +12682,21 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: '[ 82'
+- name: Tel@V2rayng_Fast 🇦🇷
+  type: vless
+  server: 185.164.175.115
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: '[ 92'
   type: vless
   server: 185.164.175.115
   port: 52014
@@ -12448,7 +12738,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: ✅@vmessprotocol 52
+- name: ✅@vmessprotocol 53
   type: vless
   server: 185.164.175.52
   port: 52014
@@ -12530,7 +12820,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: ✅@vmessprotocol 53
+- name: ✅@vmessprotocol 54
   type: vless
   server: 186.241.190.16
   port: 52014
@@ -12584,7 +12874,49 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: '[ 83'
+- name: ✅@vmessprotocol 55
+  type: vless
+  server: 188.191.111.37
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: '[ 93'
+  type: vless
+  server: 188.191.111.37
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: filembad-276
+  type: vless
+  server: 188.191.111.37
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: '[ 94'
   type: vless
   server: 188.191.111.47
   port: 52014
@@ -12597,7 +12929,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: ✅@vmessprotocol 54
+- name: ✅@vmessprotocol 56
   type: vless
   server: 194.45.47.7
   port: 52014
@@ -12625,7 +12957,21 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: ✅@vmessprotocol 55
+- name: Tel@V2rayng_Fast 🇲🇽 3
+  type: vless
+  server: 202.50.253.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: ✅@vmessprotocol 57
   type: vless
   server: 212.135.82.7
   port: 52014
@@ -12677,7 +13023,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: ✅@vmessprotocol 56
+- name: ✅@vmessprotocol 58
   type: vless
   server: 212.60.154.7
   port: 52014
@@ -12796,7 +13142,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: ✅@vmessprotocol 57
+- name: ✅@vmessprotocol 59
   type: vless
   server: 217.217.212.43
   port: 52014
@@ -12904,6 +13250,34 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+- name: ✅@vmessprotocol 60
+  type: vless
+  server: 45.43.206.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: '[ 95'
+  type: vless
+  server: 45.43.206.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - name: 🌲61@oneclickvpnkeys
   type: vless
   server: 45.86.51.7
@@ -12970,7 +13344,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: '[ 84'
+- name: '[ 96'
   type: vless
   server: 66.163.122.94
   port: 52014
@@ -12980,6 +13354,34 @@ proxies:
   tls: true
   servername: cloudflare.com
   client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: ✅@vmessprotocol 61
+  type: vless
+  server: 76.9.109.52
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: '[ 97'
+  type: vless
+  server: 76.9.109.52
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
@@ -13009,7 +13411,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: ✅@vmessprotocol 58
+- name: ✅@vmessprotocol 62
   type: vless
   server: 79.127.141.110
   port: 52014
@@ -13164,7 +13566,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: ✅@vmessprotocol 59
+- name: ✅@vmessprotocol 63
   type: vless
   server: 80.174.120.7
   port: 52014
@@ -13178,7 +13580,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: '[ 85'
+- name: '[ 98'
   type: vless
   server: 80.174.120.7
   port: 52014
@@ -13301,6 +13703,20 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+- name: filembad-295
+  type: vless
+  server: 82.153.233.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - name: lrnbymaa 65
   type: vless
   server: 82.153.62.16
@@ -13342,7 +13758,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: ✅@vmessprotocol 60
+- name: ✅@vmessprotocol 64
   type: vless
   server: 82.153.62.188
   port: 52014
@@ -13382,7 +13798,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: '[ 86'
+- name: '[ 99'
   type: vless
   server: 82.153.62.25
   port: 52014
@@ -13396,7 +13812,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: ✅@vmessprotocol 61
+- name: ✅@vmessprotocol 65
   type: vless
   server: 82.153.62.25
   port: 52014
@@ -13595,7 +14011,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: ✅@vmessprotocol 62
+- name: ✅@vmessprotocol 66
   type: vless
   server: 87.86.208.7
   port: 52014
@@ -13611,6 +14027,47 @@ proxies:
 - name: ⛳5@oneclickvpnkeys
   type: vless
   server: 87.86.210.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: ✅@vmessprotocol 67
+  type: vless
+  server: 89.40.166.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: '[ 100'
+  type: vless
+  server: 89.40.166.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🧭98@oneclickvpnkeys
+  type: vless
+  server: 92.113.194.16
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -13683,7 +14140,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: '[ 87'
+- name: Tel@V2rayng_Fast 🇦🇷 2
   type: vless
   server: 95.155.131.70
   port: 52014
@@ -13697,7 +14154,21 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: '[ 88'
+- name: '[ 101'
+  type: vless
+  server: 95.155.131.70
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: '[ 102'
   type: vless
   server: 95.155.131.88
   port: 52014
@@ -13711,6 +14182,19 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+- name: 🧭91@oneclickvpnkeys
+  type: vless
+  server: 95.173.217.120
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - name: 🔺93@oneclickvpnkeys
   type: vless
   server: 95.177.109.35
@@ -13721,6 +14205,20 @@ proxies:
   encryption: none
   tls: true
   servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: filembad-330
+  type: vless
+  server: leviko-be1683.shopingggg.ir
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
@@ -13738,7 +14236,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: '[ 89'
+- name: '[ 103'
   type: vless
   server: leviko-it5711.shopingggg.ir
   port: 52014
@@ -13752,7 +14250,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: ✅@vmessprotocol 63
+- name: ✅@vmessprotocol 68
   type: vless
   server: leviko-it5711.shopingggg.ir
   port: 52014
@@ -13892,7 +14390,7 @@ proxies:
   uuid: 68b8dc4e-2bba-4ae5-86c8-3391becdb9cf
   udp: true
   encryption: none
-- name: ✅@vmessprotocol 64
+- name: ✅@vmessprotocol 69
   type: vless
   server: 87.107.206.205
   port: 5080
@@ -14109,7 +14607,18 @@ proxies:
   skip-cert-verify: false
   client-fingerprint: firefox
   network: xhttp
-- name: 🔰 @prrofile_purple (تلگرام) 57
+- name: '[ 104'
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  encryption: none
+  tls: true
+  servername: pl2.omgcloud.ru
+  client-fingerprint: chrome
+  network: grpc
+- name: 🔰 @prrofile_purple (تلگرام) 64
   type: vless
   server: 48.102.142.231
   port: 443
@@ -14123,7 +14632,7 @@ proxies:
   reality-opts:
     public-key: zRVSRinqebogFvlL5GWcaYfLlKGueXknigEI-f-tKAI
     short-id: d82c4b67f9a13e5c
-- name: ✅@vmessprotocol 65
+- name: ✅@vmessprotocol 70
   type: vless
   server: 45.76.249.222
   port: 2053
@@ -14256,7 +14765,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 9d0812dacc59
-- name: 🔰 @prrofile_purple (تلگرام) 58
+- name: 🔰 @prrofile_purple (تلگرام) 65
   type: vless
   server: 146.75.59.186
   port: 443
@@ -14271,7 +14780,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) 59
+- name: 🔰 @prrofile_purple (تلگرام) 66
   type: vless
   server: wwww.qarvian.ir
   port: 443
@@ -14286,7 +14795,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) 60
+- name: 🔰 @prrofile_purple (تلگرام) 67
   type: vless
   server: wwww.qarvian.ir
   port: 443
@@ -14346,7 +14855,7 @@ proxies:
   uuid: 7b6eca4c-44ae-40c6-973a-4e3b29d30803
   udp: true
   encryption: none
-- name: '[ 90'
+- name: '[ 105'
   type: vless
   server: 5b1884b0c7.xorvia.ir
   port: 443
@@ -14360,7 +14869,7 @@ proxies:
   - h2
   - http/1.1
   client-fingerprint: chrome
-- name: ✅@vmessprotocol 66
+- name: ✅@vmessprotocol 71
   type: vless
   server: 9e20f9103865.salzivo.ir
   port: 2098
@@ -14368,7 +14877,7 @@ proxies:
   udp: true
   flow: xtls-rprx-vision
   encryption: mlkem768x25519plus.native.0rtt.JBAnrhgv9i6yGHIxvWeqZ1a_Z46vVN7pYiRxRfkeC1M
-- name: '[ 91'
+- name: '[ 106'
   type: vless
   server: fa4fa90a22.xorvia.ir
   port: 443
@@ -14382,7 +14891,7 @@ proxies:
   - h2
   - http/1.1
   client-fingerprint: chrome
-- name: ✅@vmessprotocol 67
+- name: ✅@vmessprotocol 72
   type: vless
   server: 714b03401f10.salzivo.ir
   port: 443
@@ -14424,7 +14933,7 @@ proxies:
   reality-opts:
     public-key: 8s16vF0bPYQ4ckXbr0OlKCxFFCORbim7vhWgq2sSmWg
     short-id: 3e591c3ffcaf1404
-- name: ✅@vmessprotocol 68
+- name: ✅@vmessprotocol 73
   type: vless
   server: 9e20f9103865.salzivo.ir
   port: 2093
@@ -14432,7 +14941,7 @@ proxies:
   udp: true
   flow: xtls-rprx-vision
   encryption: mlkem768x25519plus.native.0rtt.JBAnrhgv9i6yGHIxvWeqZ1a_Z46vVN7pYiRxRfkeC1M
-- name: ✅@vmessprotocol 69
+- name: ✅@vmessprotocol 74
   type: vless
   server: 9e20f9103865.salzivo.ir
   port: 2096
@@ -14453,7 +14962,7 @@ proxies:
   reality-opts:
     public-key: FtcYfXkdV1DuKXGGbG_UbJmyq1Pf1skJ_0g3DIOZARU
     short-id: 2f259235
-- name: ✅@vmessprotocol 70
+- name: ✅@vmessprotocol 75
   type: vless
   server: 43.165.5.27
   port: 443
@@ -14467,7 +14976,7 @@ proxies:
   reality-opts:
     public-key: FtcYfXkdV1DuKXGGbG_UbJmyq1Pf1skJ_0g3DIOZARU
     short-id: 2f259235
-- name: 🔰 @prrofile_purple (تلگرام) 61
+- name: 🔰 @prrofile_purple (تلگرام) 68
   type: vless
   server: areal5.greewebservices.ir
   port: 5455
@@ -14740,7 +15249,21 @@ proxies:
   reality-opts:
     public-key: VipZwLaadvfQx9wOY2H7YdTInaxy51QW56Bmfe2KQ24
     short-id: 946d06b6b1377d54
-- name: '[ 92'
+- name: canfingV2rayNG-357
+  type: vless
+  server: 195.123.221.36
+  port: 443
+  uuid: 81cd8b38-b317-486b-a69c-2f826a37554e
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: VipZwLaadvfQx9wOY2H7YdTInaxy51QW56Bmfe2KQ24
+    short-id: 946d06b6b1377d54
+- name: '[ 107'
   type: vless
   server: 185.21.9.36
   port: 443
@@ -14798,7 +15321,7 @@ proxies:
     path: /Telegram,VPNCUSTOMIZE?ed=2480
     headers:
       Host: Join.VPNCUSTOMIZE.www.speedtest.net.Naziitness.com
-- name: 🔰 @prrofile_purple (تلگرام) 62
+- name: 🔰 @prrofile_purple (تلگرام) 69
   type: vless
   server: 199.232.78.159
   port: 443
@@ -15021,7 +15544,7 @@ proxies:
   reality-opts:
     public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
     short-id: 0b7a02ad3ef5b4e3
-- name: '[ 93'
+- name: '[ 108'
   type: vless
   server: p11real1.greewebservices.ir
   port: 1020
@@ -15111,7 +15634,7 @@ proxies:
   reality-opts:
     public-key: c00UqbEvKwmOxuFrUDwtDUc_pkaSWIJdnNB9oR4j_WU
     short-id: c9de415d4fbfe49f
-- name: ✅@vmessprotocol 71
+- name: ✅@vmessprotocol 76
   type: vless
   server: 62.60.239.64
   port: 443
@@ -15125,7 +15648,21 @@ proxies:
   reality-opts:
     public-key: Lt3GnE-zQF-EY4k041mX1Dk0CF0MaAF7Z8IvdoynpFE
     short-id: 702d9123b1ff57d9
-- name: '[ 94'
+- name: filembad-371
+  type: vless
+  server: 62.60.239.64
+  port: 443
+  uuid: 8be01479-c393-53a3-aa52-2793f97f54cc
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Lt3GnE-zQF-EY4k041mX1Dk0CF0MaAF7Z8IvdoynpFE
+    short-id: 702d9123b1ff57d9
+- name: '[ 109'
   type: vless
   server: 62.60.239.64
   port: 443
@@ -15216,7 +15753,7 @@ proxies:
   uuid: 8dcb7893-9191-4c71-b92a-4c3e52142030
   udp: true
   encryption: none
-- name: ✅@vmessprotocol 72
+- name: ✅@vmessprotocol 77
   type: vless
   server: panel.jorvexo.ir
   port: 1152
@@ -15258,7 +15795,7 @@ proxies:
     path: /
     headers:
       Host: vl.hongkong6.qzz.io
-- name: 🔰 @prrofile_purple (تلگرام) 63
+- name: 🔰 @prrofile_purple (تلگرام) 70
   type: vless
   server: 89.110.64.15
   port: 443
@@ -15338,7 +15875,7 @@ proxies:
   reality-opts:
     public-key: epgveXEcUs0sbs4jV_1KldTkZGnWUHfMKcs0XNyP41Y
     short-id: a1b2c3d4
-- name: 🔰 @prrofile_purple (تلگرام) 64
+- name: 🔰 @prrofile_purple (تلگرام) 71
   type: vless
   server: 132.243.242.115
   port: 9543
@@ -15352,7 +15889,7 @@ proxies:
   reality-opts:
     public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
     short-id: 123abcdf
-- name: 🔰 @prrofile_purple (تلگرام) 65
+- name: 🔰 @prrofile_purple (تلگرام) 72
   type: vless
   server: ytsdnol.localip.ir
   port: 2087
@@ -15582,7 +16119,7 @@ proxies:
   - h2
   client-fingerprint: chrome
   network: xhttp
-- name: ✅@vmessprotocol 73
+- name: ✅@vmessprotocol 78
   type: vless
   server: o9rsajhx.zibayeman.com
   port: 8443
@@ -15722,7 +16259,7 @@ proxies:
   reality-opts:
     public-key: 2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw
     short-id: c0129ed0f372d951
-- name: ✅@vmessprotocol 74
+- name: ✅@vmessprotocol 79
   type: vless
   server: 144.31.171.12
   port: 443
@@ -15734,7 +16271,19 @@ proxies:
   skip-cert-verify: true
   client-fingerprint: firefox
   network: grpc
-- name: ✅@vmessprotocol 75
+- name: '[ 110'
+  type: vless
+  server: 144.31.171.12
+  port: 443
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  udp: true
+  encryption: none
+  tls: true
+  servername: pl2.omgcloud.ru
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  network: grpc
+- name: ✅@vmessprotocol 80
   type: vless
   server: 144.31.171.12
   port: 443
@@ -15882,14 +16431,14 @@ proxies:
   reality-opts:
     public-key: bdfd_LB5pYNEg8uYGOikTbAiGnRcvdla0EG5jr99gR0
     short-id: '02'
-- name: 🔰 @prrofile_purple (تلگرام) 66
+- name: 🔰 @prrofile_purple (تلگرام) 73
   type: vless
   server: img.tworiverssoftware.com
   port: 4750
   uuid: T@ELEGRAM-ID-conf0088
   udp: true
   encryption: mlkem768x25519plus.native.0rtt.F16BDVVPNI0K_Af1I1LSSbMdxHP1rQdiaLeYu4SuxjM
-- name: 🔰 @prrofile_purple (تلگرام) 67
+- name: 🔰 @prrofile_purple (تلگرام) 74
   type: vless
   server: img.tworiverssoftware.com
   port: 4751
@@ -15901,7 +16450,7 @@ proxies:
     path: /
     headers:
       Host: vivace.ma
-- name: 🔰 @prrofile_purple (تلگرام) 68
+- name: 🔰 @prrofile_purple (تلگرام) 75
   type: vless
   server: img.tworiverssoftware.com
   port: 4752
@@ -15909,7 +16458,7 @@ proxies:
   udp: true
   encryption: mlkem768x25519plus.native.0rtt.idFglD9TYvEACDpI3rP1mXxOSD9FAE8L6sA3SIPuRHg
   network: httpupgrade
-- name: 🔰 @prrofile_purple (تلگرام) 69
+- name: 🔰 @prrofile_purple (تلگرام) 76
   type: vless
   server: img.tworiverssoftware.com
   port: 4753
@@ -15917,7 +16466,7 @@ proxies:
   udp: true
   encryption: mlkem768x25519plus.native.0rtt.wLU04bP1y7Kjlic_TAgeEHtmMVo9CEtnD3fonzQlfiw
   network: xhttp
-- name: 🔰 @prrofile_purple (تلگرام) 70
+- name: 🔰 @prrofile_purple (تلگرام) 77
   type: vless
   server: img.tworiverssoftware.com
   port: 4754
@@ -15968,7 +16517,7 @@ proxies:
   reality-opts:
     public-key: -YTGWg5DjsLDyaDfr1D83kiUK22LVcrK3yC53lqqigs
     short-id: feedbacc
-- name: 🔰 @prrofile_purple (تلگرام) 71
+- name: 🔰 @prrofile_purple (تلگرام) 78
   type: vless
   server: tg.riotvpn.eu
   port: 443
@@ -15992,7 +16541,7 @@ proxies:
     path: /
     headers:
       Host: amm4.avenflow.ir
-- name: 🔰 @prrofile_purple (تلگرام) 72
+- name: 🔰 @prrofile_purple (تلگرام) 79
   type: vless
   server: 84.32.209.118
   port: 443
@@ -16114,7 +16663,7 @@ proxies:
   reality-opts:
     public-key: Y9-Xg92WhG5BSqYuANSeWCW8dmaZyUMVXvt_pC9hoVQ
     short-id: ''
-- name: ✅@vmessprotocol 76
+- name: ✅@vmessprotocol 81
   type: vless
   server: 162.159.234.3
   port: 443
@@ -16324,7 +16873,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-- name: '[ 95'
+- name: '[ 111'
   type: vless
   server: shopm.mobile-signal.sbs
   port: 2021
@@ -16456,7 +17005,7 @@ proxies:
   tls: true
   servername: r1.mizulina.top
   client-fingerprint: edge
-- name: 🔰 @prrofile_purple (تلگرام) 73
+- name: 🔰 @prrofile_purple (تلگرام) 80
   type: vless
   server: 146.75.59.186
   port: 443
@@ -16522,7 +17071,7 @@ proxies:
   port: 43035
   uuid: b37bc820-b959-4811-a0a1-27d319a22d7d
   udp: true
-- name: 🔰 @prrofile_purple (تلگرام) 74
+- name: 🔰 @prrofile_purple (تلگرام) 81
   type: vless
   server: vip.black-tuunel.shop
   port: 10443
@@ -16536,7 +17085,7 @@ proxies:
     public-key: mdEF9IP_UQ5qCsuQsjNcbd9CdrpcGNgrZjnZu0vQYzc
     short-id: 56d15f0baa015ea9
   network: xhttp
-- name: 🔰 @prrofile_purple (تلگرام) 75
+- name: 🔰 @prrofile_purple (تلگرام) 82
   type: vless
   server: vip.black-tuunel.shop
   port: 443
@@ -16579,7 +17128,7 @@ proxies:
     public-key: r753xovnUQvFw0toamiB3UsmgR33o8SXswOK_HrKrmU
     short-id: 886cff912766c2d1
   network: xhttp
-- name: 🔰 @prrofile_purple (تلگرام) 76
+- name: 🔰 @prrofile_purple (تلگرام) 83
   type: vless
   server: login.arakphone.ir
   port: 9742
@@ -16593,6 +17142,22 @@ proxies:
   reality-opts:
     public-key: 9vk1BvnZqHWrUlnzhW1YaVMXc1XJDnLYxvcyokwOUWU
     short-id: 714b998e91fb2476
+- name: canfingV2rayNG-402
+  type: vless
+  server: 185.16.110.62
+  port: 443
+  uuid: b538377e-c372-414d-bd02-becfed21852f
+  udp: true
+  encryption: none
+  tls: true
+  servername: shazam.wbciran.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /usiHjIz
+    headers:
+      Host: shazam.wbciran.com
 - name: filembad-411
   type: vless
   server: tajomk.co.uk
@@ -16690,7 +17255,7 @@ proxies:
   reality-opts:
     public-key: pISrtG3eTNL7VEm6BWP3BWIl8Dge2RLYeldLIcFBZRc
     short-id: 3c2ce32167a04e03
-- name: 🔰 @prrofile_purple (تلگرام) 77
+- name: 🔰 @prrofile_purple (تلگرام) 84
   type: vless
   server: 146.75.57.238
   port: 443
@@ -16704,7 +17269,7 @@ proxies:
   - h2
   client-fingerprint: chrome
   network: xhttp
-- name: 🔰 @prrofile_purple (تلگرام) 78
+- name: 🔰 @prrofile_purple (تلگرام) 85
   type: vless
   server: 199.232.20.113
   port: 443
@@ -17042,7 +17607,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: m7.lionets.nl
-- name: ✅@vmessprotocol 77
+- name: ✅@vmessprotocol 82
   type: vless
   server: 104.16.117.43
   port: 2083
@@ -17074,7 +17639,7 @@ proxies:
     path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
       Host: site.check-looks.space
-- name: ✅@vmessprotocol 78
+- name: ✅@vmessprotocol 83
   type: vless
   server: 104.17.138.33
   port: 2083
@@ -17122,7 +17687,7 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: ✅@vmessprotocol 79
+- name: ✅@vmessprotocol 84
   type: vless
   server: 104.17.138.33
   port: 2083
@@ -17138,7 +17703,7 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: ✅@vmessprotocol 80
+- name: ✅@vmessprotocol 85
   type: vless
   server: 104.17.139.193
   port: 2083
@@ -17201,7 +17766,7 @@ proxies:
     path: /?TELEGRAM--@MTMVPN--@MTMVPN--@MTMVPN--@MTMVPN?ed=2560
     headers:
       Host: site.check-looks.space
-- name: ✅@vmessprotocol 81
+- name: ✅@vmessprotocol 86
   type: vless
   server: 104.17.145.43
   port: 2083
@@ -17216,7 +17781,7 @@ proxies:
     path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
       Host: site.check-looks.space
-- name: ✅@vmessprotocol 82
+- name: ✅@vmessprotocol 87
   type: vless
   server: 104.17.157.48
   port: 2083
@@ -17279,7 +17844,7 @@ proxies:
     path: /?TELEGRAM--@MTMVPN--@MTMVPN--@mtmvpn--@MTMVPN?ed=512
     headers:
       Host: site.check-looks.space
-- name: ✅@vmessprotocol 83
+- name: ✅@vmessprotocol 88
   type: vless
   server: 104.26.14.111
   port: 2083
@@ -17292,6 +17857,22 @@ proxies:
   network: ws
   ws-opts:
     path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2048
+    headers:
+      Host: site.check-looks.space
+- name: canfingV2rayNG-409
+  type: vless
+  server: 162.159.152.118
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  encryption: none
+  tls: true
+  servername: site.check-looks.space
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
       Host: site.check-looks.space
 - name: '@V2rayNGVPN > کانفیگ رایگان 49'
@@ -17358,7 +17939,7 @@ proxies:
     path: /?TELEGRAM--mtmvpn--MTMVPN--mtmvpn--MTMVPN?ed=2560
     headers:
       Host: site.check-looks.space
-- name: ✅@vmessprotocol 84
+- name: ✅@vmessprotocol 89
   type: vless
   server: 185.193.30.94
   port: 2083
@@ -17476,7 +18057,7 @@ proxies:
   - h2
   client-fingerprint: chrome
   network: xhttp
-- name: '[ 96'
+- name: '[ 112'
   type: vless
   server: client0.ryne-x.ir
   port: 2095
@@ -17850,7 +18431,7 @@ proxies:
   reality-opts:
     public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
     short-id: 3cbc3d737fb9c4af
-- name: ✅@vmessprotocol 85
+- name: ✅@vmessprotocol 90
   type: vless
   server: 92.118.206.218
   port: 8443
@@ -17863,7 +18444,7 @@ proxies:
   reality-opts:
     public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
     short-id: 3cbc3d737fb9c4af
-- name: '[ 97'
+- name: '[ 113'
   type: vless
   server: 92.118.206.218
   port: 8443
@@ -18135,7 +18716,7 @@ proxies:
     path: /
     headers:
       Host: hetzner-4.access.name.ng
-- name: 🔰 @prrofile_purple (تلگرام) 79
+- name: 🔰 @prrofile_purple (تلگرام) 86
   type: vless
   server: 146.75.59.186
   port: 443
@@ -18150,7 +18731,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) 80
+- name: 🔰 @prrofile_purple (تلگرام) 87
   type: vless
   server: 199.232.78.159
   port: 443
@@ -18165,7 +18746,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_8i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) 81
+- name: 🔰 @prrofile_purple (تلگرام) 88
   type: vless
   server: 199.232.78.160
   port: 443
@@ -18180,7 +18761,7 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net.
-- name: 🔰 @prrofile_purple (تلگرام) 82
+- name: 🔰 @prrofile_purple (تلگرام) 89
   type: vless
   server: wwww.qarvian.ir
   port: 443
@@ -18195,6 +18776,34 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_7i.global.ssl.fastly.net.
+- name: '[ 114'
+  type: vless
+  server: vpnosiris-id-2.avngshop.ir
+  port: 443
+  uuid: cd0d1603-c3c7-9d80-3f3b-da4e20facd55
+  udp: true
+  encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
+  tls: true
+  servername: office.net
+  skip-cert-verify: false
+  alpn:
+  - h2
+  client-fingerprint: chrome
+  network: xhttp
+- name: '[ 115'
+  type: vless
+  server: vpnosiris-id-3.avngshop.ir
+  port: 443
+  uuid: cd0d1603-c3c7-9d80-3f3b-da4e20facd55
+  udp: true
+  encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
+  tls: true
+  servername: office.net
+  skip-cert-verify: false
+  alpn:
+  - h2
+  client-fingerprint: chrome
+  network: xhttp
 - name: YFZ QQQ @Outline_Vpn
   type: vless
   server: cdn.vsida.ir
@@ -18247,7 +18856,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 5b79e8a94241
-- name: ✅@vmessprotocol 86
+- name: ✅@vmessprotocol 91
   type: vless
   server: 164.37.224.51
   port: 443
@@ -18303,7 +18912,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 5b79e8a94241
-- name: '[ 98'
+- name: '[ 116'
   type: vless
   server: 194.238.79.86
   port: 443
@@ -18513,7 +19122,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 7d5abcd7d8a1
-- name: ✅@vmessprotocol 87
+- name: ✅@vmessprotocol 92
   type: vless
   server: pro.trapxan.ir
   port: 2087
@@ -18528,7 +19137,7 @@ proxies:
   - h3
   client-fingerprint: firefox
   network: xhttp
-- name: '[ 99'
+- name: '[ 117'
   type: vless
   server: pro.trapxan.ir
   port: 2087
@@ -18542,6 +19151,20 @@ proxies:
   - http/1.1
   - h3
   client-fingerprint: firefox
+  network: xhttp
+- name: '[ 118'
+  type: vless
+  server: 85.208.69.43
+  port: 33055
+  uuid: ce8faf30-b1d6-4a53-95a0-8520dc609db3
+  udp: true
+  encryption: none
+  tls: true
+  servername: yandex.ru
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo
+    short-id: '77'
   network: xhttp
 - name: YFZ 697 @Outline_Vpn
   type: vless
@@ -18568,7 +19191,7 @@ proxies:
   reality-opts:
     public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
     short-id: 67ece882d65d0f1a
-- name: '[ 100'
+- name: '[ 119'
   type: vless
   server: 45.38.143.210
   port: 30584
@@ -18863,7 +19486,7 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: 🔰 @prrofile_purple (تلگرام) 83
+- name: 🔰 @prrofile_purple (تلگرام) 90
   type: vless
   server: tun2.w-ert.org
   port: 40285
@@ -18899,7 +19522,7 @@ proxies:
   reality-opts:
     public-key: 9fipKZKuS48mm-xNzPjROF3RX7zHU6frSZUGOEc6OR4
     short-id: '8341'
-- name: 🔰 @prrofile_purple (تلگرام) 84
+- name: 🔰 @prrofile_purple (تلگرام) 91
   type: vless
   server: 169.40.42.104
   port: 443
@@ -18926,7 +19549,7 @@ proxies:
   reality-opts:
     public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
     short-id: c39cc7310a
-- name: 🔰 @prrofile_purple (تلگرام) 85
+- name: 🔰 @prrofile_purple (تلگرام) 92
   type: vless
   server: leviko-us2858.shopingggg.ir
   port: 443
@@ -18980,7 +19603,7 @@ proxies:
   reality-opts:
     public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
     short-id: 8c5d1aac44870976
-- name: '[ 101'
+- name: '[ 120'
   type: vless
   server: dl.bluemusic.us.ci
   port: 443
@@ -19084,7 +19707,7 @@ proxies:
     path: /
     headers:
       Host: s14.sg-forum.info
-- name: 🔰 @prrofile_purple (تلگرام) 86
+- name: 🔰 @prrofile_purple (تلگرام) 93
   type: vless
   server: 95.216.182.174
   port: 443
@@ -19098,7 +19721,7 @@ proxies:
   reality-opts:
     public-key: K5KIrQJZH83V1G9MUOYlNy24_4Ntg8U_ngt5p7_EMFc
     short-id: 29b55f87
-- name: '[ 102'
+- name: '[ 121'
   type: vless
   server: 176.117.107.194
   port: 443
@@ -19212,7 +19835,7 @@ proxies:
   reality-opts:
     public-key: GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs
     short-id: 15affa0af66dfc79
-- name: ✅@vmessprotocol 88
+- name: ✅@vmessprotocol 93
   type: vless
   server: 45.86.61.133
   port: 443
@@ -19240,7 +19863,7 @@ proxies:
   reality-opts:
     public-key: TWKsF252ypkqpa4QmJzHES3QPiHnN0vzimjpM_rnWz8
     short-id: ''
-- name: 🔰 @prrofile_purple (تلگرام) 87
+- name: 🔰 @prrofile_purple (تلگرام) 94
   type: vless
   server: render.com
   port: 443
@@ -19316,7 +19939,7 @@ proxies:
   reality-opts:
     public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
     short-id: 158e0d07275f5969
-- name: '[ 103'
+- name: '[ 122'
   type: vless
   server: 91.98.98.152
   port: 443
@@ -19462,7 +20085,7 @@ proxies:
   reality-opts:
     public-key: f25sygANXTpzdc9YPCwkggwSmm3piA3BluSeHdfG-hg
     short-id: ''
-- name: ✅@vmessprotocol 89
+- name: ✅@vmessprotocol 94
   type: vless
   server: 13.135.160.74
   port: 22223
@@ -19560,7 +20183,7 @@ proxies:
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: ✅@vmessprotocol 90
+- name: ✅@vmessprotocol 95
   type: vless
   server: 13.37.177.182
   port: 22223
@@ -19644,6 +20267,27 @@ proxies:
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
+- name: (S104) 5
+  type: vless
+  server: 13.39.43.128
+  port: 22222
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+  udp: true
+  encryption: none
+- name: OurChannel 9
+  type: vless
+  server: 13.39.43.128
+  port: 22223
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+  udp: true
+  encryption: none
+- name: '@VlessConfig 9'
+  type: vless
+  server: 13.39.43.128
+  port: 22224
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+  udp: true
+  encryption: none
 - name: (S103) 4
   type: vless
   server: 13.39.9.5
@@ -19651,14 +20295,14 @@ proxies:
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: OurChannel 9
+- name: OurChannel 10
   type: vless
   server: 13.39.9.5
   port: 22223
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: '@VlessConfig 9'
+- name: '@VlessConfig 10'
   type: vless
   server: 13.39.9.5
   port: 22224
@@ -19672,14 +20316,14 @@ proxies:
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: OurChannel 10
+- name: OurChannel 11
   type: vless
   server: 13.43.163.32
   port: 22223
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: '@VlessConfig 10'
+- name: '@VlessConfig 11'
   type: vless
   server: 13.43.163.32
   port: 22224
@@ -19693,14 +20337,14 @@ proxies:
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: ✅@vmessprotocol 91
+- name: ✅@vmessprotocol 96
   type: vless
   server: 13.43.165.30
   port: 22223
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: OurChannel 11
+- name: OurChannel 12
   type: vless
   server: 13.43.165.30
   port: 22223
@@ -19714,7 +20358,7 @@ proxies:
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: '@VlessConfig 11'
+- name: '@VlessConfig 12'
   type: vless
   server: 13.43.165.30
   port: 22224
@@ -19728,49 +20372,49 @@ proxies:
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: OurChannel 12
-  type: vless
-  server: 15.188.163.195
-  port: 22223
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-  udp: true
-  encryption: none
-- name: '@VlessConfig 12'
-  type: vless
-  server: 15.188.163.195
-  port: 22224
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-  udp: true
-  encryption: none
-- name: (S104) 5
-  type: vless
-  server: 15.188.244.152
-  port: 22222
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-  udp: true
-  encryption: none
-- name: ✅@vmessprotocol 92
-  type: vless
-  server: 15.188.244.152
-  port: 22223
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-  udp: true
-  encryption: none
 - name: OurChannel 13
   type: vless
-  server: 15.188.244.152
+  server: 15.188.163.195
   port: 22223
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
 - name: '@VlessConfig 13'
   type: vless
+  server: 15.188.163.195
+  port: 22224
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+  udp: true
+  encryption: none
+- name: (S104) 6
+  type: vless
+  server: 15.188.244.152
+  port: 22222
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+  udp: true
+  encryption: none
+- name: ✅@vmessprotocol 97
+  type: vless
+  server: 15.188.244.152
+  port: 22223
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+  udp: true
+  encryption: none
+- name: OurChannel 14
+  type: vless
+  server: 15.188.244.152
+  port: 22223
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+  udp: true
+  encryption: none
+- name: '@VlessConfig 14'
+  type: vless
   server: 15.188.244.152
   port: 22224
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: ✅@vmessprotocol 93
+- name: ✅@vmessprotocol 98
   type: vless
   server: 15.224.25.120
   port: 22223
@@ -19784,14 +20428,14 @@ proxies:
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: OurChannel 14
+- name: OurChannel 15
   type: vless
   server: 15.224.253.223
   port: 22223
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: '@VlessConfig 14'
+- name: '@VlessConfig 15'
   type: vless
   server: 15.224.253.223
   port: 22224
@@ -19805,49 +20449,49 @@ proxies:
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: ✅@vmessprotocol 94
+- name: ✅@vmessprotocol 99
   type: vless
   server: 15.224.67.176
   port: 22223
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: OurChannel 15
+- name: OurChannel 16
   type: vless
   server: 15.224.67.176
   port: 22223
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: '@VlessConfig 15'
+- name: '@VlessConfig 16'
   type: vless
   server: 15.224.67.176
   port: 22224
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: ✅@vmessprotocol 95
+- name: ✅@vmessprotocol 100
   type: vless
   server: 15.237.161.217
   port: 22223
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: (S104) 6
+- name: (S104) 7
   type: vless
   server: 15.237.9.255
   port: 22222
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: OurChannel 16
+- name: OurChannel 17
   type: vless
   server: 15.237.9.255
   port: 22223
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: '@VlessConfig 16'
+- name: '@VlessConfig 17'
   type: vless
   server: 15.237.9.255
   port: 22224
@@ -19861,14 +20505,14 @@ proxies:
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: OurChannel 17
+- name: OurChannel 18
   type: vless
   server: 16.60.45.59
   port: 22223
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: '@VlessConfig 17'
+- name: '@VlessConfig 18'
   type: vless
   server: 16.60.45.59
   port: 22224
@@ -19882,14 +20526,14 @@ proxies:
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: OurChannel 18
+- name: OurChannel 19
   type: vless
   server: 16.61.224.112
   port: 22223
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: '@VlessConfig 18'
+- name: '@VlessConfig 19'
   type: vless
   server: 16.61.224.112
   port: 22224
@@ -19903,7 +20547,7 @@ proxies:
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: OurChannel 19
+- name: OurChannel 20
   type: vless
   server: 16.61.92.127
   port: 22223
@@ -19917,7 +20561,7 @@ proxies:
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: '@VlessConfig 19'
+- name: '@VlessConfig 20'
   type: vless
   server: 16.61.92.127
   port: 22224
@@ -19931,14 +20575,14 @@ proxies:
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: OurChannel 20
+- name: OurChannel 21
   type: vless
   server: 18.133.114.129
   port: 22223
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: '@VlessConfig 20'
+- name: '@VlessConfig 21'
   type: vless
   server: 18.133.114.129
   port: 22224
@@ -19952,14 +20596,14 @@ proxies:
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: OurChannel 21
+- name: OurChannel 22
   type: vless
   server: 18.168.161.220
   port: 22223
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: '@VlessConfig 21'
+- name: '@VlessConfig 22'
   type: vless
   server: 18.168.161.220
   port: 22224
@@ -19973,14 +20617,14 @@ proxies:
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: OurChannel 22
+- name: OurChannel 23
   type: vless
   server: 18.168.80.188
   port: 22223
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: '@VlessConfig 22'
+- name: '@VlessConfig 23'
   type: vless
   server: 18.168.80.188
   port: 22224
@@ -19994,14 +20638,14 @@ proxies:
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: OurChannel 23
+- name: OurChannel 24
   type: vless
   server: 18.170.158.93
   port: 22223
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: '@VlessConfig 23'
+- name: '@VlessConfig 24'
   type: vless
   server: 18.170.158.93
   port: 22224
@@ -20015,21 +20659,21 @@ proxies:
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: ✅@vmessprotocol 96
+- name: ✅@vmessprotocol 101
   type: vless
   server: 3.10.167.151
   port: 22223
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: OurChannel 24
+- name: OurChannel 25
   type: vless
   server: 3.10.167.151
   port: 22223
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: '@VlessConfig 24'
+- name: '@VlessConfig 25'
   type: vless
   server: 3.10.167.151
   port: 22224
@@ -20043,21 +20687,21 @@ proxies:
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: OurChannel 25
+- name: OurChannel 26
   type: vless
   server: 3.11.91.25
   port: 22223
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: '@VlessConfig 25'
+- name: '@VlessConfig 26'
   type: vless
   server: 3.11.91.25
   port: 22224
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: ✅@vmessprotocol 97
+- name: ✅@vmessprotocol 102
   type: vless
   server: 3.9.151.216
   port: 22222
@@ -20071,28 +20715,28 @@ proxies:
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: ✅@vmessprotocol 98
+- name: ✅@vmessprotocol 103
   type: vless
   server: 3.9.151.216
   port: 22223
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: OurChannel 26
+- name: OurChannel 27
   type: vless
   server: 3.9.151.216
   port: 22223
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: ✅@vmessprotocol 99
+- name: ✅@vmessprotocol 104
   type: vless
   server: 3.9.151.216
   port: 22224
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: '@VlessConfig 26'
+- name: '@VlessConfig 27'
   type: vless
   server: 3.9.151.216
   port: 22224
@@ -20106,35 +20750,35 @@ proxies:
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: OurChannel 27
+- name: OurChannel 28
   type: vless
   server: 35.181.84.188
   port: 22223
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: '@VlessConfig 27'
+- name: '@VlessConfig 28'
   type: vless
   server: 35.181.84.188
   port: 22224
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: (S104) 7
+- name: (S104) 8
   type: vless
   server: 51.45.64.159
   port: 22222
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: OurChannel 28
+- name: OurChannel 29
   type: vless
   server: 51.45.64.159
   port: 22223
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: '@VlessConfig 28'
+- name: '@VlessConfig 29'
   type: vless
   server: 51.45.64.159
   port: 22224
@@ -20148,14 +20792,14 @@ proxies:
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: OurChannel 29
+- name: OurChannel 30
   type: vless
   server: 52.56.78.179
   port: 22223
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
   udp: true
   encryption: none
-- name: '@VlessConfig 29'
+- name: '@VlessConfig 30'
   type: vless
   server: 52.56.78.179
   port: 22224
@@ -20241,7 +20885,7 @@ proxies:
   reality-opts:
     public-key: TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc
     short-id: 0123456789abcdef
-- name: ✅@vmessprotocol 100
+- name: ✅@vmessprotocol 105
   type: vless
   server: 43.163.97.118
   port: 8443
@@ -20526,7 +21170,7 @@ proxies:
   reality-opts:
     public-key: zeZf6bnLcEpYCIlOEMiJ5o7Owuk3x9JQY7Ue6poH1Ac
     short-id: 033233b3381b9dfc
-- name: 🔰 @prrofile_purple (تلگرام) 88
+- name: 🔰 @prrofile_purple (تلگرام) 95
   type: vless
   server: 201.58.178.197
   port: 443
@@ -20709,7 +21353,7 @@ proxies:
     path: /
     headers:
       Host: vixon.portab.org
-- name: ✅@vmessprotocol 101
+- name: ✅@vmessprotocol 106
   type: vless
   server: usa.rehan-iogsar.ir
   port: 8443
@@ -20727,7 +21371,7 @@ proxies:
     public-key: nF3z4aJfhgxDF1_O4S912pY8jF-lKJwZ_U82j0Yt8Sw
     short-id: 4d0e66a8
   network: xhttp
-- name: ✅@vmessprotocol 102
+- name: ✅@vmessprotocol 107
   type: vless
   server: de-smart.rehan-iogsar.ir
   port: 2443
@@ -20874,7 +21518,7 @@ proxies:
   alpn:
   - h3
   network: xhttp
-- name: '[ 104'
+- name: '[ 123'
   type: vless
   server: pro.trapxan.ir
   port: 2087
@@ -20914,7 +21558,7 @@ proxies:
   network: ws
   ws-opts:
     path: /yhowcws
-- name: '[ 105'
+- name: '[ 124'
   type: vless
   server: mojigr.fusetea.ir
   port: 1102
@@ -21106,7 +21750,7 @@ proxies:
     path: /
     headers:
       Host: /?BIA_TELEGRAM@MARAMBASHI_MARAMBASHI_MARAMBASHI
-- name: 🔰 @prrofile_purple (تلگرام) 89
+- name: 🔰 @prrofile_purple (تلگرام) 96
   type: vless
   server: tpaa.sublinkplas.ir
   port: 12190
@@ -21211,7 +21855,7 @@ proxies:
   uuid: faa08775-2a08-4631-8de5-a3f510275c4d
   udp: true
   encryption: none
-- name: ✅@vmessprotocol 103
+- name: ✅@vmessprotocol 108
   type: vless
   server: 45.15.165.61
   port: 443
@@ -21265,7 +21909,7 @@ proxies:
   network: ws
   ws-opts:
     path: /cdn/v3/live
-- name: ✅@vmessprotocol 104
+- name: ✅@vmessprotocol 109
   type: vless
   server: 191.217.215.228
   port: 2096
@@ -21293,7 +21937,7 @@ proxies:
   network: ws
   ws-opts:
     path: /cdn/v3/live
-- name: ✅@vmessprotocol 105
+- name: ✅@vmessprotocol 110
   type: vless
   server: tg8chtp7uh.ev0lution.ir
   port: 6530
@@ -21743,6 +22387,16 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
+- name: 🧭97@oneclickvpnkeys
+  type: vmess
+  server: 139.64.165.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
 - name: 🧭75@oneclickvpnkeys
   type: vmess
   server: 140.150.199.18
@@ -21903,7 +22557,7 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: ✅@vmessprotocol 106
+- name: ✅@vmessprotocol 111
   type: vmess
   server: 158.173.140.8
   port: 1270
@@ -21983,6 +22637,16 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
+- name: 🧭96@oneclickvpnkeys
+  type: vmess
+  server: 162.211.120.108
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
 - name: ⛳69@oneclickvpnkeys
   type: vmess
   server: 167.17.64.193
@@ -22033,7 +22697,7 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: ✅@vmessprotocol 107
+- name: ✅@vmessprotocol 112
   type: vmess
   server: 168.222.66.15
   port: 11371
@@ -22073,7 +22737,7 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: ✅@vmessprotocol 108
+- name: ✅@vmessprotocol 113
   type: vmess
   server: 172.111.130.8
   port: 1270
@@ -22103,7 +22767,7 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: ✅@vmessprotocol 109
+- name: ✅@vmessprotocol 114
   type: vmess
   server: 178.208.179.8
   port: 1270
@@ -22153,6 +22817,16 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
+- name: 🧭99@oneclickvpnkeys
+  type: vmess
+  server: 185.116.172.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
 - name: 🔺64@oneclickvpnkeys
   type: vmess
   server: 185.176.204.15
@@ -22183,7 +22857,7 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: ✅@vmessprotocol 110
+- name: ✅@vmessprotocol 115
   type: vmess
   server: 185.222.203.6
   port: 11371
@@ -22243,7 +22917,7 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: ✅@vmessprotocol 111
+- name: ✅@vmessprotocol 116
   type: vmess
   server: 188.166.81.135
   port: 1270
@@ -22333,7 +23007,7 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: ✅@vmessprotocol 112
+- name: ✅@vmessprotocol 117
   type: vmess
   server: 212.60.154.15
   port: 11371
@@ -22396,6 +23070,16 @@ proxies:
 - name: ⛳65@oneclickvpnkeys
   type: vmess
   server: 23.162.152.28
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 🧭93@oneclickvpnkeys
+  type: vmess
+  server: 23.82.138.28
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -22493,6 +23177,16 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
+- name: 🧭95@oneclickvpnkeys
+  type: vmess
+  server: 38.110.1.151
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
 - name: 🌲96@oneclickvpnkeys
   type: vmess
   server: 38.64.138.149
@@ -22517,6 +23211,26 @@ proxies:
   type: vmess
   server: 38.86.135.159
   port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 🧭92@oneclickvpnkeys
+  type: vmess
+  server: 38.91.106.13
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 🧭100@oneclickvpnkeys
+  type: vmess
+  server: 38.91.106.143
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -22643,7 +23357,7 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: ✅@vmessprotocol 113
+- name: ✅@vmessprotocol 118
   type: vmess
   server: 64.204.147.188
   port: 1270
@@ -22683,7 +23397,7 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: ✅@vmessprotocol 114
+- name: ✅@vmessprotocol 119
   type: vmess
   server: 64.204.147.213
   port: 11371
@@ -22793,7 +23507,7 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: ✅@vmessprotocol 115
+- name: ✅@vmessprotocol 120
   type: vmess
   server: 82.152.192.79
   port: 1270
@@ -22813,7 +23527,7 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: ✅@vmessprotocol 116
+- name: ✅@vmessprotocol 121
   type: vmess
   server: 82.23.165.24
   port: 11371
@@ -22967,6 +23681,16 @@ proxies:
   type: vmess
   server: 91.134.82.254
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 🧭94@oneclickvpnkeys
+  type: vmess
+  server: 92.113.194.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -24103,6 +24827,18 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
+- name: www.gptcloudai.com:443
+  type: vmess
+  server: www.gptcloudai.com
+  port: 443
+  uuid: e70a5b70-f63c-4450-af8b-94990cdf80c0
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  ws-opts:
+    path: /truth?ed#Telegram---GHOFLSHCAN---GHOFLSHDAN
 - name: 82.153.62.8:1270
   type: vmess
   server: 82.153.62.8
@@ -25969,6 +26705,16 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
+- name: 188.191.111.56:11371 2
+  type: vmess
+  server: 188.191.111.56
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
 - name: 188.191.111.36:11371
   type: vmess
   server: 188.191.111.36
@@ -26615,6 +27361,16 @@ proxies:
     path: /sshkit/Arsham85231/6347d08022b91/
     headers:
       Host: zoom.us
+- name: leviko-tm4499.shopingggg.ir:11371
+  type: vmess
+  server: leviko-tm4499.shopingggg.ir
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
 - name: my.v2-ray.com:80
   type: vmess
   server: my.v2-ray.com
