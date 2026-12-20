@@ -590,3 +590,19 @@ https://suo.yt/60RXvHw	http_403
 
 === 2026-12-20 12:40:35 - 失效订阅 (1 个) ===
 https://nodebuf.com/node-sub/de33194991c4aafe3a9c3f28e1ba0a7f20c088127b8d38fc6cd60b585ab020d0/mihomo	http_429
+
+=== 2026-12-20 22:18:37 - 失效订阅 (14 个) ===
+https://nodebuf.com/node-sub/4fb7287c3c9995d0221fb10029b27ceac0902a9a101d97c885146e2c255419a3/v2ray	http_429
+https://nodebuf.com/node-sub/4fb7287c3c9995d0221fb10029b27ceac0902a9a101d97c885146e2c255419a3/mihomo	http_429
+https://apps.apple.com/cn/app/%E8%87%AA%E7%94%B1%E7%AC%94%E8%AE%B0/id6464237904	request_failed
+https://subsub.surge.sh/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgo4sharing%2Fsub%2Fmain%2Fworker.yaml	http_403
+https://raw.githubusercontent.com/yebekhe/TelegramV2rayCollector/main/sub/normal/trojan	http_404
+https://raw.githubusercontent.com/Barabama/FreeNodes/refs/heads/main/nodes/nodefree.yaml	http_404
+https://raw.githubusercontent.com/Epodonios/v2ray-configs/refs/heads/main/Splitted-By-Protocol/ss.txt	http_404
+https://raw.githubusercontent.com/rxsweet/proxies/main/sub/sources/dynamicAll.yaml	http_404
+https://raw.githubusercontent.com/gfpcom/free-proxy-list/main/list/socks5.txt	http_404
+https://github.com/mermeroo/V2RAY-FREE/raw/main/All_Configs_base64_Sub.txt	http_404
+https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/filtered/subs/hy2.txt	http_404
+https://raw.githubusercontent.com/0i0/deepme-crawler/main/crawled.repos/1.txt	http_404
+https://raw.githubusercontent.com/learnhard-cn/free_proxy_ss/main/clash/config.yaml	http_404
+https://www.freefq.com/free-ss/	http_429
