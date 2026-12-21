@@ -626,3 +626,28 @@ https://miachatchannel.pages.dev/TG:@MiaChatChannel	http_404
 https://github.com/bugfloyd/dnstt-deploy/blob/main/README-fa.md	http_429
 http://down.kanqiu857.com/?agent=4&amp;app=sou9	request_failed
 http://kinolampa.me/	request_failed
+
+=== 2026-12-22 01:48:16 - 失效订阅 (23 个) ===
+https://nodebuf.com/node-sub/c78afa1bbb08f29ac97dfde2789cf7433ba046cc73d26abebaba6d333c226c81/mihomo	http_429
+https://nodebuf.com/node-sub/c78afa1bbb08f29ac97dfde2789cf7433ba046cc73d26abebaba6d333c226c81/singbox	http_429
+https://nodebuf.com/node-sub/a2dee0d42fba8a2d906f5a27cf803846fcc98a96778e4235ed118328f23b74c8/v2ray	http_429
+https://links.kawaii520.cyou/links/2e7a4f882d4ded26311e81eae312fbef	http_403
+https://links.kawaii520.cyou/links/80844c1849e5ef9b76424b941fd8f970	http_403
+https://link123.52pokemon66.cc/api/v1/client/subscribe?token=11fb8f7b7ab426b65b1ffd64203ac10e	http_403
+https://nodebuf.com/node-sub/4fb7287c3c9995d0221fb10029b27ceac0902a9a101d97c885146e2c255419a3/singbox	http_410
+https://update.glados-config.com/mihomo/543454/7b9d17e/80064/glados.yaml	http_404
+https://freeuser1:freeuser1@fr007.freeconnect.link:9251?sni=fr007.freeconnect.link#%F0%9F%94%B842@oneclickvpnkeys	http_400
+https://freeuser1:freeuser1@nl228.freeconnect.link:9251?sni=nl228.freeconnect.link#%F0%9F%94%B839@oneclickvpnkeys	http_400
+https://freeuser1:freeuser1@fr012.freeconnect.link:9251?sni=fr012.freeconnect.link#%F0%9F%94%B871@oneclickvpnkeys	http_400
+http://188.114.99.0/	http_403
+http://www.chess.com/	http_403
+http://Decoy222.auto.chatgpt.com/	request_failed
+https://apps.apple.com/us/app/happ-proxy-utility/id6504287215	request_failed
+https://raw.githubusercontent.com/gfpcom/free-proxy-list/main/list/vless.txt	http_404
+https://raw.githubusercontent.com/mermeroo/Clash-V2ray/main/v2ray	http_404
+https://raw.githubusercontent.com/Barabama/FreeNodes/refs/heads/main/nodes/v2rayshare.txt	http_404
+https://raw.githubusercontent.com/soroushmirzaei/telegram-configs-collector/main/channels/protocols/shadowsocks	http_404
+https://raw.githubusercontent.com/cxr9912/cxr2022/refs/heads/main/aaaaaaaa.yaml	http_404
+https://raw.githubusercontent.com/Epodonios/bulk-xray-v2ray-vless-vmess-...-configs/main/sub/France/config.txt	http_404
+https://raw.githubusercontent.com/dimzon/scaling-sniffle/main/any/443.txt	http_404
+http://66.42.50.118:12580/clash/proxies	request_failed
