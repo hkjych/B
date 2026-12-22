@@ -674,3 +674,20 @@ https://lxhei.top/#/register?code=Pxir6cOs	request_failed
 https://mullvad.net/en/blog/tailscale-has-partnered-with-mullvad	request_failed
 https://1.vyunyun.top/	request_failed
 https://1.vyunyun.top/#/register?code=XnKuVvUq	request_failed
+
+=== 2026-12-23 03:06:45 - 失效订阅 (15 个) ===
+https://nodebuf.com/node-sub/dc9c77cbf1fa8d31b5399b8c34a795df558a490ada424b647fda8c695f7c40c1/v2ray	http_429
+https://nodebuf.com/node-sub/c78afa1bbb08f29ac97dfde2789cf7433ba046cc73d26abebaba6d333c226c81/v2ray	http_429
+https://nodebuf.com/node-sub/dc9c77cbf1fa8d31b5399b8c34a795df558a490ada424b647fda8c695f7c40c1/singbox	http_429
+https://nodebuf.com/node-sub/4f1b4764d090e14dd6fe03dd04076d5a26754b8b9a89678117ede5c30a1dac9c/v2ray	http_429
+https://uuid.dongliyun.click/subb/4ebe13e201fa6e183625322a95c00009	http_403
+https://proton.me/blog/sentinel	http_404
+https://cdn1.telesco.pe/file/irSRU2cbOiY1M2-iqYaT6dSMDaLw2DM_jX5CXejfq1Fdn_FRuQLnWlyyY4zNdFuxvUvcF3_gjq309Re7kUmPpZwFAloWbvOXiJewnyPLP9wBdJEusiLuz1IEpDXR_tsKqeB8CsOKI21MkqlsCYlbGPLSz6W3hcVS9y6FLKM0GlIm07er2lNSTywcaHjSkA7-2MpzdYa_Xs56i7FkldoQJaGRTfRLm3r8XYLVUf3QDKNFp-4KPZsEhuPD4Vs7V2fFzBY8DSxxTecRcrqMK2xnDQvugeixiubm4YRnLKDvUV7qvK9O-MS1BsNVRtz7B7VyR13hPRw0RRAVadDhXuYbqA	http_502
+https://hexora.ir/	request_failed
+https://raw.githubusercontent.com/soroushmirzaei/telegram-configs-collector/main/protocols/shadowsocks	http_404
+https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/ssr.txt	http_404
+https://github.com/mermeroo/V2RAY-FREE/raw/main/Base64/Sub5_base64.txt	http_404
+https://raw.githubusercontent.com/MrMohebi/xray-proxy-grabber-telegram/master/collected-proxies/row-url/all.txt	http_404
+https://raw.githubusercontent.com/yebekhe/TelegramV2rayCollector/main/sub/normal/shadowsocks	http_404
+https://raw.githubusercontent.com/cxr9912/cxr2022/refs/heads/main/ss2088.txt	http_404
+https://raw.githubusercontent.com/killgcd/chromego/main/ChromeGo/XX-Net/code/default/smart_router/local/gfw_black_list.txt	http_404
