@@ -627,3 +627,9 @@ https://raw.githubusercontent.com/cxr9912/cxr2022/refs/heads/main/aaaaaaaa.yaml
 https://raw.githubusercontent.com/Epodonios/bulk-xray-v2ray-vless-vmess-...-configs/main/sub/France/config.txt
 https://raw.githubusercontent.com/dimzon/scaling-sniffle/main/any/443.txt
 http://66.42.50.118:12580/clash/proxies
+https://jikun.zmxoo.xyz/subapi?token=free_VJyDp91p1vsIpVz&amp;placeholder=110101195306153019@xijinping.sb
+https://raw.githubusercontent.com/cxr9912/cxr2022/main/vmess.yaml
+https://github.com/Epodonios/bulk-xray-v2ray-vless-vmess-...-configs/raw/main/sub/Finland/config.txt
+https://raw.githubusercontent.com/rxsweet/proxies/main/sub/srx.yaml
+https://raw.githubusercontent.com/Barabama/FreeNodes/refs/heads/main/nodes/yudou66.yaml
+https://freefq.com
