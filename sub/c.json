@@ -35,6 +35,21 @@
       }
     },
     {
+      "tag": "Pilot • Dedicated Internet Access (DIA) • 到期日：30号",
+      "type": "hysteria2",
+      "server": "16.8.9.3",
+      "server_port": 443,
+      "password": "SPlFI+LNK5Mc5/uuxM7qsg==",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.bing.com",
+        "insecure": true,
+        "alpn": [
+          "h3"
+        ]
+      }
+    },
+    {
       "tag": "🔰 @prrofile_purple (تلگرام)",
       "type": "hysteria2",
       "server": "us-super.accuratenetworkchecker.ir",
@@ -82,6 +97,18 @@
       "obfs": {
         "type": "salamander",
         "password": "da46afcd70aee39439c6bfdafa387235"
+      }
+    },
+    {
+      "tag": "🔶38@oneclickvpnkeys",
+      "type": "hysteria2",
+      "server": "92.42.102.225",
+      "server_port": 443,
+      "password": "f6808c61-2b23-4285-aec6-9bb2f74dc6dd",
+      "tls": {
+        "enabled": true,
+        "server_name": "fn.acekai.ru",
+        "insecure": true
       }
     },
     {
@@ -356,6 +383,14 @@
       "password": "7HstuAK3+nvYIrIEPhfqX4XZ/dZg1+jpegsA44CYfMI="
     },
     {
+      "tag": "@proxy_kafee جاوید شاه 👑 19",
+      "type": "shadowsocks",
+      "server": "3.253.38.129",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "66oGOgf8zxDKsARlppaE0UkSane1gZBdd8CsLIZtzdg="
+    },
+    {
       "tag": "YFZ 792 @Outline_Vpn",
       "type": "shadowsocks",
       "server": "18.159.62.26",
@@ -404,6 +439,14 @@
       "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
     },
     {
+      "tag": "@proxy_kafee جاوید شاه 👑 15",
+      "type": "shadowsocks",
+      "server": "3.64.251.240",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    },
+    {
       "tag": "canfingV2rayNG-15",
       "type": "shadowsocks",
       "server": "3.71.77.186",
@@ -415,6 +458,14 @@
       "tag": "canfingV2rayNG-9",
       "type": "shadowsocks",
       "server": "3.71.77.186",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    },
+    {
+      "tag": "@proxy_kafee جاوید شاه 👑 13",
+      "type": "shadowsocks",
+      "server": "3.72.1.96",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
       "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
@@ -452,9 +503,33 @@
       "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
     },
     {
+      "tag": "@proxy_kafee جاوید شاه 👑 14",
+      "type": "shadowsocks",
+      "server": "52.210.202.126",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "CeLsZTwU9g3o5OHYInnajirtuKbr63ZW0bmBVscHn6g="
+    },
+    {
+      "tag": "@proxy_kafee جاوید شاه 👑 16",
+      "type": "shadowsocks",
+      "server": "13.135.170.127",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
+    },
+    {
       "tag": "🔰 @prrofile_purple (تلگرام) 10",
       "type": "shadowsocks",
       "server": "13.135.250.89",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
+    },
+    {
+      "tag": "@proxy_kafee جاوید شاه 👑 17",
+      "type": "shadowsocks",
+      "server": "18.130.235.50",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
       "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
@@ -604,6 +679,14 @@
       "password": "BP1iKraGsh6AGVVqWWymOzJGqjWmRyFrOtZBe+vA+Lo="
     },
     {
+      "tag": "@V2rayng_Fast",
+      "type": "shadowsocks",
+      "server": "54.217.35.119",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "KNlr8CeAqO1kNifyIQ25Sk2ZlQLY4ioZcepG0PV6W6g="
+    },
+    {
       "tag": "🔰 @prrofile_purple (تلگرام) 15",
       "type": "shadowsocks",
       "server": "3.254.111.250",
@@ -618,6 +701,14 @@
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
       "password": "cPAwtf7E0VWKt8em3SoE7nD1GCQ7CqzJ1O3DtibMfbA="
+    },
+    {
+      "tag": "@proxy_kafee جاوید شاه 👑 18",
+      "type": "shadowsocks",
+      "server": "3.250.33.239",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "akA6RZxajXZp/FnY47QqRlX9dQKlfiYPqX+U1mLr8sU="
     },
     {
       "tag": "filembad-20",
@@ -660,7 +751,7 @@
       "password": "fm8CL5jyZM9rt9PW1BLZjVQUvhtm5fZo0v9bFn4EYwg="
     },
     {
-      "tag": "@V2rayng_Fast",
+      "tag": "@V2rayng_Fast 2",
       "type": "shadowsocks",
       "server": "108.133.99.62",
       "server_port": 443,
@@ -690,6 +781,14 @@
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
       "password": "hybBW4Fw1GRThdekWTD3aPrrgno41Ivj6k+cjQTy8aA="
+    },
+    {
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 4",
+      "type": "shadowsocks",
+      "server": "34.250.56.198",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "j7Di48WGyRsTcyKs5VMtRYggFG8IF5Y4uE7IRo+Ko/A="
     },
     {
       "tag": "13940@proxy_kafee",
@@ -1068,12 +1167,28 @@
       "password": "ySGkGhr2sKHV"
     },
     {
-      "tag": "@V2rayng_Fast 2",
+      "tag": "@V2rayng_Fast 3",
       "type": "shadowsocks",
       "server": "130.49.189.158",
       "server_port": 43558,
       "method": "chacha20-ietf-poly1305",
       "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU="
+    },
+    {
+      "tag": "@V2rayng_Fast 4",
+      "type": "shadowsocks",
+      "server": "152.53.1.57",
+      "server_port": 8388,
+      "method": "chacha20-ietf-poly1305",
+      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
+    },
+    {
+      "tag": "🇦🇹کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@",
+      "type": "shadowsocks",
+      "server": "152.53.1.57",
+      "server_port": 8388,
+      "method": "chacha20-ietf-poly1305",
+      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
     },
     {
       "tag": "🇧🇭_BH_巴林_2",
@@ -1116,7 +1231,7 @@
       "password": "EBR89GTXOv0eyVUx"
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 4",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 5",
       "type": "shadowsocks",
       "server": "168.63.59.158",
       "server_port": 443,
@@ -1220,7 +1335,7 @@
       "password": "QCXDxuDlTTMD7jtgHUjIoj"
     },
     {
-      "tag": "@V2rayng_Fast 3",
+      "tag": "@V2rayng_Fast 5",
       "type": "shadowsocks",
       "server": "193.29.139.168",
       "server_port": 8080,
@@ -1300,7 +1415,7 @@
       "password": "Xd4G9xn7AgT88msCYC9MZfavMUqd3dWFNAvswi6KfaD9YcexptMbPn4cSECEMzDgvAMomAWJHyweqJer99ssMVYGH6TK8k4c"
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 5",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 6",
       "type": "shadowsocks",
       "server": "TURKEY-NEW.SUBNEXUS.TOP",
       "server_port": 8388,
@@ -1316,7 +1431,23 @@
       "password": "aW4KvGdoS8ldtmRCS58iHg"
     },
     {
+      "tag": "223.135.156.143 ASN 2527 日本(JP) 东京都 Higashiyamato Sony Network Communications Inc 2027.1.1-19:10:36到期 188GB",
+      "type": "shadowsocks",
+      "server": "www.revolverocelot.top",
+      "server_port": 45971,
+      "method": "chacha20-ietf-poly1305",
+      "password": "dfc2ee82-65ce-4af4-b73e-856a4a395893"
+    },
+    {
       "tag": "@FarazV2ray 11",
+      "type": "shadowsocks",
+      "server": "198.98.53.130",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "eDfN7SODQceIOmIAbtJJtK"
+    },
+    {
+      "tag": "🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 3",
       "type": "shadowsocks",
       "server": "198.98.53.130",
       "server_port": 443,
@@ -1436,6 +1567,14 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
+      "tag": "@proxy_kafee جاوید شاه 👑 6 2",
+      "type": "shadowsocks",
+      "server": "82.38.31.176",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
       "tag": "@FarazV2ray 13",
       "type": "shadowsocks",
       "server": "82.38.31.178",
@@ -1484,7 +1623,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "@V2rayng_Fast 4",
+      "tag": "@V2rayng_Fast 6",
       "type": "shadowsocks",
       "server": "82.38.31.179",
       "server_port": 8080,
@@ -1492,7 +1631,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "@V2rayng_Fast 5",
+      "tag": "@V2rayng_Fast 7",
       "type": "shadowsocks",
       "server": "82.38.31.179",
       "server_port": 8080,
@@ -1540,6 +1679,14 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
+      "tag": "@proxy_kafee جاوید شاه 👑 9",
+      "type": "shadowsocks",
+      "server": "82.38.31.179",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
       "tag": "@FarazV2ray 15",
       "type": "shadowsocks",
       "server": "82.38.31.180",
@@ -1548,7 +1695,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 6",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 7",
       "type": "shadowsocks",
       "server": "82.38.31.180",
       "server_port": 8080,
@@ -1668,7 +1815,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "@V2rayng_Fast 6",
+      "tag": "@V2rayng_Fast 8",
       "type": "shadowsocks",
       "server": "82.38.31.185",
       "server_port": 8080,
@@ -1708,7 +1855,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "@V2rayng_Fast 7",
+      "tag": "@V2rayng_Fast 9",
       "type": "shadowsocks",
       "server": "82.38.31.186",
       "server_port": 8080,
@@ -1757,6 +1904,14 @@
     },
     {
       "tag": "lrnbymaa 8",
+      "type": "shadowsocks",
+      "server": "82.38.31.187",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "tag": "@proxy_kafee جاوید شاه 👑 8",
       "type": "shadowsocks",
       "server": "82.38.31.187",
       "server_port": 8080,
@@ -1820,7 +1975,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "@proxy_kafee جاوید شاه 👑 8",
+      "tag": "@proxy_kafee جاوید شاه 👑 10",
       "type": "shadowsocks",
       "server": "82.38.31.192",
       "server_port": 8080,
@@ -1844,7 +1999,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 7",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 8",
       "type": "shadowsocks",
       "server": "82.38.31.193",
       "server_port": 8080,
@@ -1980,7 +2135,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 8",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 9",
       "type": "shadowsocks",
       "server": "82.38.31.199",
       "server_port": 8080,
@@ -2012,7 +2167,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 9",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 10",
       "type": "shadowsocks",
       "server": "82.38.31.200",
       "server_port": 8080,
@@ -2037,6 +2192,14 @@
     },
     {
       "tag": "lrnbymaa 11",
+      "type": "shadowsocks",
+      "server": "82.38.31.200",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "tag": "@proxy_kafee جاوید شاه 👑 10 2",
       "type": "shadowsocks",
       "server": "82.38.31.200",
       "server_port": 8080,
@@ -2084,7 +2247,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 10",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 11",
       "type": "shadowsocks",
       "server": "82.38.31.203",
       "server_port": 8080,
@@ -2110,6 +2273,22 @@
     {
       "tag": "@FarazV2ray 33",
       "type": "shadowsocks",
+      "server": "82.38.31.204",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "tag": "@proxy_kafee جاوید شاه 👑 7 2",
+      "type": "shadowsocks",
+      "server": "82.38.31.204",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "tag": "@FarazV2ray 34",
+      "type": "shadowsocks",
       "server": "82.38.31.205",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
@@ -2132,7 +2311,15 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "@FarazV2ray 34",
+      "tag": "@proxy_kafee جاوید شاه 👑 5 2",
+      "type": "shadowsocks",
+      "server": "82.38.31.205",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "tag": "@FarazV2ray 35",
       "type": "shadowsocks",
       "server": "82.38.31.206",
       "server_port": 8080,
@@ -2164,7 +2351,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "@FarazV2ray 35",
+      "tag": "@FarazV2ray 36",
       "type": "shadowsocks",
       "server": "82.38.31.208",
       "server_port": 8080,
@@ -2180,7 +2367,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "@V2rayng_Fast 8",
+      "tag": "@V2rayng_Fast 10",
       "type": "shadowsocks",
       "server": "82.38.31.208",
       "server_port": 8080,
@@ -2212,7 +2399,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "@FarazV2ray 36",
+      "tag": "@FarazV2ray 37",
       "type": "shadowsocks",
       "server": "82.38.31.210",
       "server_port": 8080,
@@ -2228,7 +2415,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "@V2rayng_Fast 9",
+      "tag": "@V2rayng_Fast 11",
       "type": "shadowsocks",
       "server": "82.38.31.210",
       "server_port": 8080,
@@ -2236,7 +2423,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "@FarazV2ray 37",
+      "tag": "@FarazV2ray 38",
       "type": "shadowsocks",
       "server": "82.38.31.211",
       "server_port": 8080,
@@ -2260,7 +2447,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "@FarazV2ray 38",
+      "tag": "@FarazV2ray 39",
       "type": "shadowsocks",
       "server": "82.38.31.214",
       "server_port": 8080,
@@ -2308,7 +2495,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "@FarazV2ray 39",
+      "tag": "@FarazV2ray 40",
       "type": "shadowsocks",
       "server": "82.38.31.215",
       "server_port": 8080,
@@ -2332,7 +2519,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "@FarazV2ray 40",
+      "tag": "@FarazV2ray 41",
       "type": "shadowsocks",
       "server": "82.38.31.217",
       "server_port": 8080,
@@ -2348,7 +2535,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 11",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 12",
       "type": "shadowsocks",
       "server": "82.38.31.217",
       "server_port": 8080,
@@ -2372,7 +2559,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "@FarazV2ray 41",
+      "tag": "@FarazV2ray 42",
       "type": "shadowsocks",
       "server": "82.38.31.218",
       "server_port": 8080,
@@ -2404,7 +2591,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "@FarazV2ray 42",
+      "tag": "@FarazV2ray 43",
       "type": "shadowsocks",
       "server": "82.38.31.219",
       "server_port": 8080,
@@ -2420,7 +2607,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "@FarazV2ray 43",
+      "tag": "@FarazV2ray 44",
       "type": "shadowsocks",
       "server": "82.38.31.220",
       "server_port": 8080,
@@ -2428,7 +2615,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "@V2rayng_Fast 10",
+      "tag": "@V2rayng_Fast 12",
       "type": "shadowsocks",
       "server": "82.38.31.220",
       "server_port": 8080,
@@ -2508,7 +2695,7 @@
       "password": "ncIkubmoDGslAA"
     },
     {
-      "tag": "@FarazV2ray 44",
+      "tag": "@FarazV2ray 45",
       "type": "shadowsocks",
       "server": "193.29.139.235",
       "server_port": 443,
@@ -2532,7 +2719,7 @@
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 12",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 13",
       "type": "shadowsocks",
       "server": "193.29.139.235",
       "server_port": 443,
@@ -2572,7 +2759,7 @@
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "tag": "@FarazV2ray 45",
+      "tag": "@FarazV2ray 46",
       "type": "shadowsocks",
       "server": "82.38.31.156",
       "server_port": 8080,
@@ -2588,7 +2775,7 @@
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "tag": "@V2rayng_Fast 11",
+      "tag": "@V2rayng_Fast 13",
       "type": "shadowsocks",
       "server": "82.38.31.156",
       "server_port": 8080,
@@ -2628,7 +2815,7 @@
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "tag": "@FarazV2ray 46",
+      "tag": "@FarazV2ray 47",
       "type": "shadowsocks",
       "server": "82.38.31.157",
       "server_port": 8080,
@@ -2644,7 +2831,7 @@
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "tag": "@V2rayng_Fast 12",
+      "tag": "@V2rayng_Fast 14",
       "type": "shadowsocks",
       "server": "82.38.31.157",
       "server_port": 8080,
@@ -2652,7 +2839,7 @@
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 13",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 14",
       "type": "shadowsocks",
       "server": "82.38.31.157",
       "server_port": 8080,
@@ -2684,7 +2871,7 @@
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "tag": "@proxy_kafee جاوید شاه 👑 9",
+      "tag": "@proxy_kafee جاوید شاه 👑 11",
       "type": "shadowsocks",
       "server": "82.38.31.157",
       "server_port": 8080,
@@ -2692,7 +2879,7 @@
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "tag": "@FarazV2ray 47",
+      "tag": "@FarazV2ray 48",
       "type": "shadowsocks",
       "server": "82.38.31.162",
       "server_port": 443,
@@ -2708,7 +2895,7 @@
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "tag": "@V2rayng_Fast 13",
+      "tag": "@V2rayng_Fast 15",
       "type": "shadowsocks",
       "server": "82.38.31.162",
       "server_port": 443,
@@ -2732,7 +2919,7 @@
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "tag": "@FarazV2ray 48",
+      "tag": "@FarazV2ray 49",
       "type": "shadowsocks",
       "server": "82.38.31.165",
       "server_port": 443,
@@ -2748,7 +2935,7 @@
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "tag": "@FarazV2ray 49",
+      "tag": "@FarazV2ray 50",
       "type": "shadowsocks",
       "server": "82.38.31.35",
       "server_port": 8080,
@@ -2764,7 +2951,7 @@
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "tag": "@V2rayng_Fast 14",
+      "tag": "@V2rayng_Fast 16",
       "type": "shadowsocks",
       "server": "82.38.31.35",
       "server_port": 8080,
@@ -2772,7 +2959,7 @@
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 14",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 15",
       "type": "shadowsocks",
       "server": "82.38.31.35",
       "server_port": 8080,
@@ -2788,7 +2975,7 @@
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "tag": "@FarazV2ray 50",
+      "tag": "@FarazV2ray 51",
       "type": "shadowsocks",
       "server": "82.38.31.46",
       "server_port": 8080,
@@ -2804,7 +2991,7 @@
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "tag": "@V2rayng_Fast 15",
+      "tag": "@V2rayng_Fast 17",
       "type": "shadowsocks",
       "server": "82.38.31.46",
       "server_port": 8080,
@@ -2820,6 +3007,14 @@
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
+      "tag": "@proxy_kafee جاوید شاه 👑 3 2",
+      "type": "shadowsocks",
+      "server": "82.38.31.46",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+    },
+    {
       "tag": "T.me/SafeNet_Server 💚🤍❤ 3",
       "type": "shadowsocks",
       "server": "82.38.31.47",
@@ -2828,7 +3023,7 @@
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "tag": "@FarazV2ray 51",
+      "tag": "@FarazV2ray 52",
       "type": "shadowsocks",
       "server": "82.38.31.61",
       "server_port": 8080,
@@ -2844,7 +3039,7 @@
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "tag": "@V2rayng_Fast 16",
+      "tag": "@V2rayng_Fast 18",
       "type": "shadowsocks",
       "server": "82.38.31.61",
       "server_port": 8080,
@@ -2852,7 +3047,7 @@
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "tag": "@V2rayng_Fast 17",
+      "tag": "@V2rayng_Fast 19",
       "type": "shadowsocks",
       "server": "82.38.31.61",
       "server_port": 8080,
@@ -2884,7 +3079,7 @@
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "tag": "@FarazV2ray 52",
+      "tag": "@FarazV2ray 53",
       "type": "shadowsocks",
       "server": "82.38.31.62",
       "server_port": 8080,
@@ -2908,7 +3103,7 @@
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "tag": "@V2rayng_Fast 18",
+      "tag": "@V2rayng_Fast 20",
       "type": "shadowsocks",
       "server": "82.38.31.62",
       "server_port": 8080,
@@ -2924,7 +3119,7 @@
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "tag": "@FarazV2ray 53",
+      "tag": "@FarazV2ray 54",
       "type": "shadowsocks",
       "server": "82.38.31.66",
       "server_port": 8080,
@@ -2972,6 +3167,14 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
+      "tag": "filembad-59",
+      "type": "shadowsocks",
+      "server": "82.38.31.189",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
       "tag": "@V2rayNGVPN > کانفیگ رایگان 39",
       "type": "shadowsocks",
       "server": "82.38.31.220",
@@ -2980,7 +3183,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "@FarazV2ray 54",
+      "tag": "@FarazV2ray 55",
       "type": "shadowsocks",
       "server": "82.38.31.189",
       "server_port": 8080,
@@ -2996,7 +3199,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "@FarazV2ray 55",
+      "tag": "@FarazV2ray 56",
       "type": "shadowsocks",
       "server": "82.38.31.220",
       "server_port": 8080,
@@ -3020,7 +3223,7 @@
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "tag": "@FarazV2ray 56",
+      "tag": "@FarazV2ray 57",
       "type": "shadowsocks",
       "server": "82.38.31.46",
       "server_port": 8080,
@@ -3036,7 +3239,7 @@
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "tag": "@FarazV2ray 57",
+      "tag": "@FarazV2ray 58",
       "type": "shadowsocks",
       "server": "82.38.31.61",
       "server_port": 8080,
@@ -3132,7 +3335,7 @@
       "password": "shadowsocks"
     },
     {
-      "tag": "@FarazV2ray 58",
+      "tag": "@FarazV2ray 59",
       "type": "shadowsocks",
       "server": "141.98.101.178",
       "server_port": 443,
@@ -3172,7 +3375,15 @@
       "password": "shadowsocks"
     },
     {
-      "tag": "@FarazV2ray 59",
+      "tag": "@proxy_kafee جاوید شاه 👑 11 2",
+      "type": "shadowsocks",
+      "server": "141.98.101.178",
+      "server_port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
+    },
+    {
+      "tag": "@FarazV2ray 60",
       "type": "shadowsocks",
       "server": "141.98.101.179",
       "server_port": 443,
@@ -3188,7 +3399,7 @@
       "password": "shadowsocks"
     },
     {
-      "tag": "@FarazV2ray 60",
+      "tag": "@FarazV2ray 61",
       "type": "shadowsocks",
       "server": "141.98.101.181",
       "server_port": 443,
@@ -3196,7 +3407,15 @@
       "password": "shadowsocks"
     },
     {
-      "tag": "@FarazV2ray 61",
+      "tag": "🇬🇧کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 2",
+      "type": "shadowsocks",
+      "server": "141.98.101.181",
+      "server_port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
+    },
+    {
+      "tag": "@FarazV2ray 62",
       "type": "shadowsocks",
       "server": "141.98.101.182",
       "server_port": 443,
@@ -3204,7 +3423,7 @@
       "password": "shadowsocks"
     },
     {
-      "tag": "🇬🇧کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 2",
+      "tag": "🇬🇧کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 3",
       "type": "shadowsocks",
       "server": "141.98.101.182",
       "server_port": 443,
@@ -3236,7 +3455,15 @@
       "password": "shadowsocks"
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 15",
+      "tag": "@proxy_kafee جاوید شاه 👑 12",
+      "type": "shadowsocks",
+      "server": "141.98.101.182",
+      "server_port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
+    },
+    {
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 16",
       "type": "shadowsocks",
       "server": "173.244.56.6",
       "server_port": 443,
@@ -3370,6 +3597,14 @@
       "server_port": 18014,
       "method": "aes-256-gcm",
       "password": "3JHTNK13T6BCEVNH"
+    },
+    {
+      "tag": "🇯🇵 کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@",
+      "type": "shadowsocks",
+      "server": "84.247.155.196",
+      "server_port": 80,
+      "method": "aes-256-gcm",
+      "password": "3eOFeNssde7PYYMv"
     },
     {
       "tag": "📡电报频道:@clashv8",
@@ -3612,6 +3847,14 @@
       "password": "123456"
     },
     {
+      "tag": "📡聊天群: @zomoxo 17",
+      "type": "shadowsocks",
+      "server": "7.3.8.4",
+      "server_port": 4,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
       "tag": "📡电报频道:@clashv8 14",
       "type": "shadowsocks",
       "server": "7.4.1.0",
@@ -3630,13 +3873,21 @@
     {
       "tag": "📡电报频道:@clashv8 16",
       "type": "shadowsocks",
+      "server": "7.5.1.3",
+      "server_port": 8,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "tag": "📡电报频道:@clashv8 17",
+      "type": "shadowsocks",
       "server": "7.6.1.0",
       "server_port": 6,
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
-      "tag": "📡电报频道:@clashv8 17",
+      "tag": "📡电报频道:@clashv8 18",
       "type": "shadowsocks",
       "server": "7.7.2.2",
       "server_port": 4,
@@ -3644,7 +3895,7 @@
       "password": "123456"
     },
     {
-      "tag": "📡电报频道:@clashv8 18",
+      "tag": "📡电报频道:@clashv8 19",
       "type": "shadowsocks",
       "server": "7.7.8.2",
       "server_port": 9,
@@ -3652,7 +3903,7 @@
       "password": "123456"
     },
     {
-      "tag": "📡聊天群: @zomoxo 17",
+      "tag": "📡聊天群: @zomoxo 18",
       "type": "shadowsocks",
       "server": "9.2.4.5",
       "server_port": 6,
@@ -3876,7 +4127,7 @@
       "password": "RexnBgU7EV5ADxG"
     },
     {
-      "tag": "@FarazV2ray 62",
+      "tag": "@FarazV2ray 63",
       "type": "shadowsocks",
       "server": "94.156.250.148",
       "server_port": 7001,
@@ -3972,7 +4223,23 @@
       "password": "Y6R9pAtvxxzmGC"
     },
     {
-      "tag": "@V2rayng_Fast 19",
+      "tag": "@V2rayng_Fast 21",
+      "type": "shadowsocks",
+      "server": "103.14.27.239",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "@V2rayng_Fast 22",
+      "type": "shadowsocks",
+      "server": "142.202.49.109",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "@V2rayng_Fast 23",
       "type": "shadowsocks",
       "server": "149.102.239.195",
       "server_port": 19999,
@@ -3996,7 +4263,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "@V2rayng_Fast 20",
+      "tag": "@V2rayng_Fast 24",
       "type": "shadowsocks",
       "server": "149.50.214.5",
       "server_port": 19999,
@@ -4020,7 +4287,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "@V2rayng_Fast 21",
+      "tag": "@V2rayng_Fast 25",
       "type": "shadowsocks",
       "server": "185.176.204.18",
       "server_port": 19999,
@@ -4028,7 +4295,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "@V2rayng_Fast 22",
+      "tag": "@V2rayng_Fast 26",
       "type": "shadowsocks",
       "server": "185.176.204.18",
       "server_port": 19999,
@@ -4108,7 +4375,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "@V2rayng_Fast 23",
+      "tag": "@V2rayng_Fast 27",
       "type": "shadowsocks",
       "server": "leviko-ro5240.shopingggg.ir",
       "server_port": 19999,
@@ -4476,7 +4743,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 16",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 17",
       "type": "shadowsocks",
       "server": "109.104.152.86",
       "server_port": 19999,
@@ -4484,7 +4751,15 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 17",
+      "tag": "filembad-83",
+      "type": "shadowsocks",
+      "server": "109.104.152.86",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 18",
       "type": "shadowsocks",
       "server": "140.150.199.26",
       "server_port": 19999,
@@ -4516,7 +4791,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 18",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 19",
       "type": "shadowsocks",
       "server": "147.90.31.18",
       "server_port": 19999,
@@ -4540,7 +4815,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "@FarazV2ray 63",
+      "tag": "@FarazV2ray 64",
       "type": "shadowsocks",
       "server": "149.102.239.195",
       "server_port": 19999,
@@ -4556,7 +4831,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 3",
+      "tag": "🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 4",
       "type": "shadowsocks",
       "server": "149.40.57.133",
       "server_port": 19999,
@@ -4564,7 +4839,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "@FarazV2ray 64",
+      "tag": "@FarazV2ray 65",
       "type": "shadowsocks",
       "server": "149.40.57.134",
       "server_port": 19999,
@@ -4612,7 +4887,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 4",
+      "tag": "🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 5",
       "type": "shadowsocks",
       "server": "149.40.57.138",
       "server_port": 19999,
@@ -4620,7 +4895,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "@FarazV2ray 65",
+      "tag": "@FarazV2ray 66",
       "type": "shadowsocks",
       "server": "149.50.214.2",
       "server_port": 19999,
@@ -4636,7 +4911,15 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "@FarazV2ray 66",
+      "tag": "@proxy_kafee جاوید شاه 👑 4 2",
+      "type": "shadowsocks",
+      "server": "149.50.214.2",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "@FarazV2ray 67",
       "type": "shadowsocks",
       "server": "149.50.214.5",
       "server_port": 19999,
@@ -4644,7 +4927,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 19",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 20",
       "type": "shadowsocks",
       "server": "149.50.214.5",
       "server_port": 19999,
@@ -4676,6 +4959,14 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "tag": "🇸🇬کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@",
+      "type": "shadowsocks",
+      "server": "149.88.106.74",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "tag": "@Vpn_Tehran 🔆 کانال تلگرام 2",
       "type": "shadowsocks",
       "server": "149.88.107.47",
@@ -4684,7 +4975,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇸🇬کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@",
+      "tag": "🇸🇬کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 2",
       "type": "shadowsocks",
       "server": "149.88.107.47",
       "server_port": 19999,
@@ -4740,7 +5031,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "@FarazV2ray 67",
+      "tag": "@FarazV2ray 68",
       "type": "shadowsocks",
       "server": "154.47.19.45",
       "server_port": 19999,
@@ -4796,7 +5087,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 20",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 21",
       "type": "shadowsocks",
       "server": "161.123.241.15",
       "server_port": 19999,
@@ -4844,7 +5135,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 21",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 22",
       "type": "shadowsocks",
       "server": "172.111.36.219",
       "server_port": 19999,
@@ -4852,7 +5143,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 22",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 23",
       "type": "shadowsocks",
       "server": "172.111.36.67",
       "server_port": 19999,
@@ -4860,7 +5151,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 23",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 24",
       "type": "shadowsocks",
       "server": "172.111.36.89",
       "server_port": 19999,
@@ -4903,6 +5194,14 @@
       "tag": "YFZ 694 @Outline_Vpn",
       "type": "shadowsocks",
       "server": "172.99.189.142",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "filembad-96",
+      "type": "shadowsocks",
+      "server": "172.99.190.13",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -5052,7 +5351,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 24",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 25",
       "type": "shadowsocks",
       "server": "185.164.175.81",
       "server_port": 19999,
@@ -5092,7 +5391,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "@FarazV2ray 68",
+      "tag": "@FarazV2ray 69",
       "type": "shadowsocks",
       "server": "185.176.204.18",
       "server_port": 19999,
@@ -5148,7 +5447,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "@FarazV2ray 69",
+      "tag": "@FarazV2ray 70",
       "type": "shadowsocks",
       "server": "185.215.132.18",
       "server_port": 19999,
@@ -5164,7 +5463,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 5",
+      "tag": "🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 6",
       "type": "shadowsocks",
       "server": "185.215.132.18",
       "server_port": 19999,
@@ -5188,7 +5487,15 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 6",
+      "tag": "v2ray_configs_pool-104",
+      "type": "shadowsocks",
+      "server": "185.215.132.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 7",
       "type": "shadowsocks",
       "server": "185.230.230.18",
       "server_port": 19999,
@@ -5236,7 +5543,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "@FarazV2ray 70",
+      "tag": "@FarazV2ray 71",
       "type": "shadowsocks",
       "server": "193.151.160.9",
       "server_port": 19999,
@@ -5268,7 +5575,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 25",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 26",
       "type": "shadowsocks",
       "server": "198.244.202.215",
       "server_port": 19999,
@@ -5292,7 +5599,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "@FarazV2ray 71",
+      "tag": "@FarazV2ray 72",
       "type": "shadowsocks",
       "server": "202.50.253.144",
       "server_port": 2999,
@@ -5308,7 +5615,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "@FarazV2ray 72",
+      "tag": "@FarazV2ray 73",
       "type": "shadowsocks",
       "server": "202.50.253.20",
       "server_port": 19999,
@@ -5452,7 +5759,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 26",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 27",
       "type": "shadowsocks",
       "server": "207.210.125.9",
       "server_port": 19999,
@@ -5468,7 +5775,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "@FarazV2ray 73",
+      "tag": "@FarazV2ray 74",
       "type": "shadowsocks",
       "server": "216.106.182.239",
       "server_port": 19999,
@@ -5580,7 +5887,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 27",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 28",
       "type": "shadowsocks",
       "server": "38.107.226.194",
       "server_port": 19999,
@@ -5604,7 +5911,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 28",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 29",
       "type": "shadowsocks",
       "server": "38.22.17.101",
       "server_port": 19999,
@@ -5620,7 +5927,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 29",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 30",
       "type": "shadowsocks",
       "server": "38.64.138.135",
       "server_port": 19999,
@@ -5644,7 +5951,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 7",
+      "tag": "🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 8",
       "type": "shadowsocks",
       "server": "38.91.100.39",
       "server_port": 19999,
@@ -5652,9 +5959,17 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 30",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 31",
       "type": "shadowsocks",
       "server": "38.91.101.15",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 32",
+      "type": "shadowsocks",
+      "server": "38.91.101.201",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -5756,7 +6071,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 31",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 33",
       "type": "shadowsocks",
       "server": "66.163.123.20",
       "server_port": 19999,
@@ -5860,7 +6175,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "@proxy_kafee جاوید شاه 👑 10",
+      "tag": "@proxy_kafee جاوید شاه 👑 20",
       "type": "shadowsocks",
       "server": "79.127.184.116",
       "server_port": 19999,
@@ -5884,7 +6199,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "@proxy_kafee جاوید شاه 👑 11",
+      "tag": "@proxy_kafee جاوید شاه 👑 21",
       "type": "shadowsocks",
       "server": "79.127.184.118",
       "server_port": 19999,
@@ -5892,7 +6207,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 32",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 34",
       "type": "shadowsocks",
       "server": "79.127.184.75",
       "server_port": 19999,
@@ -6068,7 +6383,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "@proxy_kafee جاوید شاه 👑 12",
+      "tag": "@proxy_kafee جاوید شاه 👑 22",
       "type": "shadowsocks",
       "server": "89.222.112.210",
       "server_port": 19999,
@@ -6212,7 +6527,7 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "@FarazV2ray 74",
+      "tag": "@FarazV2ray 75",
       "type": "shadowsocks",
       "server": "leviko-ro5240.shopingggg.ir",
       "server_port": 19999,
@@ -6292,6 +6607,14 @@
       "password": "faBAoD54k87UJG7"
     },
     {
+      "tag": "🇩🇪 کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@",
+      "type": "shadowsocks",
+      "server": "145.79.177.201",
+      "server_port": 8388,
+      "method": "aes-256-gcm",
+      "password": "itzvpn@321"
+    },
+    {
       "tag": "🇩🇪کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 4",
       "type": "shadowsocks",
       "server": "145.79.177.201",
@@ -6316,7 +6639,15 @@
       "password": "itzvpn@321"
     },
     {
-      "tag": "🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 8",
+      "tag": "Pilot • Dedicated Internet Access (DIA) • 到期日：30号 2",
+      "type": "shadowsocks",
+      "server": "16.8.9.3",
+      "server_port": 8443,
+      "method": "aes-256-gcm",
+      "password": "m13uRzJs5YfZXFkaPTuxYdI8Ee+4nvvg"
+    },
+    {
+      "tag": "🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 9",
       "type": "shadowsocks",
       "server": "15.204.247.244",
       "server_port": 4444,
@@ -6324,7 +6655,7 @@
       "password": "pKEW8JPByTVTLtM"
     },
     {
-      "tag": "@FarazV2ray 75",
+      "tag": "@FarazV2ray 76",
       "type": "shadowsocks",
       "server": "139.162.177.117",
       "server_port": 443,
@@ -6332,7 +6663,7 @@
       "password": "51orupeuajr3e7jf"
     },
     {
-      "tag": "@FarazV2ray 76",
+      "tag": "@FarazV2ray 77",
       "type": "shadowsocks",
       "server": "139.162.177.117",
       "server_port": 8443,
@@ -6655,6 +6986,42 @@
       "tls": {
         "enabled": true,
         "server_name": "cloudflare.node-ssl.cdn-alibaba.com"
+      }
+    },
+    {
+      "tag": "韩国_31",
+      "type": "trojan",
+      "server": "01a.seoulcityhall.com.ua",
+      "server_port": 2051,
+      "password": "6e1b9a65-884f-3aa9-9469-bf6ec0f08610",
+      "tls": {
+        "enabled": true,
+        "server_name": "45.32.28.232",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "韩国_32",
+      "type": "trojan",
+      "server": "02a.seoulcitygovernment.com.ua",
+      "server_port": 2050,
+      "password": "6e1b9a65-884f-3aa9-9469-bf6ec0f08610",
+      "tls": {
+        "enabled": true,
+        "server_name": "45.32.28.232",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "台湾_54",
+      "type": "trojan",
+      "server": "a04.taipeicitygovernment.com.ua",
+      "server_port": 3462,
+      "password": "6e1b9a65-884f-3aa9-9469-bf6ec0f08610",
+      "tls": {
+        "enabled": true,
+        "server_name": "45.32.28.232",
+        "insecure": true
       }
     },
     {
@@ -7012,6 +7379,46 @@
       }
     },
     {
+      "tag": "hk3.wuotanz.xyz:443",
+      "type": "trojan",
+      "server": "hk3.wuotanz.xyz",
+      "server_port": 443,
+      "password": "9fee1c7e-4392-4ae2-8366-32b113b80c8b",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk3.wuotanz.xyz",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
+    },
+    {
+      "tag": "tw.wuotanz.xyz:443",
+      "type": "trojan",
+      "server": "tw.wuotanz.xyz",
+      "server_port": 443,
+      "password": "9fee1c7e-4392-4ae2-8366-32b113b80c8b",
+      "tls": {
+        "enabled": true,
+        "server_name": "tw.wuotanz.xyz",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
+    },
+    {
       "tag": "Hong Kong Netvigator",
       "type": "trojan",
       "server": "219.79.214.159",
@@ -7268,6 +7675,54 @@
       }
     },
     {
+      "tag": "@V2rayng_Fast 28",
+      "type": "trojan",
+      "server": "2606:4700:4408::ac40:9bd1",
+      "server_port": 443,
+      "password": "SvCfTrojanbcdd0a945ddc",
+      "tls": {
+        "enabled": true,
+        "server_name": "proxy.csctvawtfagent.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/trojan-cf",
+        "headers": {
+          "Host": "proxy.csctvawtfagent.com"
+        }
+      }
+    },
+    {
+      "tag": "@V2rayng_Fast 29",
+      "type": "trojan",
+      "server": "2a06:98c1:3120::7",
+      "server_port": 443,
+      "password": "SvCfTrojanbcdd0a945ddc",
+      "tls": {
+        "enabled": true,
+        "server_name": "proxy.csctvawtfagent.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ]
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/trojan-cf",
+        "headers": {
+          "Host": "proxy.csctvawtfagent.com"
+        }
+      }
+    },
+    {
       "tag": "filembad-155",
       "type": "trojan",
       "server": "2a06:98c1:3120::7",
@@ -7314,6 +7769,22 @@
         "headers": {
           "Host": "proxy.csctvawtfagent.com"
         }
+      }
+    },
+    {
+      "tag": "canfingV2rayNG-159",
+      "type": "trojan",
+      "server": "proxy.csctvawtfagent.com",
+      "server_port": 443,
+      "password": "SvCfTrojanbcdd0a945ddc",
+      "tls": {
+        "enabled": true,
+        "server_name": "proxy.csctvawtfagent.com",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/trojan-cf"
       }
     },
     {
@@ -7656,6 +8127,21 @@
     },
     {
       "tag": "v2ray_configs_pool-142",
+      "type": "trojan",
+      "server": "sclass-b1.catcat321.com",
+      "server_port": 20027,
+      "password": "d7563108-615c-4338-a7bd-77f359869a4a",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk.catxstar.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "v2ray_configs_pool-167",
       "type": "trojan",
       "server": "sclass-b1.catcat321.com",
       "server_port": 20027,
@@ -9176,7 +9662,7 @@
       }
     },
     {
-      "tag": "🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 9",
+      "tag": "🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 10",
       "type": "vless",
       "server": "47.253.226.114",
       "server_port": 443,
@@ -9230,7 +9716,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 77",
+      "tag": "@FarazV2ray 78",
       "type": "vless",
       "server": "91.107.246.183",
       "server_port": 443,
@@ -9283,7 +9769,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 78",
+      "tag": "@FarazV2ray 79",
       "type": "vless",
       "server": "london1.herfeishoo20.com",
       "server_port": 443,
@@ -9844,6 +10330,50 @@
       }
     },
     {
+      "tag": "@proxy_kafee جاوید شاه 👑 1",
+      "type": "vless",
+      "server": "zibanabz.jonsonvip.ir",
+      "server_port": 3939,
+      "uuid": "09f985f1-ce18-4aca-b524-9ec55f089e04",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "ai.android",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA",
+          "short_id": "d9a2600fdecd7be2"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "@FarazV2ray 80",
+      "type": "vless",
+      "server": "zibanabz.jonsonvip.ir",
+      "server_port": 3939,
+      "uuid": "09f985f1-ce18-4aca-b524-9ec55f089e04",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "ai.android",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA",
+          "short_id": "d9a2600fdecd7be2"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "vix.nsa03.com:9000",
       "type": "vless",
       "server": "vix.nsa03.com",
@@ -9929,7 +10459,7 @@
       }
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 33",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 35",
       "type": "vless",
       "server": "foriran.captain-na.com",
       "server_port": 49448,
@@ -10022,7 +10552,7 @@
       "uuid": "0d7fc4a8-3333-4bdd-ac2c-6556d0a0df13"
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 34",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 36",
       "type": "vless",
       "server": "140.225.209.136",
       "server_port": 24443,
@@ -10063,7 +10593,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 79",
+      "tag": "@FarazV2ray 81",
       "type": "vless",
       "server": "ww.fervian.ir",
       "server_port": 443,
@@ -10105,7 +10635,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 80",
+      "tag": "@FarazV2ray 82",
       "type": "vless",
       "server": "wwww.fervian.ir",
       "server_port": 443,
@@ -10620,7 +11150,7 @@
       }
     },
     {
-      "tag": "🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 10",
+      "tag": "🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 11",
       "type": "vless",
       "server": "159.89.87.21",
       "server_port": 28190,
@@ -11421,6 +11951,28 @@
       "uuid": "2292ece4-fccf-42af-9673-61e60eb79c51"
     },
     {
+      "tag": "🔶43@oneclickvpnkeys",
+      "type": "vless",
+      "server": "77.83.247.149",
+      "server_port": 443,
+      "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
+          "short_id": "1b430b2d"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "@Vpn_Tehran 💚 کانال تلگرام 3",
       "type": "vless",
       "server": "77.83.247.149",
@@ -11527,6 +12079,28 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "canfingV2rayNG-208",
+      "type": "vless",
+      "server": "77.83.247.149",
+      "server_port": 443,
+      "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
+          "short_id": "1b430b2d"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
         }
       }
     },
@@ -11664,7 +12238,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 81",
+      "tag": "@FarazV2ray 83",
       "type": "vless",
       "server": "ov-france1.09vpn.com",
       "server_port": 80,
@@ -11779,7 +12353,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 82",
+      "tag": "@FarazV2ray 84",
       "type": "vless",
       "server": "p11real1.greewebservices.ir",
       "server_port": 1020,
@@ -11800,7 +12374,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 83",
+      "tag": "@FarazV2ray 85",
       "type": "vless",
       "server": "p11real2.greewebservices.ir",
       "server_port": 1030,
@@ -11821,7 +12395,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 84",
+      "tag": "@FarazV2ray 86",
       "type": "vless",
       "server": "p11real3.greewebservices.ir",
       "server_port": 1040,
@@ -11842,7 +12416,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 85",
+      "tag": "@FarazV2ray 87",
       "type": "vless",
       "server": "p1real2.greewebservices.ir",
       "server_port": 1240,
@@ -11863,7 +12437,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 86",
+      "tag": "@FarazV2ray 88",
       "type": "vless",
       "server": "p1real4.greewebservices.ir",
       "server_port": 1260,
@@ -11884,7 +12458,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 87",
+      "tag": "@FarazV2ray 89",
       "type": "vless",
       "server": "p1real5.greewebservices.ir",
       "server_port": 1270,
@@ -12158,6 +12732,28 @@
       }
     },
     {
+      "tag": "🔶39@oneclickvpnkeys",
+      "type": "vless",
+      "server": "3635cct.nl20.h1clayd.shop",
+      "server_port": 443,
+      "uuid": "2fdf0aa3-2133-471b-a20e-c1abcf3fee74",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "3635cct.nl20.h1clayd.shop",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "3NaCOBUb50z09hFJyI2X3RyW-FNEiC2PDxP8BssY-2c",
+          "short_id": "ba451acdec853fb8"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "🇮🇳کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@",
       "type": "vless",
       "server": "2.59.183.167",
@@ -12380,6 +12976,48 @@
       }
     },
     {
+      "tag": "🔰 @prrofile_purple (تلگرام) 49",
+      "type": "vless",
+      "server": "p1tun0.greewebservices.ir",
+      "server_port": 2053,
+      "uuid": "32cd100a-bc53-41c9-a2e4-ffa553ce9509",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.aparat.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "ZlyoIAVvDFN8KARLfQv1-OHD2ivwIwNcZbcqY5Qz2Fo",
+          "short_id": "fac9ca37589c58de"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      }
+    },
+    {
+      "tag": "🔰 @prrofile_purple (تلگرام) 50",
+      "type": "vless",
+      "server": "p1tun5.greewebservices.ir",
+      "server_port": 2086,
+      "uuid": "32cd100a-bc53-41c9-a2e4-ffa553ce9509",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.aparat.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "ZlyoIAVvDFN8KARLfQv1-OHD2ivwIwNcZbcqY5Qz2Fo",
+          "short_id": "fac9ca37589c58de"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      }
+    },
+    {
       "tag": "✅@vmessprotocol 45",
       "type": "vless",
       "server": "08027.sdwan.digitaldashcloud.com",
@@ -12517,6 +13155,30 @@
       }
     },
     {
+      "tag": "🔶41@oneclickvpnkeys",
+      "type": "vless",
+      "server": "81.90.17.116",
+      "server_port": 777,
+      "uuid": "3716f057-f2d3-4924-8998-7a5729af7304",
+      "tls": {
+        "enabled": true,
+        "server_name": "it.nvidia.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU",
+          "short_id": "8a0cce76"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
       "tag": "کانال+:+@V2rayNGvpni 6",
       "type": "vless",
       "server": "104.31.16.36",
@@ -12600,6 +13262,28 @@
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🔶37@oneclickvpnkeys",
+      "type": "vless",
+      "server": "45.90.59.15",
+      "server_port": 443,
+      "uuid": "3950b45e-740d-4dca-ac95-505ec8534592",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY",
+          "short_id": "19253fae84102271"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       }
     },
@@ -12906,7 +13590,31 @@
       }
     },
     {
-      "tag": "@FarazV2ray 88",
+      "tag": "shshjsidi.pages.dev",
+      "type": "vless",
+      "server": "shshjsidi.pages.dev",
+      "server_port": 443,
+      "uuid": "40a6146d-c4e3-4e2d-87e4-ab5ad161ecce",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "shshjsidi.pages.dev",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "shshjsidi.pages.dev"
+        }
+      }
+    },
+    {
+      "tag": "@FarazV2ray 90",
       "type": "vless",
       "server": "sc-thenetherlands1.09vpn.com",
       "server_port": 80,
@@ -12920,7 +13628,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 89",
+      "tag": "@FarazV2ray 91",
       "type": "vless",
       "server": "sc-thenetherlands1.09vpn.com",
       "server_port": 80,
@@ -12978,7 +13686,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 90",
+      "tag": "@FarazV2ray 92",
       "type": "vless",
       "server": "5.104.74.56",
       "server_port": 8443,
@@ -13195,6 +13903,30 @@
           "enabled": true,
           "fingerprint": "chrome"
         }
+      }
+    },
+    {
+      "tag": "🔶32@oneclickvpnkeys",
+      "type": "vless",
+      "server": "185.103.164.69",
+      "server_port": 8443,
+      "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
+      "tls": {
+        "enabled": true,
+        "server_name": "ch3.skskks.top",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY",
+          "short_id": "81628ceb"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc"
       }
     },
     {
@@ -13507,7 +14239,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 49",
+      "tag": "🔰 @prrofile_purple (تلگرام) 51",
       "type": "vless",
       "server": "p1real2.greewebservices.ir",
       "server_port": 1240,
@@ -13528,7 +14260,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 50",
+      "tag": "🔰 @prrofile_purple (تلگرام) 52",
       "type": "vless",
       "server": "p1real4.greewebservices.ir",
       "server_port": 1260,
@@ -13549,7 +14281,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 91",
+      "tag": "@FarazV2ray 93",
       "type": "vless",
       "server": "p1real5.greewebservices.ir",
       "server_port": 1270,
@@ -13625,7 +14357,7 @@
       }
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 35",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 37",
       "type": "vless",
       "server": "15.204.97.216",
       "server_port": 23576,
@@ -13742,7 +14474,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 92",
+      "tag": "@FarazV2ray 94",
       "type": "vless",
       "server": "51.158.206.26",
       "server_port": 23576,
@@ -13763,7 +14495,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 93",
+      "tag": "@FarazV2ray 95",
       "type": "vless",
       "server": "51.158.206.26",
       "server_port": 23576,
@@ -13872,7 +14604,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 94",
+      "tag": "@FarazV2ray 96",
       "type": "vless",
       "server": "51.158.206.26",
       "server_port": 23576,
@@ -13894,7 +14626,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 95",
+      "tag": "@FarazV2ray 97",
       "type": "vless",
       "server": "51.158.206.26",
       "server_port": 23576,
@@ -13938,7 +14670,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 96",
+      "tag": "@FarazV2ray 98",
       "type": "vless",
       "server": "51.158.206.26",
       "server_port": 23576,
@@ -14396,7 +15128,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 97",
+      "tag": "@FarazV2ray 99",
       "type": "vless",
       "server": "51.158.206.34",
       "server_port": 23576,
@@ -14418,7 +15150,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 98",
+      "tag": "@FarazV2ray 100",
       "type": "vless",
       "server": "51.158.206.34",
       "server_port": 23576,
@@ -14983,7 +15715,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 51",
+      "tag": "🔰 @prrofile_purple (تلگرام) 53",
       "type": "vless",
       "server": "51.158.206.98",
       "server_port": 23576,
@@ -15048,7 +15780,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 99",
+      "tag": "@FarazV2ray 101",
       "type": "vless",
       "server": "62.210.91.10",
       "server_port": 23576,
@@ -15070,7 +15802,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 100",
+      "tag": "@FarazV2ray 102",
       "type": "vless",
       "server": "62.210.91.10",
       "server_port": 23576,
@@ -15158,7 +15890,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 101",
+      "tag": "@FarazV2ray 103",
       "type": "vless",
       "server": "62.210.91.10",
       "server_port": 23576,
@@ -15180,7 +15912,29 @@
       }
     },
     {
-      "tag": "@FarazV2ray 102",
+      "tag": "filembad-251",
+      "type": "vless",
+      "server": "62.210.91.10",
+      "server_port": 23576,
+      "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fuck.rkn",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+          "short_id": "01"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "@FarazV2ray 104",
       "type": "vless",
       "server": "62.210.91.2",
       "server_port": 23576,
@@ -15202,7 +15956,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 103",
+      "tag": "@FarazV2ray 105",
       "type": "vless",
       "server": "62.210.91.2",
       "server_port": 23576,
@@ -15286,7 +16040,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 104",
+      "tag": "@FarazV2ray 106",
       "type": "vless",
       "server": "62.210.91.2",
       "server_port": 23576,
@@ -15308,7 +16062,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 105",
+      "tag": "@FarazV2ray 107",
       "type": "vless",
       "server": "62.210.91.2",
       "server_port": 23576,
@@ -15528,7 +16282,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 106",
+      "tag": "@FarazV2ray 108",
       "type": "vless",
       "server": "62.210.91.2",
       "server_port": 23576,
@@ -15974,6 +16728,30 @@
       "server": "193.58.119.134",
       "server_port": 443,
       "uuid": "4e0f7ef4-4ce6-4de6-bfb9-5b831436bedf"
+    },
+    {
+      "tag": "filembad-256",
+      "type": "vless",
+      "server": "104.16.10.9",
+      "server_port": 443,
+      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp3.yohototo.top",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/tyxyws",
+        "headers": {
+          "Host": "jp3.yohototo.top"
+        }
+      }
     },
     {
       "tag": "US美国(v2clash.blog 2026-11.29更新) 2",
@@ -16514,6 +17292,28 @@
       "uuid": "52e194ba-cdf5-4a7d-d146-d8b06f8a698b"
     },
     {
+      "tag": "🔶5@oneclickvpnkeys",
+      "type": "vless",
+      "server": "155.254.35.151",
+      "server_port": 443,
+      "uuid": "52e7885a-48e3-49cf-9dbc-c6eccffcdb6b",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "dl.google.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "VcDy9P0ADqhnoVqFH2g4TpcsLMqGt_IxkOhlY-e2zDU",
+          "short_id": "feb3ad46"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "🔸14@oneclickvpnkeys",
       "type": "vless",
       "server": "155.254.35.151",
@@ -16645,7 +17445,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 107",
+      "tag": "@FarazV2ray 109",
       "type": "vless",
       "server": "cdn-usa.peregrine-sub.net",
       "server_port": 25323,
@@ -17050,7 +17850,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 52",
+      "tag": "🔰 @prrofile_purple (تلگرام) 54",
       "type": "vless",
       "server": "199.232.78.160",
       "server_port": 443,
@@ -17069,7 +17869,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 53",
+      "tag": "🔰 @prrofile_purple (تلگرام) 55",
       "type": "vless",
       "server": "wwww.qarvian.ir",
       "server_port": 443,
@@ -17088,7 +17888,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 54",
+      "tag": "🔰 @prrofile_purple (تلگرام) 56",
       "type": "vless",
       "server": "wwww.qarvian.ir",
       "server_port": 443,
@@ -17128,7 +17928,7 @@
       }
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 36",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 38",
       "type": "vless",
       "server": "62.60.216.151",
       "server_port": 443,
@@ -17154,7 +17954,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 55",
+      "tag": "🔰 @prrofile_purple (تلگرام) 57",
       "type": "vless",
       "server": "91.107.158.146",
       "server_port": 35619,
@@ -17175,7 +17975,49 @@
       }
     },
     {
-      "tag": "@V2rayng_Fast 24",
+      "tag": "@V2rayng_Fast 30",
+      "type": "vless",
+      "server": "91.107.158.146",
+      "server_port": 35619,
+      "uuid": "5ccdd217-64b3-4db0-a469-670d591b5318",
+      "tls": {
+        "enabled": true,
+        "server_name": "play.google.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "RmJBzxmE3hK4FHfXFVAs78hICID8axKhC8o0nN1nUng",
+          "short_id": "1b"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "@V2rayng_Fast 31",
+      "type": "vless",
+      "server": "91.107.158.146",
+      "server_port": 35619,
+      "uuid": "5ccdd217-64b3-4db0-a469-670d591b5318",
+      "tls": {
+        "enabled": true,
+        "server_name": "play.google.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "RmJBzxmE3hK4FHfXFVAs78hICID8axKhC8o0nN1nUng",
+          "short_id": "1b"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "@V2rayng_Fast 32",
       "type": "vless",
       "server": "91.107.158.146",
       "server_port": 35619,
@@ -17328,7 +18170,7 @@
       "uuid": "5fb1acf8-1177-442f-8ccd-025488156895"
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 37",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 39",
       "type": "vless",
       "server": "176.126.122.121",
       "server_port": 443,
@@ -17370,7 +18212,7 @@
       }
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 38",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 40",
       "type": "vless",
       "server": "hostelers-vocatives.freevideochats.org",
       "server_port": 443,
@@ -17391,7 +18233,7 @@
       }
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 39",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 41",
       "type": "vless",
       "server": "sawyers-debrief.sports-streams.org",
       "server_port": 443,
@@ -17538,6 +18380,28 @@
       "transport": {
         "type": "ws",
         "path": "/"
+      }
+    },
+    {
+      "tag": "filembad-278",
+      "type": "vless",
+      "server": "79.182.72.77",
+      "server_port": 443,
+      "uuid": "63752397-93b6-4508-960e-d02af372e220",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "4d4f0et.ee5.tidalnest.shop",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI",
+          "short_id": "e8295d03424ff37a"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       }
     },
     {
@@ -18002,47 +18866,31 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 56",
+      "tag": "🇺🇾@vpn_ioss ♻️ سرورهای بیشتر عضو شو",
       "type": "vless",
-      "server": "146.75.59.186",
+      "server": "185.121.179.122",
       "server_port": 443,
-      "uuid": "64ce5faf-427b-4dd1-926c-6b7ced6b8c38",
+      "uuid": "63c5f8b3-3d3d-46a9-ae1f-58635cdaf891",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cdn.akamai.steamstatic.com",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net."
-        }
-      }
-    },
-    {
-      "tag": "🔰 @prrofile_purple (تلگرام) 57",
-      "type": "vless",
-      "server": "146.75.59.186",
-      "server_port": 443,
-      "uuid": "64ce5faf-427b-4dd1-926c-6b7ced6b8c38",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn.akamai.steamstatic.com",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net."
+        "server_name": "de.stream-node6.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg",
+          "short_id": "98753667b2406829"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       }
     },
     {
       "tag": "🔰 @prrofile_purple (تلگرام) 58",
       "type": "vless",
-      "server": "199.232.78.159",
+      "server": "146.75.59.186",
       "server_port": 443,
       "uuid": "64ce5faf-427b-4dd1-926c-6b7ced6b8c38",
       "tls": {
@@ -18054,14 +18902,14 @@
         "type": "ws",
         "path": "/",
         "headers": {
-          "Host": "copy_az_channel_NUFiLTER_8i.global.ssl.fastly.net."
+          "Host": "copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net."
         }
       }
     },
     {
       "tag": "🔰 @prrofile_purple (تلگرام) 59",
       "type": "vless",
-      "server": "199.232.78.159",
+      "server": "146.75.59.186",
       "server_port": 443,
       "uuid": "64ce5faf-427b-4dd1-926c-6b7ced6b8c38",
       "tls": {
@@ -18073,7 +18921,7 @@
         "type": "ws",
         "path": "/",
         "headers": {
-          "Host": "copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net."
+          "Host": "copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net."
         }
       }
     },
@@ -18099,7 +18947,7 @@
     {
       "tag": "🔰 @prrofile_purple (تلگرام) 61",
       "type": "vless",
-      "server": "199.232.78.160",
+      "server": "199.232.78.159",
       "server_port": 443,
       "uuid": "64ce5faf-427b-4dd1-926c-6b7ced6b8c38",
       "tls": {
@@ -18111,13 +18959,32 @@
         "type": "ws",
         "path": "/",
         "headers": {
-          "Host": "copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net."
+          "Host": "copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net."
         }
       }
     },
     {
       "tag": "🔰 @prrofile_purple (تلگرام) 62",
       "type": "vless",
+      "server": "199.232.78.159",
+      "server_port": 443,
+      "uuid": "64ce5faf-427b-4dd1-926c-6b7ced6b8c38",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.akamai.steamstatic.com",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "copy_az_channel_NUFiLTER_8i.global.ssl.fastly.net."
+        }
+      }
+    },
+    {
+      "tag": "🔰 @prrofile_purple (تلگرام) 63",
+      "type": "vless",
       "server": "199.232.78.160",
       "server_port": 443,
       "uuid": "64ce5faf-427b-4dd1-926c-6b7ced6b8c38",
@@ -18135,9 +19002,50 @@
       }
     },
     {
-      "tag": "@FarazV2ray 108",
+      "tag": "🔰 @prrofile_purple (تلگرام) 64",
+      "type": "vless",
+      "server": "199.232.78.160",
+      "server_port": 443,
+      "uuid": "64ce5faf-427b-4dd1-926c-6b7ced6b8c38",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.akamai.steamstatic.com",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net."
+        }
+      }
+    },
+    {
+      "tag": "@FarazV2ray 110",
       "type": "vless",
       "server": "104.247.222.25",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🔶33@oneclickvpnkeys",
+      "type": "vless",
+      "server": "138.199.55.233",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -18223,7 +19131,29 @@
       }
     },
     {
-      "tag": "@FarazV2ray 109",
+      "tag": "🔶10@oneclickvpnkeys",
+      "type": "vless",
+      "server": "147.90.31.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "@FarazV2ray 111",
       "type": "vless",
       "server": "147.90.31.16",
       "server_port": 52014,
@@ -18263,6 +19193,28 @@
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🔶7@oneclickvpnkeys",
+      "type": "vless",
+      "server": "147.90.31.25",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       }
     },
@@ -18380,6 +19332,28 @@
       "tag": "🔺67@oneclickvpnkeys",
       "type": "vless",
       "server": "151.242.31.142",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🔶1@oneclickvpnkeys",
+      "type": "vless",
+      "server": "151.242.31.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -18839,7 +19813,7 @@
       }
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 40",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 42",
       "type": "vless",
       "server": "167.71.75.187",
       "server_port": 8443,
@@ -19081,6 +20055,28 @@
       }
     },
     {
+      "tag": "🔶40@oneclickvpnkeys",
+      "type": "vless",
+      "server": "172.99.189.151",
+      "server_port": 8443,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "adfstat.yandex.ru",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "YFZ 867 @Outline_Vpn",
       "type": "vless",
       "server": "172.99.189.151",
@@ -19134,6 +20130,28 @@
       "tls": {
         "enabled": true,
         "server_name": "cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🔶42@oneclickvpnkeys",
+      "type": "vless",
+      "server": "172.99.189.98",
+      "server_port": 8443,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "adfstat.yandex.ru",
         "insecure": false,
         "reality": {
           "enabled": true,
@@ -19477,7 +20495,7 @@
       }
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 41",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 43",
       "type": "vless",
       "server": "178.208.186.7",
       "server_port": 52014,
@@ -19673,9 +20691,53 @@
       }
     },
     {
+      "tag": "🔶36@oneclickvpnkeys",
+      "type": "vless",
+      "server": "178.83.150.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "YFZ 811 @Outline_Vpn",
       "type": "vless",
       "server": "178.83.150.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🔶14@oneclickvpnkeys",
+      "type": "vless",
+      "server": "178.83.209.106",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -19739,7 +20801,7 @@
       }
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 42",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 44",
       "type": "vless",
       "server": "178.83.209.106",
       "server_port": 52014,
@@ -19937,7 +20999,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 110",
+      "tag": "@FarazV2ray 112",
       "type": "vless",
       "server": "178.83.209.79",
       "server_port": 52014,
@@ -20421,7 +21483,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 111",
+      "tag": "@FarazV2ray 113",
       "type": "vless",
       "server": "185.164.175.115",
       "server_port": 52014,
@@ -20553,7 +21615,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 112",
+      "tag": "@FarazV2ray 114",
       "type": "vless",
       "server": "185.164.175.52",
       "server_port": 52014,
@@ -20685,7 +21747,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 113",
+      "tag": "@FarazV2ray 115",
       "type": "vless",
       "server": "185.164.175.88",
       "server_port": 52014,
@@ -20707,7 +21769,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 114",
+      "tag": "@FarazV2ray 116",
       "type": "vless",
       "server": "185.204.92.7",
       "server_port": 52014,
@@ -20729,7 +21791,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 115",
+      "tag": "@FarazV2ray 117",
       "type": "vless",
       "server": "185.222.203.16",
       "server_port": 52014,
@@ -20751,7 +21813,7 @@
       }
     },
     {
-      "tag": "🇺🇾@vpn_ioss ♻️ سرورهای بیشتر عضو شو",
+      "tag": "🇺🇾@vpn_ioss ♻️ سرورهای بیشتر عضو شو 2",
       "type": "vless",
       "server": "185.222.203.16",
       "server_port": 52014,
@@ -20949,7 +22011,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 116",
+      "tag": "@FarazV2ray 118",
       "type": "vless",
       "server": "188.191.111.17",
       "server_port": 52014,
@@ -20993,7 +22055,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 117",
+      "tag": "@FarazV2ray 119",
       "type": "vless",
       "server": "188.191.111.37",
       "server_port": 52014,
@@ -21125,7 +22187,7 @@
       }
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 43",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 45",
       "type": "vless",
       "server": "194.45.47.7",
       "server_port": 52014,
@@ -21389,6 +22451,28 @@
       }
     },
     {
+      "tag": "canfingV2rayNG-297",
+      "type": "vless",
+      "server": "212.60.154.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "filembad-244 2",
       "type": "vless",
       "server": "212.60.154.7",
@@ -21631,7 +22715,7 @@
       }
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 44",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 46",
       "type": "vless",
       "server": "217.217.212.43",
       "server_port": 52014,
@@ -21939,7 +23023,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 118",
+      "tag": "@FarazV2ray 120",
       "type": "vless",
       "server": "45.43.206.43",
       "server_port": 52014,
@@ -22058,6 +23142,28 @@
       "tls": {
         "enabled": true,
         "server_name": "adfstat.yandex.ru",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🔶31@oneclickvpnkeys",
+      "type": "vless",
+      "server": "62.41.37.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
         "insecure": false,
         "reality": {
           "enabled": true,
@@ -22203,6 +23309,28 @@
       }
     },
     {
+      "tag": "✅@vmessprotocol 75",
+      "type": "vless",
+      "server": "64.204.147.97",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "🍉5@oneclickvpnkeys",
       "type": "vless",
       "server": "64.204.147.97",
@@ -22247,7 +23375,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 75",
+      "tag": "✅@vmessprotocol 76",
       "type": "vless",
       "server": "76.9.109.52",
       "server_port": 52014,
@@ -22335,7 +23463,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 76",
+      "tag": "✅@vmessprotocol 77",
       "type": "vless",
       "server": "79.127.141.110",
       "server_port": 52014,
@@ -22353,6 +23481,28 @@
         "utls": {
           "enabled": true,
           "fingerprint": "random"
+        }
+      }
+    },
+    {
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 47",
+      "type": "vless",
+      "server": "79.127.141.110",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       }
     },
@@ -22401,7 +23551,51 @@
       }
     },
     {
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 48",
+      "type": "vless",
+      "server": "79.127.141.110",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      }
+    },
+    {
       "tag": "YFZ 874 @Outline_Vpn",
+      "type": "vless",
+      "server": "79.127.141.110",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      }
+    },
+    {
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 49",
       "type": "vless",
       "server": "79.127.141.110",
       "server_port": 52014,
@@ -22445,7 +23639,29 @@
       }
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 45",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 50",
+      "type": "vless",
+      "server": "79.127.141.110",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      }
+    },
+    {
+      "tag": "🇧🇻@vpn_ioss ♻️ سرورهای بیشتر عضو شو 2",
       "type": "vless",
       "server": "79.127.141.110",
       "server_port": 52014,
@@ -22694,7 +23910,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 119",
+      "tag": "@FarazV2ray 121",
       "type": "vless",
       "server": "80.174.120.7",
       "server_port": 52014,
@@ -22716,7 +23932,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 77",
+      "tag": "✅@vmessprotocol 78",
       "type": "vless",
       "server": "80.174.120.7",
       "server_port": 52014,
@@ -22914,7 +24130,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 120",
+      "tag": "@FarazV2ray 122",
       "type": "vless",
       "server": "82.152.192.101",
       "server_port": 52014,
@@ -22958,7 +24174,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 121",
+      "tag": "@FarazV2ray 123",
       "type": "vless",
       "server": "82.152.192.117",
       "server_port": 52014,
@@ -23024,7 +24240,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 78",
+      "tag": "✅@vmessprotocol 79",
       "type": "vless",
       "server": "82.152.192.78",
       "server_port": 52014,
@@ -23090,7 +24306,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 79",
+      "tag": "✅@vmessprotocol 80",
       "type": "vless",
       "server": "82.153.233.43",
       "server_port": 52014,
@@ -23222,7 +24438,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 80",
+      "tag": "✅@vmessprotocol 81",
       "type": "vless",
       "server": "82.153.62.188",
       "server_port": 52014,
@@ -23354,7 +24570,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 81",
+      "tag": "✅@vmessprotocol 82",
       "type": "vless",
       "server": "82.153.62.25",
       "server_port": 52014,
@@ -23728,6 +24944,28 @@
       }
     },
     {
+      "tag": "✅@vmessprotocol 83",
+      "type": "vless",
+      "server": "87.82.61.124",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      }
+    },
+    {
       "tag": "🧭5@oneclickvpnkeys",
       "type": "vless",
       "server": "87.83.235.16",
@@ -23816,7 +25054,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 82",
+      "tag": "✅@vmessprotocol 84",
       "type": "vless",
       "server": "87.86.208.7",
       "server_port": 52014,
@@ -23834,6 +25072,28 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "canfingV2rayNG-313",
+      "type": "vless",
+      "server": "87.86.210.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
         }
       }
     },
@@ -23860,7 +25120,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 83",
+      "tag": "✅@vmessprotocol 85",
       "type": "vless",
       "server": "89.40.166.16",
       "server_port": 52014,
@@ -23882,7 +25142,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 84",
+      "tag": "✅@vmessprotocol 86",
       "type": "vless",
       "server": "89.40.166.7",
       "server_port": 52014,
@@ -23926,7 +25186,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 85",
+      "tag": "✅@vmessprotocol 87",
       "type": "vless",
       "server": "89.40.166.7",
       "server_port": 52014,
@@ -23944,6 +25204,28 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "✅@vmessprotocol 88",
+      "type": "vless",
+      "server": "89.40.166.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
         }
       }
     },
@@ -23983,7 +25265,7 @@
       }
     },
     {
-      "tag": "🇧🇻@vpn_ioss ♻️ سرورهای بیشتر عضو شو 2",
+      "tag": "🇧🇻@vpn_ioss ♻️ سرورهای بیشتر عضو شو 3",
       "type": "vless",
       "server": "93.177.115.79",
       "server_port": 52014,
@@ -24071,7 +25353,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 122",
+      "tag": "@FarazV2ray 124",
       "type": "vless",
       "server": "93.177.115.88",
       "server_port": 52014,
@@ -24115,7 +25397,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 86",
+      "tag": "✅@vmessprotocol 89",
       "type": "vless",
       "server": "95.155.131.16",
       "server_port": 52014,
@@ -24379,6 +25661,28 @@
       }
     },
     {
+      "tag": "🇦🇪@vpn_ioss ♻️ سرورهای بیشتر عضو شو 2",
+      "type": "vless",
+      "server": "leviko-fr6066.shopingggg.ir",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "🇦🇲@vpn_ioss ♻️ سرورهای بیشتر عضو شو 2",
       "type": "vless",
       "server": "leviko-fr6066.shopingggg.ir",
@@ -24511,7 +25815,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 123",
+      "tag": "@FarazV2ray 125",
       "type": "vless",
       "server": "leviko-it4516.shopingggg.ir",
       "server_port": 52014,
@@ -24577,7 +25881,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 124",
+      "tag": "@FarazV2ray 126",
       "type": "vless",
       "server": "leviko-it5711.shopingggg.ir",
       "server_port": 52014,
@@ -24621,7 +25925,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 87",
+      "tag": "✅@vmessprotocol 90",
       "type": "vless",
       "server": "leviko-it5711.shopingggg.ir",
       "server_port": 52014,
@@ -24672,7 +25976,7 @@
       "uuid": "6562121a-fa15-448d-a880-b127a1095875"
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 46",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 51",
       "type": "vless",
       "server": "195.123.226.21",
       "server_port": 443,
@@ -24849,6 +26153,27 @@
       }
     },
     {
+      "tag": "🇸🇬کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 3",
+      "type": "vless",
+      "server": "103.106.229.177",
+      "server_port": 21001,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+          "short_id": "a51c3ccb2320024a"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "snapp.ir:80",
       "type": "vless",
       "server": "snapp.ir",
@@ -24978,7 +26303,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 63",
+      "tag": "🔰 @prrofile_purple (تلگرام) 65",
       "type": "vless",
       "server": "193.36.73.118",
       "server_port": 14948,
@@ -25144,6 +26469,29 @@
       }
     },
     {
+      "tag": "🇨🇦@vpn_ioss ♻️ سرورهای بیشتر عضو شو",
+      "type": "vless",
+      "server": "lay-prairie-corporation-lines.trycloudflare.com",
+      "server_port": 443,
+      "uuid": "73cb2e66-0fe3-463d-96b5-ddc2ffbb7050",
+      "tls": {
+        "enabled": true,
+        "server_name": "lay-prairie-corporation-lines.trycloudflare.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/AXiiovrXQp",
+        "headers": {
+          "Host": "lay-prairie-corporation-lines.trycloudflare.com"
+        }
+      }
+    },
+    {
       "tag": "🍉45@oneclickvpnkeys",
       "type": "vless",
       "server": "144.31.171.20",
@@ -25201,7 +26549,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 88",
+      "tag": "✅@vmessprotocol 91",
       "type": "vless",
       "server": "144.31.171.20",
       "server_port": 443,
@@ -25220,7 +26568,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 64",
+      "tag": "🔰 @prrofile_purple (تلگرام) 66",
       "type": "vless",
       "server": "48.102.142.231",
       "server_port": 443,
@@ -25242,7 +26590,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 89",
+      "tag": "✅@vmessprotocol 92",
       "type": "vless",
       "server": "45.76.249.222",
       "server_port": 2053,
@@ -25309,7 +26657,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 125",
+      "tag": "@FarazV2ray 127",
       "type": "vless",
       "server": "clash.zehh.de5.net",
       "server_port": 443,
@@ -25331,7 +26679,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 90",
+      "tag": "✅@vmessprotocol 93",
       "type": "vless",
       "server": "104.26.14.111",
       "server_port": 8443,
@@ -25354,7 +26702,7 @@
       }
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 47",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 52",
       "type": "vless",
       "server": "lfk45ky1.zibayeman.com",
       "server_port": 8443,
@@ -25505,7 +26853,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 65",
+      "tag": "🔰 @prrofile_purple (تلگرام) 67",
       "type": "vless",
       "server": "146.75.59.186",
       "server_port": 443,
@@ -25524,7 +26872,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 66",
+      "tag": "🔰 @prrofile_purple (تلگرام) 68",
       "type": "vless",
       "server": "wwww.qarvian.ir",
       "server_port": 443,
@@ -25543,7 +26891,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 67",
+      "tag": "🔰 @prrofile_purple (تلگرام) 69",
       "type": "vless",
       "server": "wwww.qarvian.ir",
       "server_port": 443,
@@ -25606,7 +26954,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 91",
+      "tag": "✅@vmessprotocol 94",
       "type": "vless",
       "server": "cdn76.whitenetwork.cloud",
       "server_port": 7452,
@@ -25728,7 +27076,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 92",
+      "tag": "✅@vmessprotocol 95",
       "type": "vless",
       "server": "714b03401f10.salzivo.ir",
       "server_port": 443,
@@ -25794,7 +27142,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 126",
+      "tag": "@FarazV2ray 128",
       "type": "vless",
       "server": "43.165.5.27",
       "server_port": 443,
@@ -25816,7 +27164,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 93",
+      "tag": "✅@vmessprotocol 96",
       "type": "vless",
       "server": "43.165.5.27",
       "server_port": 443,
@@ -25838,7 +27186,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 68",
+      "tag": "🔰 @prrofile_purple (تلگرام) 70",
       "type": "vless",
       "server": "areal5.greewebservices.ir",
       "server_port": 5455,
@@ -25881,7 +27229,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 127",
+      "tag": "@FarazV2ray 129",
       "type": "vless",
       "server": "ov-germany1.09vpn.com",
       "server_port": 80,
@@ -25908,7 +27256,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 94",
+      "tag": "✅@vmessprotocol 97",
       "type": "vless",
       "server": "5.9.254.194",
       "server_port": 16665,
@@ -26024,14 +27372,14 @@
       }
     },
     {
-      "tag": "@FarazV2ray 128",
+      "tag": "@FarazV2ray 130",
       "type": "vless",
       "server": "ci.cloudof1.ir",
       "server_port": 2053,
       "uuid": "800d3c1e-695b-44b7-b742-f85f39c873da"
     },
     {
-      "tag": "@proxy_kafee جاوید شاه 👑 13",
+      "tag": "@proxy_kafee جاوید شاه 👑 23",
       "type": "vless",
       "server": "176.97.212.22",
       "server_port": 2939,
@@ -26053,7 +27401,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 95",
+      "tag": "✅@vmessprotocol 98",
       "type": "vless",
       "server": "176.97.212.22",
       "server_port": 2939,
@@ -26075,7 +27423,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 96",
+      "tag": "✅@vmessprotocol 99",
       "type": "vless",
       "server": "176.97.212.22",
       "server_port": 2939,
@@ -26117,6 +27465,29 @@
         "headers": {
           "Host": "edC32e3B.bpb-PaNel-EN-87s.PAGes.dEv"
         }
+      }
+    },
+    {
+      "tag": "@proxy_kafee جاوید شاه 👑 2 2",
+      "type": "vless",
+      "server": "aws13-e282.ir-learn.com",
+      "server_port": 443,
+      "uuid": "80e679e1-36ba-4f0d-a0b6-6f14674e18ef",
+      "tls": {
+        "enabled": true,
+        "server_name": "aws13-e282.ir-learn.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh"
       }
     },
     {
@@ -26165,6 +27536,28 @@
       }
     },
     {
+      "tag": "🔶35@oneclickvpnkeys",
+      "type": "vless",
+      "server": "195.123.221.36",
+      "server_port": 443,
+      "uuid": "81cd8b38-b317-486b-a69c-2f826a37554e",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "gateway.icloud.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "VipZwLaadvfQx9wOY2H7YdTInaxy51QW56Bmfe2KQ24",
+          "short_id": "946d06b6b1377d54"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "canfingV2rayNG-320",
       "type": "vless",
       "server": "195.123.221.36",
@@ -26201,6 +27594,28 @@
           "enabled": true,
           "public_key": "VipZwLaadvfQx9wOY2H7YdTInaxy51QW56Bmfe2KQ24",
           "short_id": "946d06b6b1377d54"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🔰 @prrofile_purple (تلگرام) 71",
+      "type": "vless",
+      "server": "ir.persion.shop",
+      "server_port": 443,
+      "uuid": "827396b7-5bc0-53ed-9a7f-7c7c099ca562",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "ir.persion.shop",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "RtwYsUguNj-_QohsPZtCObepVHlO_e0bsWkWt4tus1Q",
+          "short_id": "2c98862f"
         },
         "utls": {
           "enabled": true,
@@ -26359,7 +27774,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 69",
+      "tag": "🔰 @prrofile_purple (تلگرام) 72",
       "type": "vless",
       "server": "199.232.78.159",
       "server_port": 443,
@@ -26513,7 +27928,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 97",
+      "tag": "✅@vmessprotocol 100",
       "type": "vless",
       "server": "136.234.9.12",
       "server_port": 52915,
@@ -26629,7 +28044,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 98",
+      "tag": "✅@vmessprotocol 101",
       "type": "vless",
       "server": "152.70.58.201",
       "server_port": 443,
@@ -26758,7 +28173,7 @@
       }
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 48",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 53",
       "type": "vless",
       "server": "199.195.198.44",
       "server_port": 443,
@@ -26780,7 +28195,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 129",
+      "tag": "@FarazV2ray 131",
       "type": "vless",
       "server": "185.53.143.115",
       "server_port": 24491,
@@ -26866,7 +28281,29 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 99",
+      "tag": "✅@vmessprotocol 102",
+      "type": "vless",
+      "server": "62.60.239.64",
+      "server_port": 443,
+      "uuid": "8be01479-c393-53a3-aa52-2793f97f54cc",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "gateway.icloud.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "Lt3GnE-zQF-EY4k041mX1Dk0CF0MaAF7Z8IvdoynpFE",
+          "short_id": "702d9123b1ff57d9"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "canfingV2rayNG-358",
       "type": "vless",
       "server": "62.60.239.64",
       "server_port": 443,
@@ -26889,6 +28326,28 @@
     },
     {
       "tag": "filembad-371",
+      "type": "vless",
+      "server": "62.60.239.64",
+      "server_port": 443,
+      "uuid": "8be01479-c393-53a3-aa52-2793f97f54cc",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "gateway.icloud.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "Lt3GnE-zQF-EY4k041mX1Dk0CF0MaAF7Z8IvdoynpFE",
+          "short_id": "702d9123b1ff57d9"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "✅@vmessprotocol 103",
       "type": "vless",
       "server": "62.60.239.64",
       "server_port": 443,
@@ -27040,7 +28499,7 @@
       "uuid": "8dcb7893-9191-4c71-b92a-4c3e52142030"
     },
     {
-      "tag": "✅@vmessprotocol 100",
+      "tag": "✅@vmessprotocol 104",
       "type": "vless",
       "server": "panel.jorvexo.ir",
       "server_port": 1152,
@@ -27106,7 +28565,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 70",
+      "tag": "🔰 @prrofile_purple (تلگرام) 73",
       "type": "vless",
       "server": "89.110.64.15",
       "server_port": 443,
@@ -27215,7 +28674,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 71",
+      "tag": "🔰 @prrofile_purple (تلگرام) 74",
       "type": "vless",
       "server": "132.243.242.115",
       "server_port": 9543,
@@ -27309,7 +28768,7 @@
       }
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 49",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 54",
       "type": "vless",
       "server": "wdefrer.iddns.ir",
       "server_port": 2087,
@@ -27369,7 +28828,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 72",
+      "tag": "🔰 @prrofile_purple (تلگرام) 75",
       "type": "vless",
       "server": "ytsdnol.localip.ir",
       "server_port": 2087,
@@ -27463,7 +28922,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 130",
+      "tag": "@FarazV2ray 132",
       "type": "vless",
       "server": "toolymusic.pcsfolder.ir",
       "server_port": 54801,
@@ -27708,7 +29167,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 101",
+      "tag": "✅@vmessprotocol 105",
       "type": "vless",
       "server": "o9rsajhx.zibayeman.com",
       "server_port": 8443,
@@ -27839,7 +29298,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 131",
+      "tag": "@FarazV2ray 133",
       "type": "vless",
       "server": "api2.safebridge.ir",
       "server_port": 8443,
@@ -27888,7 +29347,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 102",
+      "tag": "✅@vmessprotocol 106",
       "type": "vless",
       "server": "144.31.171.12",
       "server_port": 443,
@@ -27926,7 +29385,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 103",
+      "tag": "✅@vmessprotocol 107",
       "type": "vless",
       "server": "144.31.171.12",
       "server_port": 443,
@@ -27951,6 +29410,28 @@
         "path": "/",
         "headers": {
           "Host": "vixon.portab.org"
+        }
+      }
+    },
+    {
+      "tag": "Pilot • Dedicated Internet Access (DIA) • 到期日：30号 3",
+      "type": "vless",
+      "server": "16.8.9.3",
+      "server_port": 443,
+      "uuid": "9e447387-9824-4e06-8ae9-f4d8c8bd9fe7",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "addons.mozilla.org",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "nYxRHXyZIZaZrKJvXPLGgN1tk2Xdjq7C9mFHMAIUTXQ",
+          "short_id": "0b65f810089fdb11"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       }
     },
@@ -28114,7 +29595,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 73",
+      "tag": "🔰 @prrofile_purple (تلگرام) 76",
       "type": "vless",
       "server": "tg.riotvpn.eu",
       "server_port": 443,
@@ -28170,7 +29651,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 74",
+      "tag": "🔰 @prrofile_purple (تلگرام) 77",
       "type": "vless",
       "server": "84.32.209.118",
       "server_port": 443,
@@ -28378,7 +29859,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 104",
+      "tag": "✅@vmessprotocol 108",
       "type": "vless",
       "server": "162.159.234.3",
       "server_port": 443,
@@ -28895,7 +30376,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 75",
+      "tag": "🔰 @prrofile_purple (تلگرام) 78",
       "type": "vless",
       "server": "146.75.59.186",
       "server_port": 443,
@@ -29016,7 +30497,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 132",
+      "tag": "@FarazV2ray 134",
       "type": "vless",
       "server": "tajomk.co.uk",
       "server_port": 2083,
@@ -29038,7 +30519,7 @@
       }
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 50",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 55",
       "type": "vless",
       "server": "tajomk.co.uk",
       "server_port": 2083,
@@ -29384,7 +30865,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 105",
+      "tag": "✅@vmessprotocol 109",
       "type": "vless",
       "server": "163.245.42.56",
       "server_port": 443,
@@ -29557,7 +31038,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 106",
+      "tag": "✅@vmessprotocol 110",
       "type": "vless",
       "server": "104.16.117.43",
       "server_port": 2083,
@@ -29603,7 +31084,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 107",
+      "tag": "✅@vmessprotocol 111",
       "type": "vless",
       "server": "104.17.138.33",
       "server_port": 2083,
@@ -29649,7 +31130,7 @@
       }
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 51",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 56",
       "type": "vless",
       "server": "104.17.138.33",
       "server_port": 2083,
@@ -29672,7 +31153,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 108",
+      "tag": "✅@vmessprotocol 112",
       "type": "vless",
       "server": "104.17.138.33",
       "server_port": 2083,
@@ -29695,7 +31176,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 109",
+      "tag": "✅@vmessprotocol 113",
       "type": "vless",
       "server": "104.17.139.193",
       "server_port": 2083,
@@ -29718,7 +31199,7 @@
       }
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 52",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 57",
       "type": "vless",
       "server": "104.17.145.145",
       "server_port": 2083,
@@ -29741,7 +31222,7 @@
       }
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 53",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 58",
       "type": "vless",
       "server": "104.17.145.145",
       "server_port": 2083,
@@ -29787,7 +31268,7 @@
       }
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 54",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 59",
       "type": "vless",
       "server": "104.17.145.43",
       "server_port": 2083,
@@ -29806,7 +31287,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 110",
+      "tag": "✅@vmessprotocol 114",
       "type": "vless",
       "server": "104.17.145.43",
       "server_port": 2083,
@@ -29848,7 +31329,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 111",
+      "tag": "✅@vmessprotocol 115",
       "type": "vless",
       "server": "104.17.157.48",
       "server_port": 2083,
@@ -29871,7 +31352,7 @@
       }
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 55",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 60",
       "type": "vless",
       "server": "104.17.157.48",
       "server_port": 2083,
@@ -29917,7 +31398,7 @@
       }
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 56",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 61",
       "type": "vless",
       "server": "104.26.14.111",
       "server_port": 2083,
@@ -29936,7 +31417,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 112",
+      "tag": "✅@vmessprotocol 116",
       "type": "vless",
       "server": "104.26.14.111",
       "server_port": 2083,
@@ -30017,7 +31498,7 @@
       }
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 57",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 62",
       "type": "vless",
       "server": "172.64.150.13",
       "server_port": 2083,
@@ -30063,7 +31544,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 133",
+      "tag": "@FarazV2ray 135",
       "type": "vless",
       "server": "172.64.150.13",
       "server_port": 2083,
@@ -30155,7 +31636,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 113",
+      "tag": "✅@vmessprotocol 117",
       "type": "vless",
       "server": "185.193.30.94",
       "server_port": 2083,
@@ -30178,7 +31659,7 @@
       }
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 58",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 63",
       "type": "vless",
       "server": "185.193.30.94",
       "server_port": 2083,
@@ -30201,7 +31682,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 114",
+      "tag": "✅@vmessprotocol 118",
       "type": "vless",
       "server": "188.114.99.137",
       "server_port": 2083,
@@ -30247,7 +31728,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 134",
+      "tag": "@FarazV2ray 136",
       "type": "vless",
       "server": "188.114.99.137",
       "server_port": 2083,
@@ -30296,7 +31777,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 135",
+      "tag": "@FarazV2ray 137",
       "type": "vless",
       "server": "45.131.4.255",
       "server_port": 2083,
@@ -30319,7 +31800,7 @@
       }
     },
     {
-      "tag": "@V2rayng_Fast 25",
+      "tag": "@V2rayng_Fast 33",
       "type": "vless",
       "server": "31.76.104.177",
       "server_port": 11443,
@@ -30341,7 +31822,7 @@
       }
     },
     {
-      "tag": "@V2rayng_Fast 26",
+      "tag": "@V2rayng_Fast 34",
       "type": "vless",
       "server": "31.76.104.177",
       "server_port": 11443,
@@ -30587,7 +32068,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 115",
+      "tag": "✅@vmessprotocol 119",
       "type": "vless",
       "server": "45.145.56.45",
       "server_port": 443,
@@ -30877,7 +32358,7 @@
       }
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 59",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 64",
       "type": "vless",
       "server": "83.243.86.215",
       "server_port": 8443,
@@ -30965,7 +32446,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 116",
+      "tag": "✅@vmessprotocol 120",
       "type": "vless",
       "server": "92.118.206.218",
       "server_port": 8443,
@@ -31345,7 +32826,7 @@
       }
     },
     {
-      "tag": "🇸🇬کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 2",
+      "tag": "🇸🇬کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 4",
       "type": "vless",
       "server": "5.34.177.164",
       "server_port": 443,
@@ -31408,7 +32889,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 76",
+      "tag": "🔰 @prrofile_purple (تلگرام) 79",
       "type": "vless",
       "server": "146.75.59.186",
       "server_port": 443,
@@ -31427,7 +32908,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 77",
+      "tag": "🔰 @prrofile_purple (تلگرام) 80",
       "type": "vless",
       "server": "199.232.78.159",
       "server_port": 443,
@@ -31446,7 +32927,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 78",
+      "tag": "🔰 @prrofile_purple (تلگرام) 81",
       "type": "vless",
       "server": "199.232.78.160",
       "server_port": 443,
@@ -31465,7 +32946,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 79",
+      "tag": "🔰 @prrofile_purple (تلگرام) 82",
       "type": "vless",
       "server": "wwww.qarvian.ir",
       "server_port": 443,
@@ -31532,6 +33013,27 @@
       "transport": {
         "type": "grpc",
         "service_name": "5b79e8a94241"
+      }
+    },
+    {
+      "tag": "🔶11@oneclickvpnkeys",
+      "type": "vless",
+      "server": "164.37.224.51",
+      "server_port": 443,
+      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+      "tls": {
+        "enabled": true,
+        "server_name": "5d0319t.nl7.h1clayd.click",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs",
+          "short_id": "361d0dd59c70516f"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       }
     },
     {
@@ -31721,6 +33223,27 @@
       }
     },
     {
+      "tag": "filembad-423",
+      "type": "vless",
+      "server": "196.196.148.85",
+      "server_port": 443,
+      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+      "tls": {
+        "enabled": true,
+        "server_name": "5d0319t.nl7.h1clayd.click",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs",
+          "short_id": "361d0dd59c70516f"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
       "tag": "西班牙(v2clash.blog 2026-11.24更新) 2",
       "type": "vless",
       "server": "196.245.52.183",
@@ -31859,6 +33382,27 @@
       }
     },
     {
+      "tag": "🔶9@oneclickvpnkeys",
+      "type": "vless",
+      "server": "79.182.70.232",
+      "server_port": 443,
+      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+      "tls": {
+        "enabled": true,
+        "server_name": "5d0319t.nl7.h1clayd.click",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs",
+          "short_id": "361d0dd59c70516f"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "巴西(v2clash.blog 2026-11.25更新)",
       "type": "vless",
       "server": "961ec0g.nl13.h1clayd.click",
@@ -31945,6 +33489,32 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇲@vpn_ioss ♻️ سرورهای بیشتر عضو شو",
+      "type": "vless",
+      "server": "dh4vwwgmsx80v.cloudfront.net",
+      "server_port": 443,
+      "uuid": "cf140a83-9a10-4ab8-bfd4-9742b9a449e4",
+      "tls": {
+        "enabled": true,
+        "server_name": "dh4vwwgmsx80v.cloudfront.net",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "360"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/logs/api/key65456454564",
+        "headers": {
+          "Host": "dh4vwwgmsx80v.cloudfront.net"
         }
       }
     },
@@ -32306,7 +33876,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 117",
+      "tag": "✅@vmessprotocol 121",
       "type": "vless",
       "server": "194.77.69.247",
       "server_port": 443,
@@ -32443,6 +34013,22 @@
       }
     },
     {
+      "tag": "canfingV2rayNG-429",
+      "type": "vless",
+      "server": "static.237.152.62.46.clients.your-server.de",
+      "server_port": 8009,
+      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf",
+      "tls": {
+        "enabled": true,
+        "server_name": "hy.cksurge.ir",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
       "tag": "[ 176",
       "type": "vless",
       "server": "static.237.152.62.46.clients.your-server.de",
@@ -32481,7 +34067,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 80",
+      "tag": "🔰 @prrofile_purple (تلگرام) 83",
       "type": "vless",
       "server": "169.40.42.104",
       "server_port": 443,
@@ -32503,7 +34089,7 @@
       }
     },
     {
-      "tag": "🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 11",
+      "tag": "🇺🇸کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 12",
       "type": "vless",
       "server": "45.144.112.55",
       "server_port": 443,
@@ -32525,7 +34111,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 81",
+      "tag": "🔰 @prrofile_purple (تلگرام) 84",
       "type": "vless",
       "server": "leviko-us2858.shopingggg.ir",
       "server_port": 443,
@@ -32704,7 +34290,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 82",
+      "tag": "🔰 @prrofile_purple (تلگرام) 85",
       "type": "vless",
       "server": "95.216.182.174",
       "server_port": 443,
@@ -32766,6 +34352,27 @@
       }
     },
     {
+      "tag": "🇬🇸@vpn_ioss ♻️ سرورهای بیشتر عضو شو 4",
+      "type": "vless",
+      "server": "144.31.5.74",
+      "server_port": 443,
+      "uuid": "de84ebc1-b565-4036-8bdd-5e6e3612a516",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "gmb2.khinikadze.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "bcyEv1CJt6exOyN9Mk1NnVxkMTbDVWFOMoqNRwIT3As"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      }
+    },
+    {
       "tag": "Japan+AWS",
       "type": "vless",
       "server": "15.168.173.144",
@@ -32787,14 +34394,14 @@
       }
     },
     {
-      "tag": "@V2rayng_Fast 27",
+      "tag": "@V2rayng_Fast 35",
       "type": "vless",
       "server": "65.109.210.149",
       "server_port": 8080,
       "uuid": "e103ec4c-8ce5-4ba4-b511-cd05008b9249"
     },
     {
-      "tag": "✅@vmessprotocol 118",
+      "tag": "✅@vmessprotocol 122",
       "type": "vless",
       "server": "65.109.210.149",
       "server_port": 8080,
@@ -32911,7 +34518,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 119",
+      "tag": "✅@vmessprotocol 123",
       "type": "vless",
       "server": "45.86.61.133",
       "server_port": 443,
@@ -33033,7 +34640,7 @@
       }
     },
     {
-      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 60",
+      "tag": "کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@ 65",
       "type": "vless",
       "server": "91.98.98.152",
       "server_port": 443,
@@ -33433,7 +35040,7 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "✅@vmessprotocol 120",
+      "tag": "✅@vmessprotocol 124",
       "type": "vless",
       "server": "13.134.85.193",
       "server_port": 22223,
@@ -33454,7 +35061,7 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "✅@vmessprotocol 121",
+      "tag": "✅@vmessprotocol 125",
       "type": "vless",
       "server": "13.135.160.74",
       "server_port": 22223,
@@ -33482,6 +35089,27 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
+      "tag": "(S101) 2",
+      "type": "vless",
+      "server": "13.135.79.108",
+      "server_port": 22222,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "OurChannel 3",
+      "type": "vless",
+      "server": "13.135.79.108",
+      "server_port": 22223,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "@VlessConfig 3",
+      "type": "vless",
+      "server": "13.135.79.108",
+      "server_port": 22224,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
       "tag": "(S104)",
       "type": "vless",
       "server": "13.36.231.1",
@@ -33489,14 +35117,14 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 3",
+      "tag": "OurChannel 4",
       "type": "vless",
       "server": "13.36.231.1",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 3",
+      "tag": "@VlessConfig 4",
       "type": "vless",
       "server": "13.36.231.1",
       "server_port": 22224,
@@ -33510,14 +35138,14 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 4",
+      "tag": "OurChannel 5",
       "type": "vless",
       "server": "13.36.247.210",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 4",
+      "tag": "@VlessConfig 5",
       "type": "vless",
       "server": "13.36.247.210",
       "server_port": 22224,
@@ -33531,14 +35159,14 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 5",
+      "tag": "OurChannel 6",
       "type": "vless",
       "server": "13.37.156.214",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 5",
+      "tag": "@VlessConfig 6",
       "type": "vless",
       "server": "13.37.156.214",
       "server_port": 22224,
@@ -33547,26 +35175,47 @@
     {
       "tag": "(S103) 2",
       "type": "vless",
+      "server": "13.37.175.36",
+      "server_port": 22222,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "OurChannel 7",
+      "type": "vless",
+      "server": "13.37.175.36",
+      "server_port": 22223,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "@VlessConfig 7",
+      "type": "vless",
+      "server": "13.37.175.36",
+      "server_port": 22224,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "(S103) 3",
+      "type": "vless",
       "server": "13.37.177.182",
       "server_port": 22222,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "✅@vmessprotocol 122",
+      "tag": "✅@vmessprotocol 126",
       "type": "vless",
       "server": "13.37.177.182",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 6",
+      "tag": "OurChannel 8",
       "type": "vless",
       "server": "13.37.177.182",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 6",
+      "tag": "@VlessConfig 8",
       "type": "vless",
       "server": "13.37.177.182",
       "server_port": 22224,
@@ -33580,35 +35229,35 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 7",
+      "tag": "OurChannel 9",
       "type": "vless",
       "server": "13.37.219.168",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 7",
+      "tag": "@VlessConfig 9",
       "type": "vless",
       "server": "13.37.219.168",
       "server_port": 22224,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "(S103) 3",
+      "tag": "(S103) 4",
       "type": "vless",
       "server": "13.37.55.19",
       "server_port": 22222,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 8",
+      "tag": "OurChannel 10",
       "type": "vless",
       "server": "13.37.55.19",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 8",
+      "tag": "@VlessConfig 10",
       "type": "vless",
       "server": "13.37.55.19",
       "server_port": 22224,
@@ -33622,14 +35271,14 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 9",
+      "tag": "OurChannel 11",
       "type": "vless",
       "server": "13.37.77.111",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 9",
+      "tag": "@VlessConfig 11",
       "type": "vless",
       "server": "13.37.77.111",
       "server_port": 22224,
@@ -33643,21 +35292,21 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "✅@vmessprotocol 123",
+      "tag": "✅@vmessprotocol 127",
       "type": "vless",
       "server": "13.37.92.128",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 10",
+      "tag": "OurChannel 12",
       "type": "vless",
       "server": "13.37.92.128",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 10",
+      "tag": "@VlessConfig 12",
       "type": "vless",
       "server": "13.37.92.128",
       "server_port": 22224,
@@ -33671,14 +35320,14 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 11",
+      "tag": "OurChannel 13",
       "type": "vless",
       "server": "13.38.165.215",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 11",
+      "tag": "@VlessConfig 13",
       "type": "vless",
       "server": "13.38.165.215",
       "server_port": 22224,
@@ -33692,35 +35341,35 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 12",
+      "tag": "OurChannel 14",
       "type": "vless",
       "server": "13.39.131.225",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 12",
+      "tag": "@VlessConfig 14",
       "type": "vless",
       "server": "13.39.131.225",
       "server_port": 22224,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "(S103) 4",
+      "tag": "(S103) 5",
       "type": "vless",
       "server": "13.39.201.65",
       "server_port": 22222,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 13",
+      "tag": "OurChannel 15",
       "type": "vless",
       "server": "13.39.201.65",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 13",
+      "tag": "@VlessConfig 15",
       "type": "vless",
       "server": "13.39.201.65",
       "server_port": 22224,
@@ -33734,56 +35383,56 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 14",
-      "type": "vless",
-      "server": "13.39.43.128",
-      "server_port": 22223,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "@VlessConfig 14",
-      "type": "vless",
-      "server": "13.39.43.128",
-      "server_port": 22224,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "(S103) 5",
-      "type": "vless",
-      "server": "13.39.9.5",
-      "server_port": 22222,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "OurChannel 15",
-      "type": "vless",
-      "server": "13.39.9.5",
-      "server_port": 22223,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "@VlessConfig 15",
-      "type": "vless",
-      "server": "13.39.9.5",
-      "server_port": 22224,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "(S101) 2",
-      "type": "vless",
-      "server": "13.42.170.196",
-      "server_port": 22222,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
       "tag": "OurChannel 16",
       "type": "vless",
-      "server": "13.42.170.196",
+      "server": "13.39.43.128",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
       "tag": "@VlessConfig 16",
+      "type": "vless",
+      "server": "13.39.43.128",
+      "server_port": 22224,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "(S103) 6",
+      "type": "vless",
+      "server": "13.39.9.5",
+      "server_port": 22222,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "OurChannel 17",
+      "type": "vless",
+      "server": "13.39.9.5",
+      "server_port": 22223,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "@VlessConfig 17",
+      "type": "vless",
+      "server": "13.39.9.5",
+      "server_port": 22224,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "(S101) 3",
+      "type": "vless",
+      "server": "13.42.170.196",
+      "server_port": 22222,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "OurChannel 18",
+      "type": "vless",
+      "server": "13.42.170.196",
+      "server_port": 22223,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "@VlessConfig 18",
       "type": "vless",
       "server": "13.42.170.196",
       "server_port": 22224,
@@ -33797,35 +35446,35 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 17",
+      "tag": "OurChannel 19",
       "type": "vless",
       "server": "13.43.163.32",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 17",
+      "tag": "@VlessConfig 19",
       "type": "vless",
       "server": "13.43.163.32",
       "server_port": 22224,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "(S101) 3",
+      "tag": "(S101) 4",
       "type": "vless",
       "server": "13.43.165.30",
       "server_port": 22222,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "✅@vmessprotocol 124",
+      "tag": "✅@vmessprotocol 128",
       "type": "vless",
       "server": "13.43.165.30",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 18",
+      "tag": "OurChannel 20",
       "type": "vless",
       "server": "13.43.165.30",
       "server_port": 22223,
@@ -33839,7 +35488,7 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 18",
+      "tag": "@VlessConfig 20",
       "type": "vless",
       "server": "13.43.165.30",
       "server_port": 22224,
@@ -33853,49 +35502,49 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "(S103) 6",
+      "tag": "(S103) 7",
       "type": "vless",
       "server": "15.188.105.75",
       "server_port": 22222,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "✅@vmessprotocol 125",
+      "tag": "✅@vmessprotocol 129",
       "type": "vless",
       "server": "15.188.105.75",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 19",
+      "tag": "OurChannel 21",
       "type": "vless",
       "server": "15.188.105.75",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 19",
+      "tag": "@VlessConfig 21",
       "type": "vless",
       "server": "15.188.105.75",
       "server_port": 22224,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "(S103) 7",
+      "tag": "(S103) 8",
       "type": "vless",
       "server": "15.188.163.195",
       "server_port": 22222,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 20",
+      "tag": "OurChannel 22",
       "type": "vless",
       "server": "15.188.163.195",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 20",
+      "tag": "@VlessConfig 22",
       "type": "vless",
       "server": "15.188.163.195",
       "server_port": 22224,
@@ -33909,21 +35558,21 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "✅@vmessprotocol 126",
+      "tag": "✅@vmessprotocol 130",
       "type": "vless",
       "server": "15.188.244.152",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 21",
+      "tag": "OurChannel 23",
       "type": "vless",
       "server": "15.188.244.152",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 21",
+      "tag": "@VlessConfig 23",
       "type": "vless",
       "server": "15.188.244.152",
       "server_port": 22224,
@@ -33937,105 +35586,105 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "✅@vmessprotocol 127",
+      "tag": "✅@vmessprotocol 131",
       "type": "vless",
       "server": "15.224.184.193",
       "server_port": 22223,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "OurChannel 22",
-      "type": "vless",
-      "server": "15.224.184.193",
-      "server_port": 22223,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "@VlessConfig 22",
-      "type": "vless",
-      "server": "15.224.184.193",
-      "server_port": 22224,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "✅@vmessprotocol 128",
-      "type": "vless",
-      "server": "15.224.25.120",
-      "server_port": 22223,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "(S103) 8",
-      "type": "vless",
-      "server": "15.224.253.223",
-      "server_port": 22222,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "OurChannel 23",
-      "type": "vless",
-      "server": "15.224.253.223",
-      "server_port": 22223,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "@VlessConfig 23",
-      "type": "vless",
-      "server": "15.224.253.223",
-      "server_port": 22224,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "(S103) 9",
-      "type": "vless",
-      "server": "15.224.42.237",
-      "server_port": 22222,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
       "tag": "OurChannel 24",
       "type": "vless",
-      "server": "15.224.42.237",
+      "server": "15.224.184.193",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
       "tag": "@VlessConfig 24",
       "type": "vless",
-      "server": "15.224.42.237",
+      "server": "15.224.184.193",
       "server_port": 22224,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "(S103) 10",
+      "tag": "✅@vmessprotocol 132",
       "type": "vless",
-      "server": "15.224.67.176",
-      "server_port": 22222,
+      "server": "15.224.25.120",
+      "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "✅@vmessprotocol 129",
+      "tag": "(S103) 9",
       "type": "vless",
-      "server": "15.224.67.176",
-      "server_port": 22223,
+      "server": "15.224.253.223",
+      "server_port": 22222,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
       "tag": "OurChannel 25",
       "type": "vless",
-      "server": "15.224.67.176",
+      "server": "15.224.253.223",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
       "tag": "@VlessConfig 25",
       "type": "vless",
+      "server": "15.224.253.223",
+      "server_port": 22224,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "(S103) 10",
+      "type": "vless",
+      "server": "15.224.42.237",
+      "server_port": 22222,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "OurChannel 26",
+      "type": "vless",
+      "server": "15.224.42.237",
+      "server_port": 22223,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "@VlessConfig 26",
+      "type": "vless",
+      "server": "15.224.42.237",
+      "server_port": 22224,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "(S103) 11",
+      "type": "vless",
+      "server": "15.224.67.176",
+      "server_port": 22222,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "✅@vmessprotocol 133",
+      "type": "vless",
+      "server": "15.224.67.176",
+      "server_port": 22223,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "OurChannel 27",
+      "type": "vless",
+      "server": "15.224.67.176",
+      "server_port": 22223,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "@VlessConfig 27",
+      "type": "vless",
       "server": "15.224.67.176",
       "server_port": 22224,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "✅@vmessprotocol 130",
+      "tag": "✅@vmessprotocol 134",
       "type": "vless",
       "server": "15.237.161.217",
       "server_port": 22223,
@@ -34049,35 +35698,35 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 26",
+      "tag": "OurChannel 28",
       "type": "vless",
       "server": "15.237.9.255",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 26",
+      "tag": "@VlessConfig 28",
       "type": "vless",
       "server": "15.237.9.255",
       "server_port": 22224,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "(S101) 4",
+      "tag": "(S101) 5",
       "type": "vless",
       "server": "16.60.45.59",
       "server_port": 22222,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 27",
+      "tag": "OurChannel 29",
       "type": "vless",
       "server": "16.60.45.59",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 27",
+      "tag": "@VlessConfig 29",
       "type": "vless",
       "server": "16.60.45.59",
       "server_port": 22224,
@@ -34091,14 +35740,14 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 28",
+      "tag": "OurChannel 30",
       "type": "vless",
       "server": "16.61.196.64",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 28",
+      "tag": "@VlessConfig 30",
       "type": "vless",
       "server": "16.61.196.64",
       "server_port": 22224,
@@ -34112,14 +35761,14 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 29",
+      "tag": "OurChannel 31",
       "type": "vless",
       "server": "16.61.224.112",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 29",
+      "tag": "@VlessConfig 31",
       "type": "vless",
       "server": "16.61.224.112",
       "server_port": 22224,
@@ -34133,7 +35782,7 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 30",
+      "tag": "OurChannel 32",
       "type": "vless",
       "server": "16.61.92.127",
       "server_port": 22223,
@@ -34147,28 +35796,28 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 30",
+      "tag": "@VlessConfig 32",
       "type": "vless",
       "server": "16.61.92.127",
       "server_port": 22224,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "(S101) 5",
+      "tag": "(S101) 6",
       "type": "vless",
       "server": "18.133.114.129",
       "server_port": 22222,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 31",
+      "tag": "OurChannel 33",
       "type": "vless",
       "server": "18.133.114.129",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 31",
+      "tag": "@VlessConfig 33",
       "type": "vless",
       "server": "18.133.114.129",
       "server_port": 22224,
@@ -34182,14 +35831,14 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 32",
+      "tag": "OurChannel 34",
       "type": "vless",
       "server": "18.168.161.220",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 32",
+      "tag": "@VlessConfig 34",
       "type": "vless",
       "server": "18.168.161.220",
       "server_port": 22224,
@@ -34203,14 +35852,14 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 33",
+      "tag": "OurChannel 35",
       "type": "vless",
       "server": "18.168.80.188",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 33",
+      "tag": "@VlessConfig 35",
       "type": "vless",
       "server": "18.168.80.188",
       "server_port": 22224,
@@ -34224,14 +35873,14 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 34",
+      "tag": "OurChannel 36",
       "type": "vless",
       "server": "18.170.158.93",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 34",
+      "tag": "@VlessConfig 36",
       "type": "vless",
       "server": "18.170.158.93",
       "server_port": 22224,
@@ -34245,49 +35894,49 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "✅@vmessprotocol 131",
+      "tag": "✅@vmessprotocol 135",
       "type": "vless",
       "server": "18.171.30.134",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 35",
+      "tag": "OurChannel 37",
       "type": "vless",
       "server": "18.171.30.134",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 35",
+      "tag": "@VlessConfig 37",
       "type": "vless",
       "server": "18.171.30.134",
       "server_port": 22224,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "(S101) 6",
+      "tag": "(S101) 7",
       "type": "vless",
       "server": "3.10.167.151",
       "server_port": 22222,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "✅@vmessprotocol 132",
+      "tag": "✅@vmessprotocol 136",
       "type": "vless",
       "server": "3.10.167.151",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 36",
+      "tag": "OurChannel 38",
       "type": "vless",
       "server": "3.10.167.151",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 36",
+      "tag": "@VlessConfig 38",
       "type": "vless",
       "server": "3.10.167.151",
       "server_port": 22224,
@@ -34301,147 +35950,147 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 37",
-      "type": "vless",
-      "server": "3.10.27.76",
-      "server_port": 22223,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "@VlessConfig 37",
-      "type": "vless",
-      "server": "3.10.27.76",
-      "server_port": 22224,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "✅@vmessprotocol 133",
-      "type": "vless",
-      "server": "3.11.172.234",
-      "server_port": 22222,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "(S101) 7",
-      "type": "vless",
-      "server": "3.11.172.234",
-      "server_port": 22222,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "OurChannel 38",
-      "type": "vless",
-      "server": "3.11.172.234",
-      "server_port": 22223,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "@VlessConfig 38",
-      "type": "vless",
-      "server": "3.11.172.234",
-      "server_port": 22224,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "(S101) 8",
-      "type": "vless",
-      "server": "3.11.91.25",
-      "server_port": 22222,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
       "tag": "OurChannel 39",
       "type": "vless",
-      "server": "3.11.91.25",
+      "server": "3.10.27.76",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
       "tag": "@VlessConfig 39",
       "type": "vless",
-      "server": "3.11.91.25",
-      "server_port": 22224,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "✅@vmessprotocol 134",
-      "type": "vless",
-      "server": "3.9.151.216",
-      "server_port": 22222,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "(S101) 9",
-      "type": "vless",
-      "server": "3.9.151.216",
-      "server_port": 22222,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "✅@vmessprotocol 135",
-      "type": "vless",
-      "server": "3.9.151.216",
-      "server_port": 22223,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "OurChannel 40",
-      "type": "vless",
-      "server": "3.9.151.216",
-      "server_port": 22223,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "✅@vmessprotocol 136",
-      "type": "vless",
-      "server": "3.9.151.216",
-      "server_port": 22224,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "@VlessConfig 40",
-      "type": "vless",
-      "server": "3.9.151.216",
+      "server": "3.10.27.76",
       "server_port": 22224,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
       "tag": "✅@vmessprotocol 137",
       "type": "vless",
-      "server": "35.177.209.16",
+      "server": "3.11.172.234",
+      "server_port": 22222,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "(S101) 8",
+      "type": "vless",
+      "server": "3.11.172.234",
+      "server_port": 22222,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "OurChannel 40",
+      "type": "vless",
+      "server": "3.11.172.234",
+      "server_port": 22223,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "@VlessConfig 40",
+      "type": "vless",
+      "server": "3.11.172.234",
+      "server_port": 22224,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "(S101) 9",
+      "type": "vless",
+      "server": "3.11.91.25",
+      "server_port": 22222,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "OurChannel 41",
+      "type": "vless",
+      "server": "3.11.91.25",
+      "server_port": 22223,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "@VlessConfig 41",
+      "type": "vless",
+      "server": "3.11.91.25",
+      "server_port": 22224,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "✅@vmessprotocol 138",
+      "type": "vless",
+      "server": "3.9.151.216",
       "server_port": 22222,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
       "tag": "(S101) 10",
       "type": "vless",
+      "server": "3.9.151.216",
+      "server_port": 22222,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "✅@vmessprotocol 139",
+      "type": "vless",
+      "server": "3.9.151.216",
+      "server_port": 22223,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "OurChannel 42",
+      "type": "vless",
+      "server": "3.9.151.216",
+      "server_port": 22223,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "✅@vmessprotocol 140",
+      "type": "vless",
+      "server": "3.9.151.216",
+      "server_port": 22224,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "@VlessConfig 42",
+      "type": "vless",
+      "server": "3.9.151.216",
+      "server_port": 22224,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "✅@vmessprotocol 141",
+      "type": "vless",
       "server": "35.177.209.16",
       "server_port": 22222,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "✅@vmessprotocol 138",
+      "tag": "(S101) 11",
+      "type": "vless",
+      "server": "35.177.209.16",
+      "server_port": 22222,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "✅@vmessprotocol 142",
       "type": "vless",
       "server": "35.177.209.16",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 41",
+      "tag": "OurChannel 43",
       "type": "vless",
       "server": "35.177.209.16",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "✅@vmessprotocol 139",
+      "tag": "✅@vmessprotocol 143",
       "type": "vless",
       "server": "35.177.209.16",
       "server_port": 22224,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 41",
+      "tag": "@VlessConfig 43",
       "type": "vless",
       "server": "35.177.209.16",
       "server_port": 22224,
@@ -34455,65 +36104,86 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "✅@vmessprotocol 140",
+      "tag": "✅@vmessprotocol 144",
       "type": "vless",
       "server": "35.178.45.175",
       "server_port": 22223,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "OurChannel 42",
-      "type": "vless",
-      "server": "35.178.45.175",
-      "server_port": 22223,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "@VlessConfig 42",
-      "type": "vless",
-      "server": "35.178.45.175",
-      "server_port": 22224,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "(S103) 11",
-      "type": "vless",
-      "server": "35.181.219.149",
-      "server_port": 22222,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "OurChannel 43",
-      "type": "vless",
-      "server": "35.181.219.149",
-      "server_port": 22223,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "@VlessConfig 43",
-      "type": "vless",
-      "server": "35.181.219.149",
-      "server_port": 22224,
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "tag": "(S103) 12",
-      "type": "vless",
-      "server": "35.181.84.188",
-      "server_port": 22222,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
       "tag": "OurChannel 44",
       "type": "vless",
-      "server": "35.181.84.188",
+      "server": "35.178.45.175",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
       "tag": "@VlessConfig 44",
       "type": "vless",
+      "server": "35.178.45.175",
+      "server_port": 22224,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "(S103) 12",
+      "type": "vless",
+      "server": "35.181.219.149",
+      "server_port": 22222,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "OurChannel 45",
+      "type": "vless",
+      "server": "35.181.219.149",
+      "server_port": 22223,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "@VlessConfig 45",
+      "type": "vless",
+      "server": "35.181.219.149",
+      "server_port": 22224,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "(S103) 13",
+      "type": "vless",
       "server": "35.181.84.188",
+      "server_port": 22222,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "OurChannel 46",
+      "type": "vless",
+      "server": "35.181.84.188",
+      "server_port": 22223,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "@VlessConfig 46",
+      "type": "vless",
+      "server": "35.181.84.188",
+      "server_port": 22224,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "(S102) 12",
+      "type": "vless",
+      "server": "51.200.92.76",
+      "server_port": 22222,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "OurChannel 47",
+      "type": "vless",
+      "server": "51.200.92.76",
+      "server_port": 22223,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "tag": "@VlessConfig 47",
+      "type": "vless",
+      "server": "51.200.92.76",
       "server_port": 22224,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
@@ -34525,35 +36195,35 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 45",
+      "tag": "OurChannel 48",
       "type": "vless",
       "server": "51.45.64.159",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 45",
+      "tag": "@VlessConfig 48",
       "type": "vless",
       "server": "51.45.64.159",
       "server_port": 22224,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "(S101) 11",
+      "tag": "(S101) 12",
       "type": "vless",
       "server": "52.56.78.179",
       "server_port": 22222,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "OurChannel 46",
+      "tag": "OurChannel 49",
       "type": "vless",
       "server": "52.56.78.179",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "tag": "@VlessConfig 46",
+      "tag": "@VlessConfig 49",
       "type": "vless",
       "server": "52.56.78.179",
       "server_port": 22224,
@@ -34651,7 +36321,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 136",
+      "tag": "@FarazV2ray 138",
       "type": "vless",
       "server": "43.163.97.118",
       "server_port": 8443,
@@ -34673,7 +36343,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 141",
+      "tag": "✅@vmessprotocol 145",
       "type": "vless",
       "server": "43.163.97.118",
       "server_port": 8443,
@@ -34851,7 +36521,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 137",
+      "tag": "@FarazV2ray 139",
       "type": "vless",
       "server": "163.172.213.174",
       "server_port": 80,
@@ -34993,7 +36663,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 83",
+      "tag": "🔰 @prrofile_purple (تلگرام) 86",
       "type": "vless",
       "server": "201.58.178.197",
       "server_port": 443,
@@ -35351,7 +37021,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 142",
+      "tag": "✅@vmessprotocol 146",
       "type": "vless",
       "server": "45.8.147.155",
       "server_port": 443,
@@ -35694,7 +37364,7 @@
       }
     },
     {
-      "tag": "@FarazV2ray 138",
+      "tag": "@FarazV2ray 140",
       "type": "vless",
       "server": "ov-france1.09vpn.com",
       "server_port": 80,
@@ -35727,7 +37397,7 @@
       }
     },
     {
-      "tag": "🔰 @prrofile_purple (تلگرام) 84",
+      "tag": "🔰 @prrofile_purple (تلگرام) 87",
       "type": "vless",
       "server": "tpaa.sublinkplas.ir",
       "server_port": 12190,
@@ -35881,7 +37551,7 @@
       "uuid": "faa08775-2a08-4631-8de5-a3f510275c4d"
     },
     {
-      "tag": "✅@vmessprotocol 143",
+      "tag": "✅@vmessprotocol 147",
       "type": "vless",
       "server": "45.15.165.61",
       "server_port": 443,
@@ -35965,7 +37635,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 144",
+      "tag": "✅@vmessprotocol 148",
       "type": "vless",
       "server": "191.217.215.228",
       "server_port": 2096,
@@ -36005,7 +37675,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 145",
+      "tag": "✅@vmessprotocol 149",
       "type": "vless",
       "server": "tg8chtp7uh.ev0lution.ir",
       "server_port": 6530,
@@ -36962,7 +38632,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 146",
+      "tag": "✅@vmessprotocol 150",
       "type": "vmess",
       "server": "158.173.140.8",
       "server_port": 1270,
@@ -37144,7 +38814,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 147",
+      "tag": "✅@vmessprotocol 151",
       "type": "vmess",
       "server": "168.222.66.15",
       "server_port": 11371,
@@ -37196,7 +38866,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 148",
+      "tag": "✅@vmessprotocol 152",
       "type": "vmess",
       "server": "172.111.130.8",
       "server_port": 1270,
@@ -37248,7 +38918,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 149",
+      "tag": "✅@vmessprotocol 153",
       "type": "vmess",
       "server": "178.208.179.8",
       "server_port": 1270,
@@ -37304,6 +38974,19 @@
       "type": "vmess",
       "server": "178.92.58.33",
       "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "tag": "🔶13@oneclickvpnkeys",
+      "type": "vmess",
+      "server": "178.92.58.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -37404,7 +39087,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 150",
+      "tag": "✅@vmessprotocol 154",
       "type": "vmess",
       "server": "185.222.203.6",
       "server_port": 11371,
@@ -37482,7 +39165,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 151",
+      "tag": "✅@vmessprotocol 155",
       "type": "vmess",
       "server": "188.166.81.135",
       "server_port": 1270,
@@ -37625,10 +39308,36 @@
       }
     },
     {
+      "tag": "🔶8@oneclickvpnkeys",
+      "type": "vmess",
+      "server": "188.221.171.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "tag": "🧭15@oneclickvpnkeys",
       "type": "vmess",
       "server": "194.45.47.6",
       "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "tag": "✅@vmessprotocol 156",
+      "type": "vmess",
+      "server": "194.45.47.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -37677,7 +39386,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 152",
+      "tag": "✅@vmessprotocol 157",
       "type": "vmess",
       "server": "212.60.154.15",
       "server_port": 11371,
@@ -37729,10 +39438,36 @@
       }
     },
     {
+      "tag": "✅@vmessprotocol 158",
+      "type": "vmess",
+      "server": "217.216.243.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "tag": "🍉8@oneclickvpnkeys",
       "type": "vmess",
       "server": "217.216.243.6",
       "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "tag": "🔶6@oneclickvpnkeys",
+      "type": "vmess",
+      "server": "217.217.212.44",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -38184,6 +39919,19 @@
       }
     },
     {
+      "tag": "✅@vmessprotocol 159",
+      "type": "vmess",
+      "server": "62.41.37.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "tag": "🍉2@oneclickvpnkeys",
       "type": "vmess",
       "server": "62.41.37.8",
@@ -38213,6 +39961,19 @@
       "tag": "🌲6@oneclickvpnkeys",
       "type": "vmess",
       "server": "62.93.166.169",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "tag": "🔶34@oneclickvpnkeys",
+      "type": "vmess",
+      "server": "62.93.166.174",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -38262,7 +40023,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 153",
+      "tag": "✅@vmessprotocol 160",
       "type": "vmess",
       "server": "64.204.147.188",
       "server_port": 1270,
@@ -38301,6 +40062,19 @@
       }
     },
     {
+      "tag": "🔶2@oneclickvpnkeys",
+      "type": "vmess",
+      "server": "64.204.147.197",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "tag": "⛳15@oneclickvpnkeys",
       "type": "vmess",
       "server": "64.204.147.213",
@@ -38314,7 +40088,7 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 154",
+      "tag": "✅@vmessprotocol 161",
       "type": "vmess",
       "server": "64.204.147.213",
       "server_port": 11371,
@@ -38509,7 +40283,20 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 155",
+      "tag": "🔶12@oneclickvpnkeys",
+      "type": "vmess",
+      "server": "82.152.192.217",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "tag": "✅@vmessprotocol 162",
       "type": "vmess",
       "server": "82.152.192.79",
       "server_port": 1270,
@@ -38548,7 +40335,20 @@
       }
     },
     {
-      "tag": "✅@vmessprotocol 156",
+      "tag": "🔶3@oneclickvpnkeys",
+      "type": "vmess",
+      "server": "82.153.62.189",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "tag": "✅@vmessprotocol 163",
       "type": "vmess",
       "server": "82.23.165.24",
       "server_port": 11371,
@@ -38578,6 +40378,19 @@
       "type": "vmess",
       "server": "82.23.165.33",
       "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "tag": "🔶4@oneclickvpnkeys",
+      "type": "vmess",
+      "server": "82.23.165.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -38691,6 +40504,19 @@
       }
     },
     {
+      "tag": "🔶15@oneclickvpnkeys",
+      "type": "vmess",
+      "server": "87.82.61.87",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "tag": "🌲35@oneclickvpnkeys",
       "type": "vmess",
       "server": "87.83.1.24",
@@ -38708,6 +40534,19 @@
       "type": "vmess",
       "server": "87.83.235.15",
       "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "tag": "✅@vmessprotocol 164",
+      "type": "vmess",
+      "server": "87.83.235.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -40329,6 +42168,26 @@
       }
     },
     {
+      "tag": "score-jpeg-tahoe-viewers.trycloudflare.com:443",
+      "type": "vmess",
+      "server": "score-jpeg-tahoe-viewers.trycloudflare.com",
+      "server_port": 443,
+      "uuid": "430a785b-5eaf-42a8-83c0-7f08aa42639a",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "score-jpeg-tahoe-viewers.trycloudflare.com",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/430a785b-5eaf-42a8-83c0-7f08aa42639a-vm",
+        "headers": {
+          "Host": "score-jpeg-tahoe-viewers.trycloudflare.com"
+        }
+      }
+    },
+    {
       "tag": "proud-serves-broadband-covering.trycloudflare.com:443",
       "type": "vmess",
       "server": "proud-serves-broadband-covering.trycloudflare.com",
@@ -40767,6 +42626,19 @@
       }
     },
     {
+      "tag": "62.93.166.174:1270 2",
+      "type": "vmess",
+      "server": "62.93.166.174",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "tag": "62.93.166.184:1270",
       "type": "vmess",
       "server": "62.93.166.184",
@@ -40940,7 +42812,7 @@
       "server": "67.220.95.3",
       "server_port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "security": "none"
+      "security": "auto"
     },
     {
       "tag": "67.220.95.3:18000 9",
@@ -40948,7 +42820,7 @@
       "server": "67.220.95.3",
       "server_port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "security": "auto"
+      "security": "none"
     },
     {
       "tag": "67.220.95.3:18000 10",
@@ -40964,12 +42836,7 @@
       "server": "67.220.95.3",
       "server_port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.searchationwidecareerchangehelperandguidancetoday.com",
-        "insecure": false
-      }
+      "security": "auto"
     },
     {
       "tag": "67.220.95.3:18000 12",
@@ -40980,7 +42847,7 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "www.searchnationwidecareerchangehelperandguidancetoday.com",
+        "server_name": "www.searchationwidecareerchangehelperandguidancetoday.com",
         "insecure": false
       }
     },
@@ -40993,7 +42860,7 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "www.searchationwidecareerchangehelperandguidancetoday.com",
+        "server_name": "www.searchnationwidecareerchangehelperandguidancetoday.com",
         "insecure": false
       }
     },
@@ -41006,12 +42873,25 @@
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com",
+        "server_name": "www.searchationwidecareerchangehelperandguidancetoday.com",
         "insecure": false
       }
     },
     {
       "tag": "67.220.95.3:18000 15",
+      "type": "vmess",
+      "server": "67.220.95.3",
+      "server_port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com",
+        "insecure": false
+      }
+    },
+    {
+      "tag": "67.220.95.3:18000 16",
       "type": "vmess",
       "server": "67.220.95.3",
       "server_port": 18000,
@@ -42892,6 +44772,21 @@
       }
     },
     {
+      "tag": "172.64.163.172:8880",
+      "type": "vmess",
+      "server": "172.64.163.172",
+      "server_port": 8880,
+      "uuid": "a5c804aa-8a4d-4fd2-97a1-4f0cc1384953",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/hkaa0",
+        "headers": {
+          "Host": "sg1021.hkaa0.tk"
+        }
+      }
+    },
+    {
       "tag": "172.67.116.48:80",
       "type": "vmess",
       "server": "172.67.116.48",
@@ -43893,6 +45788,19 @@
       }
     },
     {
+      "tag": "38.64.138.148:1270",
+      "type": "vmess",
+      "server": "38.64.138.148",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "tag": "38.91.106.13:1270",
       "type": "vmess",
       "server": "38.91.106.13",
@@ -44021,6 +45929,26 @@
     },
     {
       "tag": "www.gptcloudai.com:443 2",
+      "type": "vmess",
+      "server": "www.gptcloudai.com",
+      "server_port": 443,
+      "uuid": "e70a5b70-f63c-4450-af8b-94990cdf80c0",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.gptcloudai.com",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/truth",
+        "headers": {
+          "Host": "www.gptcloudai.com"
+        }
+      }
+    },
+    {
+      "tag": "www.gptcloudai.com:443 3",
       "type": "vmess",
       "server": "www.gptcloudai.com",
       "server_port": 443,
@@ -44663,6 +46591,21 @@
     },
     {
       "tag": "ssl.zorfel.ir:2053",
+      "type": "vmess",
+      "server": "ssl.zorfel.ir",
+      "server_port": 2053,
+      "uuid": "2dcd1d10-30f0-48a0-b618-534ccfb7d3ed",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/ssh",
+        "headers": {
+          "Host": "ssh.com"
+        }
+      }
+    },
+    {
+      "tag": "ssl.zorfel.ir:2053 2",
       "type": "vmess",
       "server": "ssl.zorfel.ir",
       "server_port": 2053,
