@@ -710,3 +710,21 @@ https://8195.ch/cai9eiHooc6n	http_502
 
 === 2026-12-23 19:22:10 - 失效订阅 (1 个) ===
 https://v1.mk/8WXixdW	http_502
+
+=== 2026-12-24 08:09:02 - 失效订阅 (16 个) ===
+https://nodebuf.com/node-sub/a355ff6d31bcf87a68cfa189d70fbfc1fb0a7e1f27160715942ebdf1e580f40d/v2ray	http_429
+https://nodebuf.com/node-sub/5e1d235137963470c504cdaf069c99f283f6a52fede175d3f8807fa755265a02/singbox	http_429
+https://nodebuf.com/node-sub/5e1d235137963470c504cdaf069c99f283f6a52fede175d3f8807fa755265a02/mihomo	http_429
+https://nodebuf.com/node-sub/a355ff6d31bcf87a68cfa189d70fbfc1fb0a7e1f27160715942ebdf1e580f40d/singbox	http_429
+https://nodebuf.com/node-sub/a355ff6d31bcf87a68cfa189d70fbfc1fb0a7e1f27160715942ebdf1e580f40d/mihomo	http_429
+https://nodebuf.com/node-sub/5e1d235137963470c504cdaf069c99f283f6a52fede175d3f8807fa755265a02/v2ray	http_429
+https://github.com/AhmedNefzaoui/MisterDownloadManager	http_404
+https://nodebuf.com/node-sub/4f1b4764d090e14dd6fe03dd04076d5a26754b8b9a89678117ede5c30a1dac9c/mihomo	http_410
+https://github.com/pricing	http_500
+https://raw.githubusercontent.com/soroushmirzaei/telegram-configs-collector/main/protocols/hysteria	http_404
+https://www.xpgtv.com	request_failed
+https://github.com/Epodonios/bulk-xray-v2ray-vless-vmess-...-configs/raw/main/sub/Iran/config.txt	http_404
+https://www.xpgtv.com/	request_failed
+https://raw.githubusercontent.com/gfpcom/free-proxy-list/main/list/socks4a.txt	http_404
+https://raw.githubusercontent.com/0i0/deepme-crawler/main/crawled.repos/q.txt	http_404
+https://raw.githubusercontent.com/rxsweet/proxies/main/sub/free.yaml	http_404
