@@ -728,3 +728,25 @@ https://www.xpgtv.com/	request_failed
 https://raw.githubusercontent.com/gfpcom/free-proxy-list/main/list/socks4a.txt	http_404
 https://raw.githubusercontent.com/0i0/deepme-crawler/main/crawled.repos/q.txt	http_404
 https://raw.githubusercontent.com/rxsweet/proxies/main/sub/free.yaml	http_404
+
+=== 2026-12-24 19:20:17 - 失效订阅 (17 个) ===
+https://jikun.zmxoo.xyz/subapi?token=free_CM3yRnH4zgBCyn2&amp;placeholder=2026.12.24UTC+8	http_403
+https://xiaokun.zmxoo.xyz/subapi?token=free_HfzJHtY59qOl0xO&amp;placeholder=2026.12.24UTC+8	http_403
+https://www.youzizi.top/kipfel/v1?token=2375846ba4b705d8e4ba1a1966aa544b	http_403
+https://shshjsidi.pages.dev/sub?token=cbcbfa8af4aa8300e5af507f91b92e60	http_404
+https://teacrumb.click/s/3e2c12f7422f22c0647ab2b9806e6595	http_403
+https://github.com/AhmedNefzaoui/MisterDownloadManager/releases/latest	http_404
+https://sendwin.app/	request_failed
+https://www.kproxy.com/	request_failed
+https://106.14.167.107:1443/api/v1/client/subscribe?token=d64663ebb0357e73c463266a40d543e9	http_403
+https://subsub.surge.sh/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgo4sharing%2Fsub%2Fmain%2Fsub.yaml	http_403
+https://raw.githubusercontent.com/soroushmirzaei/telegram-configs-collector/main/channels/protocols/vless	http_404
+https://raw.githubusercontent.com/Epodonios/v2ray-configs/refs/heads/main/Splitted-By-Protocol/ssr.txt	http_404
+https://raw.githubusercontent.com/cxr9912/cxr2022/main/mix.yaml	http_404
+https://raw.githubusercontent.com/dimzon/scaling-sniffle/main/by-country/NL.txt	http_404
+https://raw.githubusercontent.com/gfpcom/free-proxy-list/main/list/https.txt	http_404
+https://raw.githubusercontent.com/ssrsub/ssr/master/trojan	http_404
+https://github.com/MrMohebi/xray-proxy-grabber-telegram/raw/master/collected-proxies/clash-meta/all.yaml	http_404
+
+=== 2026-12-24 19:20:35 - 失效订阅 (1 个) ===
+https://node.piaomiaoxu.xyz/ncjdsak/01bd6b7f183c7c81df6a78b99d0f575a#AVToday.io	http_403
