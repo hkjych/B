@@ -791,3 +791,10 @@ https://raw.githubusercontent.com/gfpcom/free-proxy-list/main/list/vmess.txt	htt
 https://clashgithub.com/	request_failed
 https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/filtered/subs/ssr.txt	http_404
 https://clashgithub.com	request_failed
+
+=== 2026-12-26 02:38:38 - 失效订阅 (5 个) ===
+https://nodebuf.com/node-sub/985630b64c75d692a7997bb48444b88e3ce9b9375a7ec666a8e9d25a0be6f2ee/v2ray	http_429
+https://nodebuf.com/node-sub/fb9f374e4d22aa0428416adb5d729e2672ac6fb2f5ead89310349b6342768d5a/singbox	http_429
+https://nodebuf.com/node-sub/fb9f374e4d22aa0428416adb5d729e2672ac6fb2f5ead89310349b6342768d5a/mihomo	http_429
+https://nodebuf.com/node-sub/590b1584cafa6605a8eb947e9566444aee21a713444a3b97ba50bbec1913c703/singbox	http_410
+https://apps.apple.com/us/app/freemilk-unlimited-ai-coding/id6767423666	request_failed
