@@ -761,3 +761,16 @@ https://raw.githubusercontent.com/Barabama/FreeNodes/refs/heads/main/nodes/nodef
 https://raw.githubusercontent.com/mermeroo/free-v2ray-collector/main/main/mix	http_404
 https://github.com/Epodonios/bulk-xray-v2ray-vless-vmess-...-configs/raw/main/sub/Norway/config.txt	http_404
 https://raw.githubusercontent.com/gfpcom/free-proxy-list/main/list/ssr.txt	http_404
+
+=== 2026-12-25 08:02:19 - 失效订阅 (11 个) ===
+https://www.producthunt.com/products/railway-2	http_403
+https://413180794.github.io/kura-site/	http_503
+https://nodebuf.com/node-sub/985630b64c75d692a7997bb48444b88e3ce9b9375a7ec666a8e9d25a0be6f2ee/mihomo	http_429
+https://nodebuf.com/node-sub/985630b64c75d692a7997bb48444b88e3ce9b9375a7ec666a8e9d25a0be6f2ee/singbox	http_429
+https://nodebuf.com/node-sub/590b1584cafa6605a8eb947e9566444aee21a713444a3b97ba50bbec1913c703/mihomo	http_429
+https://mirror.ghproxy.com/https://raw.githubusercontent.com/Barabama/FreeNodes/master/nodes/nodefree.txt	request_failed
+https://raw.githubusercontent.com/soroushmirzaei/telegram-configs-collector/main/protocols/trojan	http_404
+https://raw.githubusercontent.com/gfpcom/free-proxy-list/main/list/socks5h.txt	http_404
+https://raw.githubusercontent.com/Epodonios/bulk-xray-v2ray-vless-vmess-...-configs/main/sub/Ireland/config.txt	http_404
+https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/all4	http_404
+https://raw.githubusercontent.com/ssrsub/ssr/master/ss-sub	http_404
