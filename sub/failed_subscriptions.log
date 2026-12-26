@@ -798,3 +798,15 @@ https://nodebuf.com/node-sub/fb9f374e4d22aa0428416adb5d729e2672ac6fb2f5ead893103
 https://nodebuf.com/node-sub/fb9f374e4d22aa0428416adb5d729e2672ac6fb2f5ead89310349b6342768d5a/mihomo	http_429
 https://nodebuf.com/node-sub/590b1584cafa6605a8eb947e9566444aee21a713444a3b97ba50bbec1913c703/singbox	http_410
 https://apps.apple.com/us/app/freemilk-unlimited-ai-coding/id6767423666	request_failed
+
+=== 2026-12-26 13:33:29 - 失效订阅 (7 个) ===
+https://www.producthunt.com/products/bun-4	http_403
+https://nodebuf.com/node-sub/beb0f1927e84095bf56c84fb14cdbd35b452da53d48d333daa820512bbe3a552/v2ray	http_429
+https://nodebuf.com/node-sub/fb9f374e4d22aa0428416adb5d729e2672ac6fb2f5ead89310349b6342768d5a/v2ray	http_429
+https://10080-64e.pages.dev/sub?token=5969d53b0db058588048a6b5de2d0a8e	http_404
+https://xiaokun.zmxoo.xyz/subapi?token=free_zMRBvkV6juFZ268&amp;placeholder=2026.12.26UTC+8	http_403
+https://jikun.zmxoo.xyz/subapi?token=free_QXcbIakwz2zLmGb&amp;placeholder=2026.12.26UTC+8	http_403
+https://jikun.zmxoo.xyz/subapi?token=free_QXcbIakwz2zLmGb&amp;placeholder=2026.12.26UTC8	http_403
+
+=== 2026-12-26 13:33:49 - 失效订阅 (1 个) ===
+https://x.r555.qzz.io/x/LQrKZ4C	request_failed
