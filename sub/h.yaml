@@ -1,0 +1,3916 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+external-controller: 127.0.0.1:9090
+proxies:
+- name: 🇺🇸 US Vless 1
+  type: vless
+  server: 38.86.135.39
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 2
+  type: vless
+  server: 38.107.226.124
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 3
+  type: vless
+  server: 38.107.226.88
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 4
+  type: vless
+  server: 216.106.176.103
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 5
+  type: vless
+  server: 151.245.168.9
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 6
+  type: vless
+  server: 167.17.69.240
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 7
+  type: vless
+  server: 216.106.183.123
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 8
+  type: vless
+  server: 38.64.138.2
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 9
+  type: vless
+  server: 38.64.138.146
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 10
+  type: vless
+  server: 31.56.102.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 11
+  type: vless
+  server: 176.116.32.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 12
+  type: vless
+  server: 38.114.121.53
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 13
+  type: vless
+  server: 40.27.216.70
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 14
+  type: vless
+  server: 40.27.216.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 15
+  type: vless
+  server: 38.64.138.40
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 16
+  type: vless
+  server: 142.214.215.218
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 17
+  type: vless
+  server: 69.33.238.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 18
+  type: vless
+  server: 69.33.238.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 19
+  type: vless
+  server: 173.249.164.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 20
+  type: vless
+  server: 178.83.96.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 21
+  type: vless
+  server: 38.145.220.193
+  port: 443
+  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
+    short-id: 446efed1ff571486
+- name: 🇬🇧 GB Vless 22
+  type: vless
+  server: 176.126.192.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇬🇧 GB Vless 23
+  type: vless
+  server: 38.114.120.242
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇬🇧 GB Vless 24
+  type: vless
+  server: 38.114.120.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇬🇧 GB Vless 25
+  type: vless
+  server: 172.99.190.36
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇫🇷 FR Vless 26
+  type: vless
+  server: 38.109.228.21
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇫🇷 FR Vless 27
+  type: vless
+  server: 167.17.64.176
+  port: 8443
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: adfstat.yandex.ru
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇳🇱 NL Vless 28
+  type: vless
+  server: 103.112.69.234
+  port: 443
+  uuid: 69a2af58-d74a-44ca-864a-e09b493f4274
+  udp: true
+  encryption: none
+  tls: true
+  servername: api-maps.yandex.ru
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: egwErhlyJ9EW_XDHj4WlPZux80d6Qc6E4vZHYf4QMC8
+    short-id: 1f1fe6
+- name: 🇫🇷 FR Vless 29
+  type: vless
+  server: 172.99.189.13
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇫🇷 FR Vless 30
+  type: vless
+  server: 38.109.228.36
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🌐 TM Vless 31
+  type: vless
+  server: 212.60.154.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🌐 LU Vless 32
+  type: vless
+  server: 158.173.198.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🌐 BE Vless 33
+  type: vless
+  server: 82.152.192.58
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇩🇪 DE Vless 34
+  type: vless
+  server: 103.27.157.217
+  port: 8443
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  udp: true
+  encryption: none
+  tls: true
+  servername: de2.relayhub.icu
+  alpn:
+  - h2
+  - http/1.1
+  network: xhttp
+- name: 🇫🇷 FR Vless 35
+  type: vless
+  server: 167.17.64.244
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇬🇧 GB Vless 36
+  type: vless
+  server: 82.153.62.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇫🇷 FR Vless 37
+  type: vless
+  server: 167.17.64.246
+  port: 8443
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: adfstat.yandex.ru
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇫🇷 FR Vless 38
+  type: vless
+  server: 172.99.189.50
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🌐 RU Vless 39
+  type: vless
+  server: 185.178.208.140
+  port: 443
+  uuid: ada7e824-5efe-46f9-bbe9-0568f7798800
+  udp: true
+  tls: true
+  servername: h1.werfad.online
+  network: ws
+  ws-opts:
+    path: /ws/ek7Qp2mZ
+- name: 🇫🇷 FR Vless 40
+  type: vless
+  server: 167.17.64.42
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: safari
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇩🇪 DE Vless 41
+  type: vless
+  server: 195.74.93.254
+  port: 443
+  uuid: 146eb6cf-a99c-4022-85ca-022cf81502dc
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: web.max.ru
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 7ReQIe2kMtP4rCrptgH5glkOM-JGcSAPzHNxOED-Z0s
+    short-id: 247fd6dab1a34a48
+- name: 🌐 BE Vless 42
+  type: vless
+  server: 82.152.192.232
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇫🇷 FR Vless 43
+  type: vless
+  server: 23.162.152.28
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🌐 BE Vless 44
+  type: vless
+  server: 82.152.192.248
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🌐 BE Vless 45
+  type: vless
+  server: 82.152.192.216
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇬🇧 GB Vless 46
+  type: vless
+  server: 82.153.62.70
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇫🇷 FR Vless 47
+  type: vless
+  server: 167.17.64.182
+  port: 8443
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: adfstat.yandex.ru
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇳🇱 NL Vless 48
+  type: vless
+  server: 217.217.212.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇫🇷 FR Vless 49
+  type: vless
+  server: 135.126.18.11
+  port: 8443
+  uuid: 8d235a6e-1f0a-4960-987f-24c488d39877
+  udp: true
+  tls: true
+  servername: fr.static-s3.org
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: J6mIdFX4vQDp7UrqzuqaiIkiWu8MGFI1cgM7URcf50E
+    short-id: e0ac34bb304ec6e5
+  network: xhttp
+- name: 216.106.176.28:1270
+  type: vmess
+  server: 216.106.176.28
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 216.106.176.103:1270
+  type: vmess
+  server: 216.106.176.103
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: firefox
+- name: 216.106.176.197:1270
+  type: vmess
+  server: 216.106.176.197
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 38.107.226.242:1270
+  type: vmess
+  server: 38.107.226.242
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 167.17.69.214:1270
+  type: vmess
+  server: 167.17.69.214
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 66.163.123.122:1270
+  type: vmess
+  server: 66.163.123.122
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: firefox
+- name: 31.56.102.15:11371
+  type: vmess
+  server: 31.56.102.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 216.106.178.238:1270
+  type: vmess
+  server: 216.106.178.238
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: firefox
+- name: 40.27.216.24:11371
+  type: vmess
+  server: 40.27.216.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+- name: 66.163.125.149:1270
+  type: vmess
+  server: 66.163.125.149
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 38.68.134.94:1270
+  type: vmess
+  server: 38.68.134.94
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 38.68.134.139:1270
+  type: vmess
+  server: 38.68.134.139
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 109.104.152.242:1270
+  type: vmess
+  server: 109.104.152.242
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 140.150.199.34:1270
+  type: vmess
+  server: 140.150.199.34
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 173.249.164.15:11371
+  type: vmess
+  server: 173.249.164.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 173.249.164.42:11371
+  type: vmess
+  server: 173.249.164.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 23.157.40.16:1270
+  type: vmess
+  server: 23.157.40.16
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇺🇸 US Vless 67
+  type: vless
+  server: 104.27.0.1
+  port: 2096
+  uuid: b2853d19-fada-44dc-8d44-967d1af122e0
+  udp: true
+  tls: true
+  servername: wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /eyJqdW5rIjoiWmFzVk5rd2siLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByZWZpeCIsInBhbmVsSVBzIjpbIlsyYTAyOjg5ODoxNDY6NjQ6Ol0iXX0=
+    headers:
+      Host: wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev
+- name: 🇺🇸 US Vless 68
+  type: vless
+  server: 104.19.150.55
+  port: 2096
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  tls: true
+  servername: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
+- name: 🇺🇸 US Vless 69
+  type: vless
+  server: 104.21.32.240
+  port: 8443
+  uuid: 70bd7e36-518b-4ff7-a185-9085d220bdda
+  udp: true
+  encryption: none
+  tls: true
+  servername: dry-snow-82af.xncncnxnnsnz.workers.dev
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: dry-snow-82af.xncncnxnnsnz.workers.dev
+- name: 🇺🇸 US Vless 70
+  type: vless
+  server: 104.18.33.116
+  port: 2053
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: alphefedo7865.pages.dev
+- name: 🇺🇸 US Vless 71
+  type: vless
+  server: 199.232.78.160
+  port: 443
+  uuid: 30ed2f7b-35c1-49ca-8d9f-687983382360
+  udp: true
+  encryption: none
+  tls: true
+  servername: www.firefox.com
+  skip-cert-verify: false
+  alpn:
+  - h2
+  client-fingerprint: chrome
+  network: xhttp
+- name: 🇺🇸 US Vless 72
+  type: vless
+  server: 104.16.186.130
+  port: 2096
+  uuid: 50414e45-4c5f-5a45-5553-6f51879c0594
+  udp: true
+  encryption: none
+  tls: true
+  servername: levikoconfig.levikogjgfdd.ir
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: levikoconfig.levikogjgfdd.ir
+- name: 🇺🇸 US Vless 73
+  type: vless
+  server: 5.161.16.83
+  port: 443
+  uuid: d2147855-9cea-445e-9e04-16e29f5cdbdb
+  udp: true
+  encryption: none
+  tls: true
+  servername: www.oracle.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4
+    short-id: bec997b2f7
+  network: raw
+- name: 🇺🇸 US Vless 74
+  type: vless
+  server: 104.18.24.92
+  port: 2083
+  uuid: 55167515-d9da-48be-a314-851cf4302440
+  udp: true
+  encryption: none
+  tls: true
+  servername: global.globalnetvpn.site
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: global.globalnetvpn.site
+- name: 🇺🇸 US Vless 75
+  type: vless
+  server: 104.17.133.209
+  port: 2096
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  packet-encoding: xudp
+  tls: true
+  servername: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
+- name: 🇺🇸 US Vless 76
+  type: vless
+  server: 104.17.164.132
+  port: 2083
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  udp: true
+  tls: true
+  servername: hhh-73a.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: '%2Fstatic%2Fsort%2Fproxyip%3DProxyIP.JP.CMLiussss.net%3Fed%3D2560fp%3Dchrome'
+    headers:
+      Host: hhh-73a.pages.dev
+- name: 🌐 CY Vless 77
+  type: vless
+  server: 195.85.59.161
+  port: 2052
+  uuid: fd80f56e-93f3-4c85-b2a8-c77216c509a7
+  udp: true
+  encryption: none
+  network: ws
+  ws-opts:
+    path: /vls?ed=2048
+    headers:
+      Host: asia.tunn.free.hr
+- name: 🇺🇸 US Vless 78
+  type: vless
+  server: 172.64.145.212
+  port: 443
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  udp: true
+  tls: true
+  servername: powered-by-surena.configfarsi695fce27aa549.workers.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed
+    headers:
+      Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
+- name: 🇺🇸 US Vless 79
+  type: vless
+  server: 172.67.163.79
+  port: 2087
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  tls: true
+  servername: ahmad99hoseini.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ahmad99hoseini.pages.dev
+- name: 🇺🇸 US Vless 80
+  type: vless
+  server: 104.19.2.116
+  port: 2087
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  udp: true
+  tls: true
+  servername: hhh-73a.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /outbound/txt/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560fp=chrome
+    headers:
+      Host: hhh-73a.pages.dev
+- name: 🇺🇸 US Vless 81
+  type: vless
+  server: 172.64.149.192
+  port: 443
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  udp: true
+  tls: true
+  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+- name: 🇨🇦 CA Vless 82
+  type: vless
+  server: 188.114.97.143
+  port: 443
+  uuid: 6e34f2c5-6c71-4010-c292-10d05ef4a9a2
+  udp: true
+  encryption: none
+  tls: true
+  servername: current.ircp.online
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: current.ircp.online
+- name: 🇺🇸 US Vless 83
+  type: vless
+  server: 172.66.148.229
+  port: 8443
+  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
+  udp: true
+  tls: true
+  servername: c7dabe95.proxy-978.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: c7dabe95.proxy-978.pages.dev
+- name: 🇺🇸 US Vless 84
+  type: vless
+  server: 172.64.145.94
+  port: 443
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  udp: true
+  tls: true
+  servername: powered-by-surena.configfarsi695fd01a94fe7.workers.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: powered-by-surena.configfarsi695fd01a94fe7.workers.dev
+- name: 🇺🇸 US Vless 85
+  type: vless
+  server: 172.64.151.86
+  port: 443
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  udp: true
+  tls: true
+  servername: powered-by-surena.configfarsi695fce27aa549.workers.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed
+    headers:
+      Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
+- name: 🇺🇸 US Vless 86
+  type: vless
+  server: 172.67.155.64
+  port: 443
+  uuid: b3f17d95-32ef-4a73-aa31-329417a6b72c
+  udp: true
+  encryption: none
+  tls: true
+  servername: mast.kanal-tel-nufilter.site
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: Telegram:@NUFiLTER-Telegram:@NUFiLTER-Telegram:@NUFiLTER-Telegram:@NUFiLTER-Telegram:@NUFiLTER-Telegram:@NUFiLTER-Telegram:@NUFiLTER-Telegram:@NUFiLTER-Telegram:@NUFiLTER-Telegram:@NUFiLTER-Telegram:@NUFiLTER
+- name: 🇺🇸 US Vless 87
+  type: vless
+  server: 172.67.251.219
+  port: 2053
+  uuid: 40a6146d-c4e3-4e2d-87e4-ab5ad161ecce
+  udp: true
+  encryption: none
+  tls: true
+  servername: shshjsidi.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: shshjsidi.pages.dev
+- name: 🌐 LT Vless 88
+  type: vless
+  server: 89.116.250.75
+  port: 8443
+  uuid: 51d22c42-5342-4715-a927-1b76226dd4cf
+  udp: true
+  encryption: none
+  tls: true
+  servername: join-telegram-channel-vipv2rey.mamare.ir
+  network: grpc
+  grpc-opts:
+    grpc-service-name: '@vipv2rey@vipv2rey@vipv2rey'
+- name: 🇺🇸 US Vless 89
+  type: vless
+  server: 104.17.178.140
+  port: 2053
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  udp: true
+  encryption: none
+  tls: true
+  servername: iok990.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: iok990.pages.dev
+- name: 🇺🇸 US Vless 90
+  type: vless
+  server: 104.21.13.111
+  port: 443
+  uuid: bcdd0a94-5ddc-4c68-b947-0ba4a64ee4e8
+  udp: true
+  encryption: none
+  tls: true
+  servername: proxy.csctvawtfagent.com
+  alpn:
+  - h2
+  client-fingerprint: chrome
+  network: xhttp
+- name: 🇨🇦 CA Vless 91
+  type: vless
+  server: 188.114.97.3
+  port: 2083
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  udp: true
+  tls: true
+  servername: newwk1.f1w.de5.net
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: newwk1.f1w.de5.net
+- name: 🇺🇸 US Vless 92
+  type: vless
+  server: 8.35.211.101
+  port: 2083
+  uuid: 56e4896e-90a9-4fe0-8480-90d3d68b9928
+  udp: true
+  encryption: none
+  tls: true
+  servername: go.iranfree.de5.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: go.iranfree.de5.net
+- name: 🇺🇸 US Vless 93
+  type: vless
+  server: 141.193.213.21
+  port: 2053
+  uuid: 8ccfaee8-d991-4218-8062-63c7a13c45e4
+  udp: true
+  encryption: none
+  tls: true
+  servername: F9BSvu236EAzej6BZd.O54BrF3D6U.wOrkerS.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇺🇸 US Vless 94
+  type: vless
+  server: 172.67.78.29
+  port: 2096
+  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
+  udp: true
+  encryption: none
+  tls: true
+  servername: d39333476.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /thread/file/members
+    headers:
+      Host: d39333476.pages.dev
+- name: 🇺🇸 US Vless 95
+  type: vless
+  server: 104.18.33.254
+  port: 2053
+  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
+  udp: true
+  tls: true
+  servername: d39333476.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /member
+    headers:
+      Host: d39333476.pages.dev
+- name: 🇺🇸 US Vless 96
+  type: vless
+  server: 104.17.145.145
+  port: 443
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  encryption: none
+  tls: true
+  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+- name: 🇺🇸 US Vless 97
+  type: vless
+  server: 104.26.13.54
+  port: 8443
+  uuid: 70bd7e36-518b-4ff7-a185-9085d220bdda
+  udp: true
+  tls: true
+  servername: dry-snow-82af.xncncnxnnsnz.workers.dev
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: dry-snow-82af.xncncnxnnsnz.workers.dev
+- name: 🇺🇸 US Vless 98
+  type: vless
+  server: 142.202.49.98
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 99
+  type: vless
+  server: 104.17.145.138
+  port: 443
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  udp: true
+  encryption: none
+  tls: true
+  servername: vp58.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Telegram🇨🇳 fp=chrome
+    headers:
+      Host: vp58.cc.cd
+- name: 🇨🇦 CA Vless 100
+  type: vless
+  server: 188.114.98.0
+  port: 8443
+  uuid: 70bd7e36-518b-4ff7-a185-9085d220bdda
+  udp: true
+  packet-encoding: xudp
+  tls: true
+  servername: dry-snow-82af.xncncnxnnsnz.workers.dev
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: dry-snow-82af.xncncnxnnsnz.workers.dev
+- name: 🇺🇸 US Vless 101
+  type: vless
+  server: 104.25.140.242
+  port: 443
+  uuid: ccf77c73-e06f-4bca-8fa7-08806ada8360
+  udp: true
+  encryption: none
+  packet-encoding: xudp
+  tls: true
+  servername: micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ef76a487a3a6a1fb
+    headers:
+      Host: micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev
+- name: 🇺🇸 US Vless 102
+  type: vless
+  server: 104.21.84.217
+  port: 443
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  udp: true
+  tls: true
+  servername: ws.holograms.media
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: ws.holograms.media
+- name: 🇨🇦 CA Vless 103
+  type: vless
+  server: 162.159.152.114
+  port: 8443
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  udp: true
+  tls: true
+  servername: iok990.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: iok990.pages.dev
+- name: 🇺🇸 US Vless 104
+  type: vless
+  server: 104.21.93.170
+  port: 2087
+  uuid: 9f3d27a0-df9a-468d-9889-5dcdcccea6f3
+  udp: true
+  tls: true
+  servername: worker3.daticah6555.workers.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: worker3.daticah6555.workers.dev
+- name: 🇨🇦 CA Vless 105
+  type: vless
+  server: 162.159.152.58
+  port: 2087
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  tls: true
+  servername: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
+- name: 🇺🇸 US Vless 106
+  type: vless
+  server: 104.17.144.203
+  port: 2053
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  tls: true
+  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+- name: 🇺🇸 US Vless 107
+  type: vless
+  server: 104.17.130.17
+  port: 8443
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  encryption: none
+  tls: true
+  servername: alphefedo7865.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: alphefedo7865.pages.dev
+- name: 🇺🇸 US Vless 108
+  type: vless
+  server: 172.67.251.168
+  port: 2053
+  uuid: 40a6146d-c4e3-4e2d-87e4-ab5ad161ecce
+  udp: true
+  encryption: none
+  packet-encoding: xudp
+  tls: true
+  servername: shshjsidi.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: shshjsidi.pages.dev
+- name: 🇺🇸 US Vless 109
+  type: vless
+  server: 172.66.129.144
+  port: 2053
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  udp: true
+  encryption: none
+  tls: true
+  servername: hhh-73a.pages.dev
+  network: ws
+  ws-opts:
+    path: /items/proxyip=proxyip.jp.cmliussss.net?ed=2560
+    headers:
+      Host: hhh-73a.pages.dev
+- name: 🇺🇸 US Vless 110
+  type: vless
+  server: 104.18.109.147
+  port: 2052
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  udp: true
+  network: ws
+  ws-opts:
+    path: /Telegram-XV2ry2?ed=2048
+    headers:
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+- name: 🇩🇪 DE Vless 111
+  type: vless
+  server: 192.144.19.35
+  port: 2083
+  uuid: telegram-chaNNEL-probabblynot
+  udp: true
+  encryption: none
+  tls: true
+  servername: Ovhgermany.faZeleXtremEisreaL.coM
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@probabblynot
+    headers:
+      Host: ovhgermany.fazelextremeisreal.com
+- name: 🇨🇦 CA Vless 112
+  type: vless
+  server: 92.53.191.105
+  port: 2083
+  uuid: 50414e45-4c5f-5a45-5553-2be88f1accda
+  udp: true
+  encryption: none
+  tls: true
+  servername: amzihve0uvgs.l9z3peezungs.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/2be88f1accda?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
+    headers:
+      Host: amzihve0uvgs.l9z3peezungs.workers.dev
+- name: 🌐 RS Vless 113
+  type: vless
+  server: 45.130.125.96
+  port: 443
+  uuid: 28607fa7-db30-47d6-942a-f5744e4be9ad
+  udp: true
+  tls: true
+  servername: dfsuporte.garena.com.ex33r.eu.cc
+  network: ws
+  ws-opts:
+    path: /id-pusat
+    headers:
+      Host: dfsuporte.garena.com.ex33r.eu.cc
+- name: 🇺🇸 US Vless 114
+  type: vless
+  server: 172.66.217.17
+  port: 443
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  tls: true
+  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+- name: 🇺🇸 US Vless 115
+  type: vless
+  server: 172.64.154.63
+  port: 443
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  udp: true
+  tls: true
+  servername: powered-by-surena.configfarsi695fce27aa549.workers.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed
+    headers:
+      Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
+- name: 🇺🇸 US Vless 116
+  type: vless
+  server: 104.254.140.192
+  port: 2083
+  uuid: 50414e45-4c5f-5a45-5553-2be88f1accda
+  udp: true
+  encryption: none
+  tls: true
+  servername: amzihve0uvgs.l9z3peezungs.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/2be88f1accda?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
+    headers:
+      Host: amzihve0uvgs.l9z3peezungs.workers.dev
+- name: 🇺🇸 US Vless 117
+  type: vless
+  server: 104.18.46.60
+  port: 443
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  udp: true
+  encryption: none
+  tls: true
+  servername: powered-by-surena.configfarsi695fce27aa549.workers.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed
+    headers:
+      Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
+- name: 🇺🇸 US Vless 118
+  type: vless
+  server: 172.64.147.34
+  port: 2096
+  uuid: 56e4896e-90a9-4fe0-8480-90d3d68b9928
+  udp: true
+  tls: true
+  servername: go.iranfree.de5.net
+  network: ws
+  ws-opts:
+    path: /fp
+    headers:
+      Host: go.iranfree.de5.net
+- name: 🇺🇸 US Vless 119
+  type: vless
+  server: 104.21.90.210
+  port: 443
+  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
+  udp: true
+  encryption: none
+  packet-encoding: xudp
+  tls: true
+  servername: c7dabe95.proxy-978.pages.dev
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: c7dabe95.proxy-978.pages.dev
+- name: 🇺🇸 US Vless 120
+  type: vless
+  server: 104.17.137.59
+  port: 2053
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ahmad99hoseini.pages.dev
+- name: 🇺🇸 US Vless 121
+  type: vless
+  server: 104.26.13.54
+  port: 2096
+  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
+  udp: true
+  encryption: none
+  tls: true
+  servername: specialforces.asia
+  skip-cert-verify: false
+  alpn:
+  - h2
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    headers:
+      Host: specialforces.asia
+- name: 🇺🇸 US Vless 122
+  type: vless
+  server: 104.17.171.60
+  port: 2083
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+  udp: true
+  encryption: none
+  tls: true
+  servername: vlso5.1d.mom
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vlso5.1d.mom
+- name: 🇺🇸 US Vless 123
+  type: vless
+  server: 172.67.67.89
+  port: 2087
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  encryption: none
+  tls: true
+  servername: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
+- name: 🇺🇸 US Vless 124
+  type: vless
+  server: 172.67.204.84
+  port: 2052
+  uuid: dfa2c9c6-2580-4f30-a1ba-8128df1f0073
+  udp: true
+  encryption: none
+  network: ws
+  ws-opts:
+    path: '@iCloudYshop @iCloudYshop @iCloudYshop @iCloudYshop @iCloudYshop @iCloudYshop
+      @iCloudYshop @iCloudYshop'
+    headers:
+      Host: nl44.vlessx.us
+- name: 🇺🇸 US Vless 125
+  type: vless
+  server: 104.17.174.212
+  port: 443
+  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
+  udp: true
+  tls: true
+  servername: d39333476.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /links/play
+    headers:
+      Host: d39333476.pages.dev
+- name: 🇺🇸 US Vless 126
+  type: vless
+  server: 104.17.165.248
+  port: 2087
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  udp: true
+  tls: true
+  servername: vp21.cc.cd
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vp21.cc.cd
+- name: 🇺🇸 US Vless 127
+  type: vless
+  server: 104.20.5.93
+  port: 443
+  uuid: fa8bf33c-5684-499d-a793-83cadaa213c5
+  udp: true
+  tls: true
+  servername: dkt9xnol9qmo.k67412042.workers.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /stream/NV_CORE/83cadaa213c5?ed
+    headers:
+      Host: dkt9xnol9qmo.k67412042.workers.dev
+- name: 🇺🇸 US Vless 128
+  type: vless
+  server: 38.91.100.240
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 129
+  type: vless
+  server: 141.193.213.10
+  port: 443
+  uuid: a321980f-54ce-432a-862a-76035b9d78ad
+  udp: true
+  tls: true
+  servername: m.udemy.com.r3xxe.eu.cc
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /nl-tw
+    headers:
+      Host: m.udemy.com.r3xxe.eu.cc
+- name: 🇺🇸 US Vless 130
+  type: vless
+  server: 38.91.101.217
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 131
+  type: vless
+  server: 38.91.100.209
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 132
+  type: vless
+  server: 169.197.141.101
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 133
+  type: vless
+  server: 169.197.141.189
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 134
+  type: vless
+  server: 8.6.112.86
+  port: 443
+  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
+  udp: true
+  tls: true
+  servername: 9t94roac1ew8n93sdrq.pages.dev
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vl/x1qQUZWxHs5IRVeRUjz7AteYS?ed=2560
+    headers:
+      Host: 9t94roac1ew8n93sdrq.pages.dev
+- name: 🇺🇸 US Vless 135
+  type: vless
+  server: 193.151.163.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 136
+  type: vless
+  server: 8.35.211.214
+  port: 8443
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  udp: true
+  encryption: none
+  tls: true
+  servername: dfdgxdf.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: dfdgxdf.pages.dev
+- name: 🇺🇸 US Vless 137
+  type: vless
+  server: 104.16.146.243
+  port: 2083
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
+- name: 🇺🇸 US Vless 138
+  type: vless
+  server: 142.202.48.61
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 139
+  type: vless
+  server: 38.91.100.199
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 140
+  type: vless
+  server: 172.66.137.96
+  port: 443
+  uuid: 87c467e9-f0af-4b03-8fbd-65fd375d3a26
+  udp: true
+  tls: true
+  servername: pmpmppm.pages.dev
+  client-fingerprint: randomized
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: pmpmppm.pages.dev
+- name: 🇺🇸 US Vless 141
+  type: vless
+  server: 169.197.141.150
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 142
+  type: vless
+  server: substack.com
+  port: 443
+  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
+  udp: true
+  packet-encoding: xudp
+  tls: true
+  servername: wallweb-4ez.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: wallweb-4ez.pages.dev
+- name: 🇺🇸 US Vless 143
+  type: vless
+  server: 79.127.248.75
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 144
+  type: vless
+  server: 216.152.155.204
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 145
+  type: vless
+  server: ws.holograms.media
+  port: 443
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  udp: true
+  encryption: none
+  tls: true
+  servername: ws.holograms.media
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: ws.holograms.media
+- name: 🇺🇸 US Vless 146
+  type: vless
+  server: 216.152.155.199
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 147
+  type: vless
+  server: 216.152.155.89
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇨🇦 CA Vless 148
+  type: vless
+  server: 178.93.212.97
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 149
+  type: vless
+  server: 62.93.176.5
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 150
+  type: vless
+  server: 149.40.57.136
+  port: 8443
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: adfstat.yandex.ru
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 151
+  type: vless
+  server: 23.108.41.81
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 152
+  type: vless
+  server: 173.232.182.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 153
+  type: vless
+  server: 173.232.182.178
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 154
+  type: vless
+  server: 68.67.199.79
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 155
+  type: vless
+  server: trust.honeycdn.org
+  port: 2096
+  uuid: 02f02e8c-8c99-4339-af2e-5cf381cc1a9a
+  udp: true
+  encryption: none
+  tls: true
+  servername: cf-de.honeyweb.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇨🇦 CA Vless 156
+  type: vless
+  server: snowflake.com
+  port: 443
+  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
+  udp: true
+  encryption: none
+  tls: true
+  servername: wallweb-4ez.pages.dev
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: wallweb-4ez.pages.dev
+- name: 🇺🇸 US Vless 157
+  type: vless
+  server: 68.67.199.133
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 158
+  type: vless
+  server: breezy-dawn-d413.pages.dev
+  port: 443
+  uuid: feb4afeb-c30f-42b9-a857-38a7a88aacf5
+  udp: true
+  encryption: none
+  tls: true
+  servername: breezy-dawn-d413.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /92c3e0e4f7f3
+    headers:
+      Host: breezy-dawn-d413.pages.dev
+- name: 🇺🇸 US Vless 159
+  type: vless
+  server: 76.9.109.52
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 160
+  type: vless
+  server: www.getlucky.com
+  port: 443
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  udp: true
+  tls: true
+  servername: vp60.cc.cd
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: '/Telegram🇨🇳 '
+    headers:
+      Host: vp60.cc.cd
+- name: 🇺🇸 US Vless 161
+  type: vless
+  server: 149.22.94.209
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 162
+  type: vless
+  server: xray1-direct-mci1-fs-ce.freesocks.work
+  port: 443
+  uuid: 4e083c0f-be4b-45c3-ba9a-439d43f67668
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: dl.google.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI
+    short-id: ''
+- name: 🇺🇸 US Vless 163
+  type: vless
+  server: 95.215.201.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 164
+  type: vless
+  server: 166.1.18.151
+  port: 443
+  uuid: d71f79c1-18fe-452c-a7f5-01a42e3401c9
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cabinet.kinoplay.world
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: WXTdV9r_yb9Q1JSzBu1ygsGDCdPMfMNlIqjIwPEgSDw
+    short-id: 4f2a9c73b8e1d605
+  network: raw
+- name: 🇺🇸 US Vless 165
+  type: vless
+  server: 23.238.110.6
+  port: 443
+  uuid: 052ff513-0ecd-42cd-b724-190fb42c67b4
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs
+    short-id: b53f8b8c
+  network: raw
+- name: 🇺🇸 US Vless 166
+  type: vless
+  server: 45.43.206.124
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 167
+  type: vless
+  server: 173.232.201.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 168
+  type: vless
+  server: 45.43.192.61
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 169
+  type: vless
+  server: 45.43.192.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 US Vless 170
+  type: vless
+  server: 15.204.73.189
+  port: 45515
+  uuid: b324698f-66e4-42c3-b12a-75a99b2f6bf8
+  udp: true
+  encryption: none
+  tls: true
+  servername: google.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: A60WwZs4kcJZyW97qN8XzIumxIqKo18yR33X8DBT_UU
+    short-id: b8
+- name: 🇫🇷 FR Vless 171
+  type: vless
+  server: 162.159.160.57
+  port: 2096
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  encryption: none
+  tls: true
+  servername: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
+- name: 🌐 ES Vless 172
+  type: vless
+  server: 94.143.138.159
+  port: 443
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  tls: true
+  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+- name: 🇳🇱 NL Vless 173
+  type: vless
+  server: 50.7.41.145
+  port: 443
+  uuid: 23364fdf-72c7-4304-6e55-7b72c3c03964
+  udp: true
+  tls: true
+  servername: github.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: j25wlmu826IoiE_phKxTGbIaCAsqW6G4_MrI9zf34Hw
+    short-id: 57aab0a6af9c3f4b
+  network: xhttp
+- name: 🇫🇷 FR Vless 174
+  type: vless
+  server: 46.105.222.154
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇳🇱 NL Vless 175
+  type: vless
+  server: 95.155.131.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇬🇧 GB Vless 176
+  type: vless
+  server: 142.202.51.75
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇩🇪 DE Vless 177
+  type: vless
+  server: 45.13.226.225
+  port: 443
+  uuid: b28b961d-a230-4259-918d-57230f1a74eb
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: www.ubuntu.com
+  reality-opts:
+    public-key: 0Ja5mPh9DFuigzQVeCBS-IXirEU4SrK6Q5IL0zhkJTE
+    short-id: ddb51529ec3fe73a
+- name: 🇳🇱 NL Vless 178
+  type: vless
+  server: 72.56.97.48
+  port: 2066
+  uuid: 37f94147-a4ba-4fa8-b799-d7a81950942f
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: google.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: mZUY1fXPvBWOdwMMrZnX1D1SlrerBHDBPhg_SHvV7xE
+    short-id: 1b2a3f
+- name: 🇳🇱 NL Vless 179
+  type: vless
+  server: 171.22.183.136
+  port: 443
+  uuid: 1b785976-847c-4791-8413-e30684d9ce5f
+  udp: true
+  encryption: none
+  tls: true
+  servername: wechat.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: SJ1ii_tkV2NwfZr3H9DKX6jetCZlZwwtSzGUIpBHEgg
+    short-id: dc5380f5e6e0624b
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: 🇩🇪 DE Vless 180
+  type: vless
+  server: 151.242.31.178
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇳🇱 NL Vless 181
+  type: vless
+  server: 185.181.165.172
+  port: 443
+  uuid: 15c0d2a5-7cf7-459d-9bc5-5f661141bd00
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: IzaPcjmstQaKL_JxeVY-y_buKnIb8bBmddOsYSokT0A
+    short-id: 69b3801f8bc7f02b
+- name: 🇫🇷 FR Vless 182
+  type: vless
+  server: 79.127.134.242
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇬🇧 GB Vless 183
+  type: vless
+  server: 50.7.211.244
+  port: 443
+  uuid: 25541ed5-85d9-4b63-a434-ddb95df8c083
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: ozqlfmrivm.psiswldqkbkd.bid
+  client-fingerprint: firefox
+  network: raw
+- name: 🇩🇪 DE Vless 184
+  type: vless
+  server: 18.66.102.2
+  port: 443
+  uuid: 2647a7d7-a909-44b4-a670-684620df1c3a
+  udp: true
+  encryption: none
+  tls: true
+  servername: d2l5x8n8kpppv.cloudfront.net
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: d2l5x8n8kpppv.cloudfront.net
+- name: 🇳🇱 NL Vless 185
+  type: vless
+  server: 107.189.22.25
+  port: 443
+  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+  udp: true
+  tls: true
+  servername: app-base-njw3ky.pages.dev
+  network: ws
+  ws-opts:
+    path: /ws?ip=107.189.22.25:443fp=chrome
+    headers:
+      Host: app-base-njw3ky.pages.dev
+- name: 🇳🇱 NL Vless 186
+  type: vless
+  server: 89.125.33.40
+  port: 443
+  uuid: de1a5304-526f-4707-a9bc-c17b0f0df2a3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: www.google.com
+  reality-opts:
+    public-key: YeiIB_72U8FbFN5hxgJsPMMQNL4y7SXlHQavUW8jTi4
+    short-id: e39809c7d243939d
+- name: 🇩🇪 DE Vless 187
+  type: vless
+  server: 95.177.109.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇩🇪 DE Vless 188
+  type: vless
+  server: 95.177.109.37
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇩🇪 DE Vless 189
+  type: vless
+  server: 31.56.189.132
+  port: 20852
+  uuid: d50399b4-6a8b-4487-8fff-3fe4b95147fd
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: 212.192.156.15
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: D-lJlqG_tR0QSqyKj4KZRImMRfZbhp88loaf8jP0mhc
+    short-id: fa78607ee1ded1dd
+- name: 🇫🇷 FR Vless 190
+  type: vless
+  server: 46.105.222.153
+  port: 8443
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: adfstat.yandex.ru
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇩🇪 DE Vless 191
+  type: vless
+  server: 151.242.31.52
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇩🇪 DE Vless 192
+  type: vless
+  server: 128.140.123.35
+  port: 2087
+  uuid: 3c1395ac-0f01-45ff-b7be-fd3021914577
+  udp: true
+  encryption: none
+  tls: true
+  servername: greenpepper.ir
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: nw5p42lKknkOxt2REHCHPwThSaNIqbwGrz5WNCfh9U4
+    short-id: df91
+  network: grpc
+  grpc-opts:
+    grpc-service-name: '@CatVpns'
+- name: 🇩🇪 DE Vless 193
+  type: vless
+  server: 64.204.147.187
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇳🇱 NL Vless 194
+  type: vless
+  server: 5.149.254.13
+  port: 443
+  uuid: d11ba951-ffc0-48f0-9058-beef0d340c87
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: GrQb3mGyQCZk2HY-46YyA7VTG7-KUNWjSgUKxSh-D14
+    short-id: 992550e8bb0f53a6
+- name: 🇩🇪 DE Vless 195
+  type: vless
+  server: 79.127.141.114
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇫🇷 FR Vless 196
+  type: vless
+  server: 62.210.91.10
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: fuck.rkn
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+- name: 🇫🇷 FR Vless 197
+  type: vless
+  server: 51.210.226.121
+  port: 8443
+  uuid: 70371ff1-20f5-426f-b381-e8781bcc2a71
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: apple.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: 6ba85179e30d4fc2
+- name: 🌐 ES Vless 198
+  type: vless
+  server: 93.177.115.61
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🌐 AT Vless 199
+  type: vless
+  server: 45.89.105.8
+  port: 443
+  uuid: cdd21509-9f2a-4835-a40f-448d2b4f1db7
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: at-256-iiiy.tunel-to-russia.site
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: yS_j7kpLLlUH3Q2pGY-T2rrJTz98jyGOjnSq3xUaQkc
+    short-id: f4cb22b410f0e3ab
+- name: 🇺🇸 US Vless 200
+  type: vless
+  server: doi.org
+  port: 2083
+  uuid: f536315a-16db-445b-ae94-a1f7617f1d6e
+  udp: true
+  encryption: mlkem768x25519plus.native.0rtt.KvDQvV77EvQhx1fn15OR7zIM7WC4npPojZJv4HRjJQo
+  tls: true
+  servername: fnxteam1.hafezsportclub.ir
+  alpn:
+  - h2
+  client-fingerprint: chrome
+  network: xhttp
+- name: 🇳🇱 NL Vless 201
+  type: vless
+  server: 45.141.119.66
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  udp: true
+  flow: xtls-rprx-vision
+  encryption: none
+  tls: true
+  servername: swi-mws.msemse.ru
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw
+    short-id: eb13cdb2a5bce514
+- name: 🇫🇷 FR Vless 202
+  type: vless
+  server: 51.159.221.203
+  port: 6105
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: impeditub.biz
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+- name: 🇩🇪 DE Vless 203
+  type: vless
+  server: funnelytics.io
+  port: 8443
+  uuid: 65c1cef9-cfa8-460a-b583-9d2d7ff91a21
+  udp: true
+  encryption: none
+  tls: true
+  servername: join.bede.VPNCUSTOMIZE.www.speedtest.net.Powerfullserver.de
+  alpn:
+  - h3
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Telegram,VPNCUSTOMIZE?ed=2480
+    headers:
+      Host: join.bede.VPNCUSTOMIZE.www.speedtest.net.Powerfullserver.de
+- name: 🌐 SE Vless 204
+  type: vless
+  server: 129.151.198.3
+  port: 8443
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  encryption: none
+  tls: true
+  servername: alphefedo7865.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: alphefedo7865.pages.dev
+- name: 🇺🇸 US Trojan 205
+  type: trojan
+  server: 104.21.19.64
+  port: 443
+  password: 21c6c7cb-332b-4a0c-9ad7-dff9c3111442
+  udp: true
+  tls: true
+  sni: us02web.zoom.us
+- name: 🇨🇦 CA Trojan 206
+  type: trojan
+  server: 162.159.138.232
+  port: 443
+  password: 0346cf80-8b9b-11ee-ac12-1239d0255272
+  udp: true
+  tls: true
+  sni: us1.test3.net
+  network: ws
+  ws-opts:
+    path: /howdy
+    headers:
+      Host: us1.test3.net
+- name: 🇺🇸 US Trojan 207
+  type: trojan
+  server: 104.17.30.86
+  port: 443
+  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  udp: true
+  tls: true
+  sni: musetest.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: musetest.pages.dev
+- name: 🇨🇦 CA Trojan 208
+  type: trojan
+  server: 162.159.133.15
+  port: 443
+  password: 89ce124f-42d1-4c90-b9d2-bde2861ae615
+  udp: true
+  tls: true
+  sni: jp1.pqjc.buzz
+- name: 🇨🇦 CA Trojan 209
+  type: trojan
+  server: 23.227.38.18
+  port: 443
+  password: 89ce124f-42d1-4c90-b9d2-bde2861ae615
+  udp: true
+  tls: true
+  sni: pjp2.pqjc.buzz
+- name: 🇺🇸 US Trojan 210
+  type: trojan
+  server: 172.67.131.245
+  port: 443
+  password: 0b65bb06-6b28-487a-8e3c-820dda51e977
+  udp: true
+  tls: true
+  sni: series-v1.samanehha.co
+- name: 🇺🇸 US Trojan 211
+  type: trojan
+  server: 172.67.196.38
+  port: 443
+  password: 0ad5e311-7189-4124-ac8f-f828b681f10e
+  udp: true
+  tls: true
+  sni: c5mt.cdncisco.org
+- name: 172.67.229.24:2095
+  type: vmess
+  server: 172.67.229.24
+  port: 2095
+  uuid: 617c9bc4-4116-41c6-99e0-ace49a38fcdb
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /Jnv8ViZOUVgijjOh0p5uGjHnXIiY
+    headers:
+      Host: fr4.v2-teh.fun
+- name: 172.67.67.237:2095
+  type: vmess
+  server: 172.67.67.237
+  port: 2095
+  uuid: 8c4e5e83-8be2-4638-e3f6-a098ee484193
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /@hkaa0
+- name: 172.111.38.114:1270
+  type: vmess
+  server: 172.111.38.114
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 104.16.176.44:443
+  type: vmess
+  server: 104.16.176.44
+  port: 443
+  uuid: 2cd39102-0799-4c61-abb6-2e7a258f0397
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  ws-opts:
+    path: /vmess
+- name: 190.93.245.3:443
+  type: vmess
+  server: 190.93.245.3
+  port: 443
+  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  ws-opts:
+    path: /5QNROSRV
+- name: 188.42.88.227:443
+  type: vmess
+  server: 188.42.88.227
+  port: 443
+  uuid: b3a21def-5fcc-47a8-a6a0-a34e29d5288a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  ws-opts:
+    path: /wss51068
+- name: 104.16.219.230:443
+  type: vmess
+  server: 104.16.219.230
+  port: 443
+  uuid: c8abf66a-1903-4638-a448-9c86733e4254
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: sandp.blanku.me
+  network: ws
+  ws-opts:
+    path: /wss13480
+    headers:
+      Host: sand.blanku.me
+- name: 162.159.240.130:2095
+  type: vmess
+  server: 162.159.240.130
+  port: 2095
+  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /hgcefomn
+- name: 23.154.136.104:1270
+  type: vmess
+  server: 23.154.136.104
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 173.245.49.143:443
+  type: vmess
+  server: 173.245.49.143
+  port: 443
+  uuid: aa586ced-9c6b-4882-aae5-f4fa3919c73c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  ws-opts:
+    path: /233blog
+- name: 203.30.190.190:443
+  type: vmess
+  server: 203.30.190.190
+  port: 443
+  uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  ws-opts:
+    path: /ECTCJ0DF
+- name: 104.18.6.82:443
+  type: vmess
+  server: 104.18.6.82
+  port: 443
+  uuid: 5ce9cb0d-6b12-4dbd-9114-74fd11dc6f35
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: jp.binghe.design
+  network: ws
+  ws-opts:
+    path: /
+- name: 67.220.95.208:1270
+  type: vmess
+  server: 67.220.95.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 172.111.38.211:1270
+  type: vmess
+  server: 172.111.38.211
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 104.21.23.72:80
+  type: vmess
+  server: 104.21.23.72
+  port: 80
+  uuid: 812eb086-8442-4799-9d92-112fd1a225af
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /s15.html
+    headers:
+      Host: 606299202799642025041119231566110.s15.chibaba.filegear-sg.me
+- name: 67.220.95.130:1270
+  type: vmess
+  server: 67.220.95.130
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 172.67.70.92:80
+  type: vmess
+  server: 172.67.70.92
+  port: 80
+  uuid: 0ad4e581-231b-4676-ad75-d8d2db103795
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /s15.html
+    headers:
+      Host: 806379247235432025041118283937229.s15.chibaba.filegear-sg.me
+- name: 67.220.95.205:11371
+  type: vmess
+  server: 67.220.95.205
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 172.67.185.133:443
+  type: vmess
+  server: 172.67.185.133
+  port: 443
+  uuid: 44ceb389-4cea-4ea1-eef9-11ce6f3effe6
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  ws-opts:
+    path: /
+- name: 172.67.199.34:80
+  type: vmess
+  server: 172.67.199.34
+  port: 80
+  uuid: 6fea1649-425b-4092-bf53-29792152c925
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /sshkit/fdfadsfa/63848bfe228fd/
+    headers:
+      Host: us-lb.sshkit.org
+- name: 185.162.228.229:443
+  type: vmess
+  server: 185.162.228.229
+  port: 443
+  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: oplg1.zhujicn2.com
+  network: ws
+  ws-opts:
+    path: /5QNROSRV
+- name: 104.17.4.149:443
+  type: vmess
+  server: 104.17.4.149
+  port: 443
+  uuid: 824c58b1-65ba-4680-a609-663a000dbb92
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  ws-opts:
+    path: /wss13889
+- name: 67.220.85.46:18000
+  type: vmess
+  server: 67.220.85.46
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: 38.91.101.90:1270
+  type: vmess
+  server: 38.91.101.90
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 38.91.101.105:1270
+  type: vmess
+  server: 38.91.101.105
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 142.202.48.18:1270
+  type: vmess
+  server: 142.202.48.18
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 38.91.100.50:1270
+  type: vmess
+  server: 38.91.100.50
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: firefox
+- name: 169.197.141.121:1270
+  type: vmess
+  server: 169.197.141.121
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 172.67.191.240:80
+  type: vmess
+  server: 172.67.191.240
+  port: 80
+  uuid: 92eb32af-ec3c-40d4-ab83-c3df80af64af
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+- name: 38.91.100.146:1270
+  type: vmess
+  server: 38.91.100.146
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 173.232.186.8:1270
+  type: vmess
+  server: 173.232.186.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 169.197.141.65:1270
+  type: vmess
+  server: 169.197.141.65
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 188.114.96.1:443
+  type: vmess
+  server: 188.114.96.1
+  port: 443
+  uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: www.windowsmsidownloads.com
+  network: ws
+  ws-opts:
+    path: /truth?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
+    headers:
+      Host: www.windowsmsidownloads.com
+- name: 173.232.186.35:1270
+  type: vmess
+  server: 173.232.186.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 142.202.48.54:1270
+  type: vmess
+  server: 142.202.48.54
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 38.91.101.225:11371
+  type: vmess
+  server: 38.91.101.225
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 62.93.176.2:1270
+  type: vmess
+  server: 62.93.176.2
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 142.202.48.70:1270
+  type: vmess
+  server: 142.202.48.70
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 68.233.32.23:1270
+  type: vmess
+  server: 68.233.32.23
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 15.235.83.228:443
+  type: vmess
+  server: 15.235.83.228
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: lammaland.org
+  network: ws
+  ws-opts:
+    path: linkvws
+    headers:
+      Host: lammaland.org
+- name: 216.152.155.209:1270
+  type: vmess
+  server: 216.152.155.209
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: firefox
+- name: 162.251.61.184:1270
+  type: vmess
+  server: 162.251.61.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 192.154.254.18:1270
+  type: vmess
+  server: 192.154.254.18
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 38.128.66.176:1270
+  type: vmess
+  server: 38.128.66.176
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 178.93.212.204:11371
+  type: vmess
+  server: 178.93.212.204
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 178.93.212.107:1270
+  type: vmess
+  server: 178.93.212.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+- name: 38.128.66.212:1270
+  type: vmess
+  server: 38.128.66.212
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 149.40.57.136:11371
+  type: vmess
+  server: 149.40.57.136
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 207.210.125.24:11371
+  type: vmess
+  server: 207.210.125.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 152.233.5.167:1270
+  type: vmess
+  server: 152.233.5.167
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 87.249.134.163:11371
+  type: vmess
+  server: 87.249.134.163
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 178.93.212.44:1270
+  type: vmess
+  server: 178.93.212.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 209.126.84.189:443
+  type: vmess
+  server: 209.126.84.189
+  port: 443
+  uuid: 2c981164-9b93-4bca-94ff-b78d3f8498d7
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vmessws
+    headers:
+      Host: 209.126.84.189
+- name: 169.197.140.227:1270
+  type: vmess
+  server: 169.197.140.227
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 38.91.106.186:1270
+  type: vmess
+  server: 38.91.106.186
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 216.152.155.73:1270
+  type: vmess
+  server: 216.152.155.73
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: firefox
+- name: 169.197.140.189:11371
+  type: vmess
+  server: 169.197.140.189
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 178.93.212.159:11371
+  type: vmess
+  server: 178.93.212.159
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: none
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 67.220.74.45:1270
+  type: vmess
+  server: 67.220.74.45
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 169.197.140.219:1270
+  type: vmess
+  server: 169.197.140.219
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 169.197.140.156:1270
+  type: vmess
+  server: 169.197.140.156
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 23.108.41.80:1270
+  type: vmess
+  server: 23.108.41.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 23.108.41.79:1270
+  type: vmess
+  server: 23.108.41.79
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 162.251.60.117:1270
+  type: vmess
+  server: 162.251.60.117
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 173.232.182.33:11371
+  type: vmess
+  server: 173.232.182.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 178.93.212.42:11371
+  type: vmess
+  server: 178.93.212.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 167.88.62.69:1270
+  type: vmess
+  server: 167.88.62.69
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 173.232.182.132:11371
+  type: vmess
+  server: 173.232.182.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 68.67.199.224:1270
+  type: vmess
+  server: 68.67.199.224
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 68.67.199.123:11371
+  type: vmess
+  server: 68.67.199.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 68.67.199.251:1270
+  type: vmess
+  server: 68.67.199.251
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 173.232.182.87:11371
+  type: vmess
+  server: 173.232.182.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 169.197.140.189:1270
+  type: vmess
+  server: 169.197.140.189
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 216.122.186.6:11371
+  type: vmess
+  server: 216.122.186.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 68.67.199.152:1270
+  type: vmess
+  server: 68.67.199.152
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 149.40.57.138:1270
+  type: vmess
+  server: 149.40.57.138
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 173.232.182.80:1270
+  type: vmess
+  server: 173.232.182.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: none
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 38.91.106.192:1270
+  type: vmess
+  server: 38.91.106.192
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 172.67.190.145:8443
+  type: vmess
+  server: 172.67.190.145
+  port: 8443
+  uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  ws-opts:
+    path: /8cda48b3
+    headers:
+      Host: us-171-78.shoptunnel.live
+- name: 172.111.36.217:1270
+  type: vmess
+  server: 172.111.36.217
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 66.163.114.233:1270
+  type: vmess
+  server: 66.163.114.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 67.220.70.102:1270
+  type: vmess
+  server: 67.220.70.102
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 84.20.18.99:1270
+  type: vmess
+  server: 84.20.18.99
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 45.43.206.161:1270
+  type: vmess
+  server: 45.43.206.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: none
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 45.43.206.17:1270
+  type: vmess
+  server: 45.43.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 161.35.229.94:443
+  type: vmess
+  server: 161.35.229.94
+  port: 443
+  uuid: 27848739-7e62-4138-9fd3-098a63964b6b
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 161.35.229.94
+- name: 45.43.206.78:11371
+  type: vmess
+  server: 45.43.206.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: none
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 169.197.142.218:1270
+  type: vmess
+  server: 169.197.142.218
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: 172.252.128.24:11371
+  type: vmess
+  server: 172.252.128.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+proxy-groups:
+- name: 🔰 总模式
+  type: select
+  proxies:
+  - ♻️ 自动选择
+  - 🚀 手动选择
+  - ⏳ 延迟最低
+  - 🔁 故障转移
+  - ⚖️ 负载均衡
+  - 🇨🇳 国内直连
+- name: ♻️ 自动选择
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  include-all-proxies: true
+- name: 🚀 手动选择
+  type: select
+  include-all-proxies: true
+- name: ⏳ 延迟最低
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 0
+  lazy: false
+  include-all-proxies: true
+- name: 🔁 故障转移
+  type: fallback
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  include-all-proxies: true
+- name: ⚖️ 负载均衡
+  type: load-balance
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  strategy: round-robin
+  include-all-proxies: true
+- name: 🇨🇳 国内直连
+  type: select
+  proxies:
+  - DIRECT
+  - REJECT
+rules:
+- GEOIP,CN,🇨🇳 国内直连
+- MATCH,🔰 总模式
