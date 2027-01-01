@@ -306,3 +306,16 @@ https://home.smh01.net.eu.org/	http_403
 https://jkun.1qqdg.cn/api/v1/client/subscribe?token=07914979815fca289bbed62937aa6e3e	http_403
 https://apps.apple.com/us/app/napsternetv/id1629465476	request_failed
 https://api.github.com/_private/browser/errors	http_404
+
+=== 2027-01-01 20:16:33 - 失效订阅 (8 个) ===
+https://nodebuf.com/node-sub/4bd6d3a9b42acd0454a0cfe9dc053b530423b4392c0c3482b6910dfdf5b67356/v2ray	http_429
+https://nodebuf.com/node-sub/4fe44d099ffa1f0b93bb417aa72b603533af850ca3592c42ec45672a126a1754/singbox	http_429
+https://nodebuf.com/node-sub/4bd6d3a9b42acd0454a0cfe9dc053b530423b4392c0c3482b6910dfdf5b67356/mihomo	http_429
+https://jikun.zmxoo.xyz/subapi?token=free_5nceOk9GOoLYtIkm&amp;placeholder=1	http_403
+https://github.com/LinXGn/NeverLoseForAndroid/releases	http_404
+http://91.245.76.195/	request_failed
+https://tb3.cn/AALJKW	request_failed
+http://91.245.72.0/21	request_failed
+
+=== 2027-01-01 20:16:55 - 失效订阅 (1 个) ===
+https://leviko-teraidery.ir:443/sub/zRqUjsTnCxPDG6K74HxPmbqqFkgUIAfOzp1M	request_failed
